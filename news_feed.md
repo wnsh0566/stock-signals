@@ -1,86 +1,86 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-11-28 13:52 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-11-30 12:39 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `11-28 13:50` [2027년 증시 앵글⑩] 이승훈 IBK투자증권 센터장 “상저하고 흐름 속 주도주 다변화…바이오·2차전지·엔터 주목” - 뉴스투데이 — *뉴스투데이*
-- `11-28 13:10` 증시안정펀드, 다음 주 윤곽...규모·운영방식 주목 - YTN — *YTN*
-- `11-28 12:22` “이래도 금리 올릴 거야?”…불안한 AI株, ‘연준 풋’ 나올까 [머니+] - 에너지경제신문 — *에너지경제신문*
-- `11-28 12:04` AI 거품론에 무너진 코스피 … 증안펀드 40조로 막을 수 있나 - 뉴데일리 경제 — *뉴데일리 경제*
-- `11-28 12:00` 코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기] - 한국경제 — *한국경제*
-- `11-28 11:32` 뉴욕증시 일제히 상승…AI 투자 우려 완화 - 연합뉴스TV — *연합뉴스TV*
-- `11-28 11:19` [다음주 경제] 증시 안정 대책 논의…잠재성장률 상향·예산안 처리 관심 - 산경투데이 — *산경투데이*
-- `11-28 11:14` [해외시황] 뉴욕증시, AI·기술주 반등에 3대 지수 상승…나스닥 2.31%↑ - 프라임경제 — *프라임경제*
+- `11-30 12:34` [속보]코스피 ‘매수 사이드카’ 발동…5100선 돌파 - 문화일보 — *문화일보*
+- `11-30 12:34` 증안펀드 기대감에 코스피 4%대 급등…매수 사이드카 발동 - 머니투데이 - 머니투데이 — *머니투데이*
+- `11-30 12:26` 코스피, 4%대 급등…매수 사이드카 발동 - 연합뉴스 — *연합뉴스*
+- `11-30 12:26` [속보] 코스피 4%대 급등…매수 사이드카 발동 - 매일경제 마켓 — *매일경제 마켓*
+- `11-30 12:21` 오늘의 증시 - MBC 뉴스 — *MBC 뉴스*
+- `11-30 12:19` [속보] 코스피 4%대 급등…매수 사이드카 발동 - 중앙일보 — *중앙일보*
+- `11-30 12:17` [속보] 코스피 4%대 급등…매수 사이드카 발동 - 연합뉴스 — *연합뉴스*
+- `11-30 12:15` 코스피 바닥 찍었다?...'증안펀드 확대' 속 12월 대응 전략 및 추천 업종은 - 오피니언뉴스 — *오피니언뉴스*
 
 ## 🇰🇷 반도체·HBM
-- `11-28 13:42` 중부발전, 용인 반도체클러스터 집단에너지사업 EPC 계약 체결 - 한국전력신문 — *한국전력신문*
-- `11-28 13:40` 반도체 호황의 역설 | 기획특집 | 광장 - 뉴시스 — *뉴시스*
-- `11-28 13:38` 'SK하이닉스 협력사' BKM, CNS시스템즈의 특허 1건 침해 입증 무산 - 지디넷코리아 — *지디넷코리아*
-- `11-28 13:32` 반도체 호황에 금리 올린 한은…추가 긴축은 안갯속 - 스페셜경제 — *스페셜경제*
-- `11-28 12:59` AI 열풍에 반도체만 봤는데…K기업, 470억 쏟는 사업 뭐길래 - 한국경제 — *한국경제*
-- `11-28 12:07` 지식재산처, 반도체·이차전지 현장 소통…기업 IP 경쟁력 강화 - 쿠키뉴스 — *쿠키뉴스*
-- `11-28 12:00` 메모리주, 더 떨어질까 반등할까…2027년 업황에 답이 있습니다 [2027 메모리 반도체]｜Global Money Club - 중앙일보 — *중앙일보*
-- `11-28 11:56` 국민銀 "내년 평균 환율 1,320원…상고하저에 1,200원대도" - KB Think — *KB Think*
+- `11-30 12:07` 반도체 주춤‥10월 생산·소비·투자 '모두 감소' - MBC 뉴스 — *MBC 뉴스*
+- `11-30 12:07` 한은 "반도체 호황, 특정 산업·기업 집중…공급망 위험 줄이고 파급효과 높여야" - 아시아경제 — *아시아경제*
+- `11-30 12:05` 삼전닉스·메모리 반도체에 쏠린 ‘집중형 호황’… “온기늦게 퍼지고 충격에 취약” - Chosunbiz — *Chosunbiz*
+- `11-30 12:00` 한은 "AI 반도체 호황에도 국내 파급 제한…기업이익 81% 두 곳 집중" - 연합인포맥스 — *연합인포맥스*
+- `11-30 12:00` "D램·HBM·낸드 수성 골든타임 1~2년…K-반도체 위기 경고" - 연합뉴스 — *연합뉴스*
+- `11-30 12:00` 한은 "반도체 호황 국내파급 제한적…미국 수요 꺾이면 큰 충격" - 연합뉴스 한민족센터 — *연합뉴스 한민족센터*
+- `11-30 12:00` [기자수첩] 반도체 ‘낙수효과’ 기대 줄여야…관광객 유치 시급 - 매일일보 — *매일일보*
+- `11-30 12:00` ‘반도체 낙수효과’ 없고 삼전·닉스 급여만 늘었다…한은 “수출 규모보단 성과 확산에 초점” - 한겨레 — *한겨레*
 
 ## 🇰🇷 금융주
-- `11-28 11:27` iM금융그룹, 차기 회장 후보 3명 압축...황병우·외부 은행장 출신 2명 - 국제뉴스 — *국제뉴스*
-- `11-28 10:50` iM금융지주 차기 회장 후보군 3명으로 압축…황병우·외부 은행장 출신 2명 - 대구MBC — *대구MBC*
-- `11-28 10:24` [스테이블코인 어디로] '15% 룰' 완화 땐 컨소시엄 '맏형' 경쟁 가열 : 네이버 블로그 - Naver Blog — *Naver Blog*
-- `11-28 09:00` 임종룡 2기 우리금융, 비은행 수익성 강화…자회사 CEO 인사 '안정 속 변화' 선택 - 데일리한국 — *데일리한국*
-- `11-28 08:10` 금융위, 30일 5대 금융지주 회장 긴급 소집···‘10兆 증안펀드’ 가동 준비 - 시사저널e — *시사저널e*
-- `11-27 21:02` iM금융지주 회추위 최종 후보 3명 선정...황병우 회장 포함 - Tbc.co.kr — *Tbc.co.kr*
-- `11-27 20:33` 스페인 총선 결과, 은행주에 어떤 영향 미칠까? By Investing.com - Investing.com 한국어 — *Investing.com 한국어*
-- `11-27 20:06` [현장+] "몇 초만 맡겨도 예금 이자"…5대 금융지주, AI·블록체인 혁신 경쟁 - 블루밍비트 — *블루밍비트*
+- `11-30 12:07` 부산시·BNK금융그룹, 500억원 규모 '해양수도 벤처펀드' 조성 - 프레시안 — *프레시안*
+- `11-30 12:03` 증안펀드 20조+α 확대…6년 만에 납입 착수 - https://www.2news.co.kr/ — *https://www.2news.co.kr/*
+- `11-30 11:56` 증안펀드, 오늘부터 납입…실제 투입 땐 글로벌 금융위기 이후 처음(종합) - 뉴스1 — *뉴스1*
+- `11-30 11:41` 금융위, 금융지주 회장 긴급 소집…10조원대 증안펀드 가동 주목 - ER 이코노믹리뷰 — *ER 이코노믹리뷰*
+- `11-30 11:32` 금융위, 5대 금융지주 긴급 소집…10.76조 증안펀드 가동 주목 - 컨슈머타임스 — *컨슈머타임스*
+- `11-30 11:30` [영리치의 선택은 '보험사 WM'④]은행·증권·보험 '원팀'…금융지주 동맹전략 - www.ebn.co.kr — *www.ebn.co.kr*
+- `11-30 11:29` 뉴스핌 - 뉴스핌 — *뉴스핌*
+- `11-30 11:28` 증안펀드 규모 확대한다…기존 10.7조원 오늘부터 납입(종합) - 매일경제 마켓 — *매일경제 마켓*
 
 ## 🇰🇷 정책·거시
-- `11-28 11:19` [다음주 경제] 증시 안정 대책 논의…잠재성장률 상향·예산안 처리 관심 - 산경투데이 — *산경투데이*
-- `11-27 19:14` 법원, '10·15 부동산 대책' 취소소송서 정부 손… 국민의힘 패소 - 한국일보 — *한국일보*
-- `11-27 17:31` 국힘 '10·15 대책' 취소소송 패소…法 "시장 안정 더 중요" - 스페셜타임스 — *스페셜타임스*
-- `11-27 17:24` 국힘 '10·15 대책' 취소소송 패소…法 "시장 안정 더 중요"(종합) - 연합뉴스 — *연합뉴스*
-- `11-27 17:15` 국힘 '10·15 부동산 대책 취소' 소송 패소…法 "정책적 판단"(종합) - 뉴시스 — *뉴시스*
-- `11-27 16:53` 법원, '10·15 부동산 대책' 적법 판단…국민의힘 패소 - 경제타임스 — *경제타임스*
-- `11-27 16:15` 10·15 부동산 대책 취소소송, 국민의힘 패소… 청구 기각 - 아주경제 — *아주경제*
-- `11-27 15:10` '토허제' 담은 10·15 부동산 대책 취소 소송서 국민의힘 패소 - 시사포커스 — *시사포커스*
+- `11-30 04:30` 이 대통령 "부동산 과도한 하락 대비해야... 전월세 대책 마련도 지시" - 한국일보 — *한국일보*
+- `11-29 22:29` 李대통령 "핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중" - 매일일보 — *매일일보*
+- `11-29 20:54` 이재명 대통령, 핵심지 집값 급락에 선제적 대책 검토 지시 - Dosya Haber — *Dosya Haber*
+- `11-29 18:50` 李대통령 "핵심지역 집값 놀라울 정도로 하락...전월세 대책 준비" - 중앙이코노미뉴스 — *중앙이코노미뉴스*
+- `11-29 18:45` 이 대통령 "핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중"(종합) - 뉴시스 — *뉴시스*
+- `11-29 18:30` 이 대통령 "핵심지역 부동산 놀랄정도 떨어져…전월세 대책 준비중" - 진일보 | 전남일보 — *진일보 | 전남일보*
+- `11-29 17:54` 李대통령 "집값 급락 대비 공공매입 검토…전월세 대책도 준비 중"(종합) - 연합인포맥스 — *연합인포맥스*
+- `11-29 16:49` 이 대통령 '핵심지 부동산 하락'…실무 대책 지시 : 부동산 - 재경일보 — *재경일보*
 
 ## 🌍 AI·빅테크
-- `11-28 05:55` Michael Kao: Bank of Nvidia faces national security scrutiny amid slowing AI financing - Traders Union — *Traders Union*
-- `11-28 03:20` OpenAI countersues Apple for stealing trade secrets - Financial Times — *Financial Times*
-- `11-28 02:52` The AI Sell-Off - What Happened?｜The Plain Bagel - BigGo Finance — *BigGo Finance*
-- `11-28 01:05` Ives Sees Nvidia's China Exposure Capped at 20% of Revenue as Munster Says AI Trade Stuck in 'Penalty Box' - BigGo Finance — *BigGo Finance*
-- `11-28 01:00` Bankers in Asia Face an AI Financing Hangover - Bloomberg.com — *Bloomberg.com*
-- `11-28 00:22` All these Nvidia headlines are just noise: Why you should keep watching AI spending - Yahoo Finance — *Yahoo Finance*
-- `11-27 23:13` Nvidia’s Blackwell AI hardware turns up in Shanghai loan filings - Digg — *Digg*
-- `11-27 22:47` AI Needs More Than Nvidia Chips. This Stock Could Benefit - Yahoo Finance — *Yahoo Finance*
+- `11-30 07:23` Nvidia Demands Neocloud Customer Lists Before GPUs - explainx.ai — *explainx.ai*
+- `11-30 02:58` Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week - Yahoo Finance — *Yahoo Finance*
+- `11-30 00:12` Nvidia (NVDA) Tied To $44 Billion AI Satellite Financing With New Risks - Simply Wall St — *Simply Wall St*
+- `11-29 23:05` Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build? - Yahoo Finance — *Yahoo Finance*
+- `11-29 20:00` Is Nvidia a generational buying opportunity — or the AI trade's biggest trap? - Yahoo Finance — *Yahoo Finance*
+- `11-29 07:35` The AI GPU Paradox: Nvidia, AMD and Intel Diverge on Supercomputing Strategy - BigGo Finance — *BigGo Finance*
+- `11-29 04:55` Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock. - Barchart.com — *Barchart.com*
+- `11-29 00:02` $14 Million Loan Exposes Nvidia’s Restricted AI Chips in China - ProPakistani — *ProPakistani*
 
 ## 🌍 연준·금리
-- `11-28 10:10` Fed Rate Hike Odds Rise To Almost 100%: Can AI Selloff Force A Rethink? - TalkMarkets - Howl.Link — *Howl.Link*
-- `11-28 09:17` Gold rebounds 2.4% on 27 Nov as traders weigh Fed rate rises - Nation Thailand — *Nation Thailand*
-- `11-28 09:14` Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031 - KuCoin — *KuCoin*
-- `11-28 07:32` President Trump floats 10 percent credit card interest rate cap - WSFA — *WSFA*
-- `11-28 06:41` Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide - Around Prague — *Around Prague*
-- `11-28 04:30` USD to EUR Forecast: Can the US Dollar Reach Parity With the Euro in 2027? - Coinpaper — *Coinpaper*
-- `11-27 19:22` Treasury yields are higher as investors look ahead to payroll data - CNBC — *CNBC*
-- `11-27 18:06` The Latest Interest Rate Forecast Is In, and It Spells Trouble for a Historically Expensive AI-Driven Bull Market - The Motley Fool — *The Motley Fool*
+- `11-30 12:24` Rupiah Starts Week Weaker Amid Rising Fed Rate Hike Bets - Tempo.co English — *Tempo.co English*
+- `11-30 11:37` US Fed enters quiet period as policymakers see inflation broadening - The National — *The National*
+- `11-30 10:53` Bitcoin Climbs Above $60,000 as Stocks Gain - Wisevoter — *Wisevoter*
+- `11-30 10:44` Markets Face Fed Rate Risks and Nvidia Congressional Hearings - Demokratis.co.id — *Demokratis.co.id*
+- `11-30 10:44` Markets Face Fed Rate Risks and Nvidia Congressional Hearings - SuaraGarut.ID — *SuaraGarut.ID*
+- `11-30 10:44` Markets Face Fed Rate Hike Risks as Nvidia Testifies - cwibc.co.id — *cwibc.co.id*
+- `11-30 08:50` iM Securities sees Huang testimony and Fed meeting shaping year-end stocks - Chosunbiz — *Chosunbiz*
+- `11-30 06:05` The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 유가·지정학
-- `11-28 12:59` OIL PRICE WATCH: Diesel, kerosene may see up to P3.70/L rollback on Dec. 1 - ABS-CBN — *ABS-CBN*
-- `11-28 12:39` Two oil tankers catch fire after hitting mines in Strait of Hormuz - 巴士的報 — *巴士的報*
-- `11-28 11:29` OIL PRICE WATCH: Diesel, gasoline price cut likely on Dec. 1 - ABS-CBN — *ABS-CBN*
-- `11-28 10:11` OPEC+ set to keep oil output targets steady amid Iran war uncertainty - Iran International — *Iran International*
-- `11-28 09:00` Wasted Wind and Solar Power Could Run Factories and Data Centers - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `11-28 08:51` Iraq oil smuggling clampdown threatens ties with Kurds, Iran - Arab News — *Arab News*
-- `11-28 07:29` Iran Says Oil Tanker Explodes After Hitting Naval Mine In Hormuz, Issues Fresh Warning To US Ships - The Times of India — *The Times of India*
-- `11-28 05:22` Brent Oil Ends Its Losing Streak As Hormuz Risks Grow - Finimize — *Finimize*
+- `11-30 11:45` India's Premier Energies Targets Space Solar With German Investment - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `11-30 11:04` Invictus Energy Set to Drill 1.2 Tcf Gas Prospect in Zimbabwe - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `11-30 10:52` OPEC+ delays 2027 oil quota decision amid Iran war - Iran International — *Iran International*
+- `11-30 10:45` OIL PRICE ROLLBACK! ⛽︎ Motorists should expect a sigh of relief this week as another round of pump price rollback will be implemented. Visit gmanetwork.com/news for more updates. - Facebook — *Facebook*
+- `11-30 10:43` Oil heads for first monthly loss in five on Middle East exports - Reuters — *Reuters*
+- `11-30 10:42` United Oil Dividend Fund Price, U0DF Price, Live Charts, and Marketcap - Coinbase — *Coinbase*
+- `11-30 09:56` Meritz Securities Raises South Korea's S-Oil Target Price 4%, Lifts Next-Year Operating Profit Forecast 25% - BigGo Finance — *BigGo Finance*
+- `11-30 09:06` Oil set for first monthly drop since June as global supply rises, nears pre-Iran war levels - The Business Times — *The Business Times*
 
 ## 🌍 시장 전반
-- `11-28 10:25` South Korean Stocks Surge As Policy Support Hopes, Tech Rally Lift Kospi 4.34% - BusinessToday Malaysia — *BusinessToday Malaysia*
-- `11-28 07:42` Stocks Rally Hard This 2026 Thanksgiving Week - Pension Pulse blog — *Pension Pulse blog*
-- `11-28 07:18` Chip, cybersecurity stocks attractive post-selloff, market expert says - marketscreener.com — *marketscreener.com*
-- `11-28 07:13` Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - The Motley Fool — *The Motley Fool*
-- `11-28 06:10` Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters — *Reuters*
-- `11-28 05:58` China’s Cabinet Stresses Market Support in Rare Midday Statement - Bloomberg.com — *Bloomberg.com*
-- `11-28 04:08` FuelCell Energy climbs 8% alongside broad market rally (FCEL:NASDAQ) - Seeking Alpha — *Seeking Alpha*
-- `11-28 04:07` Astera Labs climbs 9% amid broad rally in technology shares (ALAB:NASDAQ) - Seeking Alpha — *Seeking Alpha*
+- `11-30 11:54` Japan's Nikkei rises as AI shares, domestic-demand plays rally - marketscreener.com — *marketscreener.com*
+- `11-30 11:51` Asian shares extend rally as investors eye Nvidia woes, US jobs data - Business Standard — *Business Standard*
+- `11-30 11:36` Asian Stocks Rise as Chips Fuel Tech Rally - marketscreener.com — *marketscreener.com*
+- `11-30 11:32` Dollar hovers near 20-month high on AI rally, bets on tighter Fed policy - Business Standard — *Business Standard*
+- `11-30 11:12` KOSPI Reclaims 5,000 As Semiconductors Drive Rally - Businesskorea — *Businesskorea*
+- `11-30 11:06` Futures Rise; SpaceX-Tesla Deal Seen Soon - Investor's Business Daily — *Investor's Business Daily*
+- `11-30 11:06` 2027 could finally see a true emerging-market rally: Harsh Gupta Madhusudan - Business Standard — *Business Standard*
+- `11-30 10:51` Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Yahoo Finance — *Yahoo Finance*
