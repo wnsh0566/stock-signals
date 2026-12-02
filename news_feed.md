@@ -1,84 +1,85 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-02 15:42 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-03 02:45 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-02 15:37` 코스피, 1.22% 오른 5340선 마감 - 서울경제TV — *서울경제TV*
-- `12-02 15:24` 코스피 나흘째 상승 중인데…외국인, 장바구니에 뭘 담았나 - 매일경제 마켓 — *매일경제 마켓*
-- `12-02 15:19` "이제 주식창 켤 때"…코스피 9300 전망에 개미 탈출 기대 커졌다 [분석+] - 한국경제 — *한국경제*
-- `12-02 14:59` 이례적이었던 코스피 '반토막' 조정…"12월은 반등 본격화" - 한국경제 — *한국경제*
-- `12-02 14:50` 대만, 증시안정기금 최대 4배 확대 검토…80조원 규모 - KB Think — *KB Think*
-- `12-02 14:48` 코스피 장중 3% 급등...20만 전자·130만 닉스 회복 - YTN — *YTN*
-- `12-02 14:40` [오후시황] 엔비디아 칩 유출 인정, 中 배터리 약세 여파...코스피 다시 5300대로 - 한국경제 — *한국경제*
-- `12-02 14:37` 증안펀드 등장에 코스피 반등...산타랠리 가능할까 - 스트레이트뉴스 — *스트레이트뉴스*
+- `12-03 01:15` 코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망' - 한국경제 — *한국경제*
+- `12-03 00:57` 뉴욕증시, 반도체주 약세에 혼조 출발… 다우 오르고 나스닥 하락 - Chosunbiz — *Chosunbiz*
+- `12-03 00:08` 뉴욕증시, AI 관련주 매도세에 혼조 출발 - 연합뉴스 — *연합뉴스*
+- `12-02 23:04` 코스피 5,221 반등에도 변동성 대비는 필수! 10만 원으로 13만 원 체감 효과 내는 '고향사랑기부제 위기브' - 고향사랑기부제 위기브 — *고향사랑기부제 위기브*
+- `12-02 21:45` 청문회 선 젠슨 황 “스파이 몰랐다”…트럼프 “내가 증시 붕괴 막아” - KBS 뉴스 — *KBS 뉴스*
+- `12-02 21:09` 코스피, 외국인 ’사자’에 5거래일 연속 상승 - 연합뉴스TV — *연합뉴스TV*
+- `12-02 19:22` ‘상장 철회’까지…증시 급락에 IPO도 ‘꽁꽁’ - KBS 뉴스 — *KBS 뉴스*
+- `12-02 19:13` [亞증시-종합] 기술주 매수세에도 혼조…日·中↑홍콩·臺↓ - 연합인포맥스 — *연합인포맥스*
 
 ## 🇰🇷 반도체·HBM
-- `12-02 15:40` 인천 시스템반도체·의약품 수출 국내 1위··· 25년간 연평균 8.7% 성장 - 인천투데이 — *인천투데이*
-- `12-02 15:38` SK에코플랜트, 반도체 투자 확대 수혜…하이닉스 청주 M17 연내 착공 가능성은 - 오피니언뉴스 — *오피니언뉴스*
-- `12-02 15:34` 곽동신 회장, 한미반도체 주식 100억원 추가 매수 완료 - 지디넷코리아 — *지디넷코리아*
-- `12-02 15:24` [단독] 이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다 - 지디넷코리아 — *지디넷코리아*
-- `12-02 15:19` 한국·대만 '반도체 동맹' 기대…양국 경제협력위원회 개최 - 연합인포맥스 — *연합인포맥스*
-- `12-02 15:17` SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다 - 지디넷코리아 — *지디넷코리아*
-- `12-02 15:15` 세계 메모리 반도체 시장 1조 달러 돌파… 반도체 산업 지형이 바뀐다 - 한국일보 — *한국일보*
-- `12-02 15:12` 젠슨 황 "中 반도체 우회 수출·기밀 유출 없었다" - 디일렉 — *디일렉*
+- `12-03 02:34` 미 국무장관 “반도체 중국 유입 책임소재 규명해야” - KBS 뉴스 — *KBS 뉴스*
+- `12-03 02:19` 호남권 반도체 팹 건설인력 1만2,000명 온다… 전남광주시, 인접 시·군과 주거대책 맞손 - 호남타임즈 — *호남타임즈*
+- `12-03 01:45` GLO Pick｜美 반도체 봉쇄에 중국 암시장 폭등…B300 서버 300만 달러 - OBC 뉴스 — *OBC 뉴스*
+- `12-03 01:33` 美국무 "반도체 中 유입 책임소재 규명해야…재발방지 중요" - 연합뉴스 — *연합뉴스*
+- `12-03 00:34` "기존 장비 수리·유지 보수까지 규제" 美, 中 반도체 산업 명줄 끊기 나서 - 조선일보 — *조선일보*
+- `12-03 00:30` 삼성전자 7만원·SK하이닉스 25만원 때와 닮았다?…美서 포착된 반도체 호황 신호 - 데일리25 — *데일리25*
+- `12-03 00:28` AI·반도체가 끌어올린 韓 잠재성장률⋯ 2.3→ 2.4%로 반등 - 국민일보 — *국민일보*
+- `12-03 00:20` SK하이닉스(000660) - 매일경제 마켓 — *매일경제 마켓*
 
 ## 🇰🇷 금융주
-- `12-02 15:28` 하나금융지주, 국민연금 보유주식 476,788주 감소… 지분율 8.94%에서 8.83%로 - 파이낸스투데이 — *파이낸스투데이*
-- `12-02 15:26` [금융지주 풍향계] 하나금융, CDP 기후변화 평가 최고등급 획득 外 - 에너지경제신문 — *에너지경제신문*
-- `12-02 15:14` 금융사고 '족쇄' 풀린 금융지주…6조 자본 여력 확대 - www.ebn.co.kr — *www.ebn.co.kr*
-- `12-02 15:05` [이슈분석] 은행장 인선에 부는 분권화 바람...금융지주 '제왕적 경영' 끝날까 - 핀포인트뉴스 — *핀포인트뉴스*
-- `12-02 15:02` 김용범 하마평이 부른 농협금융지주 관치·이해충돌 논란 - 시사뉴스 — *시사뉴스*
-- `12-02 14:44` BNK금융, 지역 과학인재 50명에 장학금 전달 - PRESS9 — *PRESS9*
-- `12-02 14:04` iM금융그룹, ‘희망 2027 나눔캠페인 출범식’ 참여…기부금 9억원 전달 - 더나은미래 — *더나은미래*
-- `12-02 13:58` iM뱅크 제재 뒤 황병우 회장 성과급…내부통제 감점 없어 - 스페셜경제 — *스페셜경제*
+- `12-03 01:07` 하나은행장에 강성묵 낙점…증권 수장 은행 복귀 - OBC 뉴스 — *OBC 뉴스*
+- `12-03 00:10` [금융지주 임원 인사 전망] [농협금융] 강태영 연임 도전…강호동 체제서 중용된 인사들 각축 : 네이버 블로그 - Naver Blog — *Naver Blog*
+- `12-03 00:02` 하나금융그룹, 하나은행장 강성묵·하나카드 대표 오정택 추천 - 진일보 | 전남일보 — *진일보 | 전남일보*
+- `12-02 23:04` 차기 하나은행장에 강성묵 하나증권 사장, 하나카드 사장에 오정택 추천 - 이투데이 — *이투데이*
+- `12-02 22:57` BNK 턱밑 쫓아온 JB, 내실 다지는 iM…지역 금융지주 3色 경쟁 - 뉴스락 — *뉴스락*
+- `12-02 22:41` [금융 라운지] 차기 하나은행장에 강성묵 낙점…세대교체보다 '경륜' 택했다 - https://www.moneystorm.kr/ — *https://www.moneystorm.kr/*
+- `12-02 22:29` 하나금융그룹, 관계회사 CEO 후보 추천 단행 - 내외일보 — *내외일보*
+- `12-02 22:24` BNK금융지주, 부산·경남은행 통합 검토 본격화…경남은행 노조 반발 - 뉴스1 — *뉴스1*
 
 ## 🇰🇷 정책·거시
+- `12-02 18:39` 김포 위반건축물 1,000여건...양성화 대책 마련 촉구 - 팩트공감 — *팩트공감*
 - `12-01 20:30` 이재명 대통령, 한국은행 기준금리 인상에 “불가피하지만 부정적 파장 최소화 대책 적극 강구해야” - 시사뉴스 — *시사뉴스*
 - `12-01 17:20` 서울 집값은 왜 오르는가…신간 '부동산 투자 불변 3대 법칙' - 한국경제 — *한국경제*
 - `12-01 15:36` 한은 기준금리 3.25%로 껑충, 이재명 대통령 "고금리 파장 최소화 대책 강구" 🏦📈 - 뉴닉 — *뉴닉*
 - `12-01 15:12` "정부가 집값 잡는다는 말이 더 불안" … 대책에 지친 서울 민심 - 뉴데일리 — *뉴데일리*
 - `12-01 11:22` 이 대통령 “고금리 파장 최소화할 대책 강구”…한은 기준금리 3.25% 인상 - 주간한국 — *주간한국*
-- `11-30 18:40` 李 "핵심지 집값 황당할 정도로 하락" 고민정 "전월세 대책 기대" - 한국경제 — *한국경제*
+- `12-01 08:20` [오늘의 브릿지경제 1면] “균형발전·수요분산, 가장 근본적인 집값 대책”…2026 브릿지 부동산 포럼 - 브릿지경제 — *브릿지경제*
 
 ## 🌍 AI·빅테크
-- `12-02 14:03` AI debt selloff exposes growing divide in financing its growth - Reuters — *Reuters*
-- `12-02 13:59` Potential implosion of Nvidia, AI could be worse than Enron: Author - NewsNation — *NewsNation*
-- `12-02 13:33` OpenAI’s $45B Annual Burn, Shrinking Financing Scale Put Its $1T Valuation at Risk - 36Kr — *36Kr*
-- `12-02 11:41` Nvidia faces new congressional push to curb China's access to AI chips - The Standard (HK) — *The Standard (HK)*
-- `12-02 10:57` Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built - Yahoo Finance — *Yahoo Finance*
-- `12-02 09:00` OpenAI Jalapeño Chips: 300 MW SB Energy Talks - explainx.ai — *explainx.ai*
-- `12-02 07:00` WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era - Yahoo Finance — *Yahoo Finance*
-- `12-02 06:25` Cerebras stock soars more than 17% on news of team-up with Nvidia - Yahoo Finance — *Yahoo Finance*
+- `12-03 01:14` SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost? - Investor's Business Daily — *Investor's Business Daily*
+- `12-02 22:53` Huang acknowledges AI chips have been diverted to China in congressional hearing - Yahoo Finance — *Yahoo Finance*
+- `12-02 22:30` How Nvidia and Amazon are chasing China's open-source AI lead - Yahoo Finance — *Yahoo Finance*
+- `12-02 21:34` Potential implosion of Nvidia, AI could be worse than Enron: Author - NewsNation — *NewsNation*
+- `12-02 20:14` OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy’s Texas Data Centre - Yahoo Finance — *Yahoo Finance*
+- `12-02 19:15` Donald Trump Jr.'s 1789 Capital backed 5 of the same AI companies as Nvidia, drawing Democratic concerns - Yahoo Finance — *Yahoo Finance*
+- `12-02 19:14` OpenAI's funding ambitions hit by investor doubts - Computing UK — *Computing UK*
+- `12-02 19:05` HPE and Nvidia expand AI agent management and cost visibility tools - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 연준·금리
-- `12-02 15:30` Gold in Domestic Commodity Market Declined 0.09% Ahead of US Federal Reserve’s Policy Decision, Brent at USD 95.01 - Analytics Insight — *Analytics Insight*
-- `12-02 15:15` Silver Rate Today: Prices Crash Over Rs. 2,000 Amid Strong Dollar - Analytics Insight — *Analytics Insight*
-- `12-02 15:03` October CPI Data Reinforces Case for December Rate Hike as Inflation Pressures Persist - Vocal — *Vocal*
-- `12-02 14:41` Nifty December Rally at Risk as RBI Rate Decision and Fed Signals Loom - Kotak Neo — *Kotak Neo*
-- `12-02 14:38` Northern Star Resources (ASX:NST): Can Gold Hold US$3,600 as Federal Reserve Rate-Rise Bets Build? - Kalkine — *Kalkine*
-- `12-02 14:28` Federal Reserve finalizes FedNow rule allowing payment intermediaries - JournalArta — *JournalArta*
-- `12-02 13:47` Will the Federal Reserve begin cutting interest rates by the end of next year? Traders are placing heavy bets. - 富途牛牛 — *富途牛牛*
-- `12-02 13:33` Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ — *WSJ*
+- `12-03 02:40` Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank — *Chase Bank*
+- `12-03 01:32` Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com — *Bloomberg.com*
+- `12-03 01:22` Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ — *WSJ*
+- `12-03 01:00` December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks - BeInCrypto — *BeInCrypto*
+- `12-03 01:00` A trader just placed a $18K bet on a Fed rate increase after the January 2027 meeting - Quiver Quantitative — *Quiver Quantitative*
+- `12-03 01:00` A trader just placed a $10K bet on a 50+ bps Fed rate increase in December - Quiver Quantitative — *Quiver Quantitative*
+- `12-03 00:33` Fed: Three rate hikes expected as inflation stays in focus – TD Securities | FXStreet - شبكة تواصل الإخبارية — *شبكة تواصل الإخبارية*
+- `12-03 00:06` Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now? - Livemint — *Livemint*
 
 ## 🌍 유가·지정학
-- `12-02 15:38` Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC — *CNBC*
-- `12-02 15:36` Petroleum Association Calls for Phased Normalization of Oil Price Cap - 조선일보 — *조선일보*
-- `12-02 15:30` Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-02 15:14` Azeri Light oil price surpasses $105 per barrel in Italy - AzerNews — *AzerNews*
-- `12-02 14:58` Natural Gas and Oil Forecast: Brent Eyes $96.51 as Hormuz Mines Lift Oil - FXEmpire — *FXEmpire*
-- `12-02 14:53` WTI Price Forecast: Breakout Strengthens as Crude Oil Targets $91 - FXEmpire — *FXEmpire*
-- `12-02 14:48` Iran Smuggles $1 Billion In Oil Right Through The US Blockade - https://houseofsaud.com/ — *https://houseofsaud.com/*
-- `12-02 14:28` Oil extends gains on Strait of Hormuz attacks, rising supply tempers rally - The Times of India — *The Times of India*
+- `12-03 02:41` Treasury says 100-day sanctions campaign has halted Iran’s oil trade, crashed currency - Florida’s Voice — *Florida’s Voice*
+- `12-03 02:30` EU Moves to Scrap Its 90% Gas Storage Mandate - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-03 02:00` Iran War Energy Shock Threatens to Force Another UK Rate Hike - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-03 01:14` Oil extends rally as mounting attacks on Gulf shipping raise supply concerns - Yahoo Finance — *Yahoo Finance*
+- `12-03 01:12` Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-03 00:39` Oil Prices Climb Despite Crude Inventory Build - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-03 00:35` Oil prices rise as Hormuz attacks outweigh supply glut fears - ET Chemicals — *ET Chemicals*
+- `12-03 00:30` Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
-- `12-02 14:41` Nifty December Rally at Risk as RBI Rate Decision and Fed Signals Loom - Kotak Neo — *Kotak Neo*
-- `12-02 14:02` Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-02 13:55` AI Stock Plunge Rebound: Markets Front-Run Year-End Rally as South Korean, Taiwanese Chipmakers Lead Asian Gains - BigGo Finance — *BigGo Finance*
-- `12-02 13:48` DSEX hits 3-month high: What drives the rally - The Financial Express — *The Financial Express*
-- `12-02 13:23` Asian markets rally on Wall Street gains, AI stocks extend recovery - Mettis Global — *Mettis Global*
-- `12-02 13:16` Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally - Yahoo Finance — *Yahoo Finance*
-- `12-02 12:59` Asian stocks rally as Kospi jumps 3%; dollar, US yields climb on Fed bets - Business Standard — *Business Standard*
-- `12-02 12:42` Asian Stock Market Today: Kospi Surges Over 3% and Nikkei Rises 2.25% as AI and Semiconductor Stocks Rally - Kotak Neo — *Kotak Neo*
+- `12-03 02:16` US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com — *Bloomberg.com*
+- `12-03 00:20` Mortgage Applications Decline Despite Pullback in Rates and Stock Market Rally - Realtor.com — *Realtor.com*
+- `12-02 23:55` Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential - Bloomberg.com — *Bloomberg.com*
+- `12-02 23:52` Will December Deliver a Stock Market Rally? - VT Markets — *VT Markets*
+- `12-02 23:20` Stock Market Today, December 2, 2026: Stocks Waver as Investors Mourn Buffett and AI Rally Faces Pressure - Eurasia Business News — *Eurasia Business News*
+- `12-02 22:25` GitLab stock: Time for profit-taking after a 27% post-earnings rally? - Investing.com — *Investing.com*
+- `12-02 20:17` What’s Driving the Canadian Dollar’s Losing Streak? - Morningstar — *Morningstar*
+- `12-02 19:31` European shares edge up as investors focus on Fed, ECB outlook - Yahoo Finance — *Yahoo Finance*
