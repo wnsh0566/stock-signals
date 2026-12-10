@@ -1,79 +1,75 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-10 12:19 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-10 19:41 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-10 11:40` 코스피 반등과 삼성전자 모덱서스 인수까지 이시각 주요뉴스 - 연합인포맥스 — *연합인포맥스*
-- `12-10 11:33` 코스피, 장중 상승폭 축소해 5,330선…반도체주 강세 - 산경투데이 — *산경투데이*
-- `12-10 11:20` [외환] FOMC서 워시 발언에 안도…코스피 강세 속 1,310원대 후반 - 연합인포맥스 — *연합인포맥스*
-- `12-10 11:17` 코스피, 장중 오름폭 축소해 1%대 상승…코스닥은 강보합 - 매일경제 마켓 — *매일경제 마켓*
-- `12-10 11:10` 상승폭 축소한 코스피·본격적인 롤오버 장세…국고 3년 1.7bp↑ - KB Think — *KB Think*
-- `12-10 11:07` 국채선물 약세 출발…12월 FOMC 반영 속 코스피 급등·外人 순매도 - 연합인포맥스 — *연합인포맥스*
-- `12-10 11:03` 외국인 매도 전환에 코스피 상승폭 축소…5300선 등락[장중시황] - 뉴스1 — *뉴스1*
-- `12-10 11:02` 美 FOMC에 네 마녀의 날까지…연말 증시 외국인 수급 시험대 - 브릿지경제 — *브릿지경제*
+- `12-10 19:23` [亞증시-종합] 반도체주 강세에 대부분 상승…홍콩은 혼조 - 연합인포맥스 — *연합인포맥스*
+- `12-10 19:08` 코스피, 기관 매수세에 5350선 상승 마감...디앤디파마텍 14%대 ‘급락’도 - www.ksdaily.co.kr — *www.ksdaily.co.kr*
+- `12-10 19:07` [올댓차이나] 홍콩 증시, 美 금리인상 속 혼조 마감…H주 0.30%↑ - 뉴시스 — *뉴시스*
+- `12-10 18:59` [베트남 증시] 美 연준 추가 긴축 예고에 보합…철강주 HSG 자사주 매입 추진에 상한가 - 뉴스핌 — *뉴스핌*
+- `12-10 18:34` [중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승 - 연합인포맥스 — *연합인포맥스*
+- `12-10 18:11` 매파 연준과 AI 훈풍…‘슈퍼 목요일’ 후 코스피 향방은 - 서울경제TV — *서울경제TV*
+- `12-10 18:07` 코스피: 막아야 한다 [12/10 G프터눈]｜Global Money Club - 중앙일보 — *중앙일보*
+- `12-10 18:03` “오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’ - 매일경제 — *매일경제*
 
 ## 🇰🇷 반도체·HBM
-- `12-10 12:11` 외국인, 中 A주 반도체·로봇 집중 탐색 'AI·고배당'에 주목 - 뉴스핌 — *뉴스핌*
-- `12-10 12:10` 솔트웨어, 반도체 소부장 제조 특화 AI 에이전트 개발·실증 추진 - 헬로티 — *헬로티*
-- `12-10 12:04` 반도체 이익 360조원, 기업 곳간에 - 한겨레 — *한겨레*
-- `12-10 12:01` 삼성전자·SK하이닉스 개미들 주목…반도체 공급 부족 끝나는 시점 1년 앞당겨졌다 - 데일리25 — *데일리25*
-- `12-10 12:00` 반도체 독주에 제약바이오 떠난 개미들…거래대금 59조 뚝 - 데일리팜 — *데일리팜*
-- `12-10 12:00` 반도체가 키운 경상흑자…한은 "가계보다 기업저축에 주목해야" - 뉴스핌 — *뉴스핌*
-- `12-10 12:00` SK그룹, HBM 넘어 AI 인프라로…데이터센터 사업 확장 속도 - PRESS9 — *PRESS9*
-- `12-10 12:00` 엔비디아든 구글이든 아무나 이겨라…AI 반도체 전쟁 숨은 수혜주｜Global Money Club - 중앙일보 — *중앙일보*
+- `12-10 19:23` 반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다 - 한겨레 — *한겨레*
+- `12-10 19:17` 솔트웨어, 반도체 소부장 공정서 품질 분석·예지 정비 AI 에이전트 실증 - MFG Inc — *MFG Inc*
+- `12-10 19:16` 코스피 5351 마감…반도체 강세에 5300선 회복 - 경북매일 — *경북매일*
+- `12-10 19:14` SK하이닉스, 말레이시아에 메모리 후공정 생산거점 구축 추진 - 이투데이 — *이투데이*
+- `12-10 19:12` SK하이닉스, 말레이시아에 반도체 후공정 팹 조성 - 경향신문 — *경향신문*
+- `12-10 19:01` SK하이닉스, 말레이시아에 후공정 공장 짓기로…공급망 다변화 - 아이뉴스24 — *아이뉴스24*
+- `12-10 19:01` [사설] 반도체가 채운 정부 곳간, 빈곤한 경기도 곳간 - 중부일보 — *중부일보*
+- `12-10 19:00` AMRO, 내년 韓성장률 4% 전망… 반도체 호황, 성장 견인 - 천지일보 — *천지일보*
 
 ## 🇰🇷 금융주
-- `12-10 11:56` 우리금융, 스포츠 유망주에 국가대표선수촌 체험 지원 - PRESS9 — *PRESS9*
-- `12-10 11:53` iM금융지주, 가족친화인증 획득 - 경북신문 — *경북신문*
-- `12-10 11:49` [정책 비하인드] 금융지주 회장, 3연임 금지 대신 '75%룰'... 개혁인가, 위헌 피한 미완의 절충인가 - 시장경제신문 — *시장경제신문*
-- `12-10 11:27` iM금융지주, '가족친화인증' 획득…건강한 조직문화 조성 결실 - 아시아뉴스통신 — *아시아뉴스통신*
-- `12-10 11:16` [대구소식]iM금융지주, 가족친화인증 획득 등 - 뉴시스 — *뉴시스*
-- `12-10 10:41` NH농협금융, 지주·은행·생명·손보 부장급 57명 인사 단행 - 더트래커 — *더트래커*
-- `12-10 10:40` NH농협금융, 지주·계열사 부장급 인사…57명 보직 배치 - 뉴스포스트 — *뉴스포스트*
-- `12-10 10:36` [인사] NH농협금융지주 - 한국금융신문 — *한국금융신문*
+- ⚠️ 수집 실패: HTTPError
 
 ## 🇰🇷 정책·거시
+- `12-10 16:28` 고가주택 주담대 문턱 더 높아진다…부동산 종합대책 후속 조치 - 매일경제 — *매일경제*
+- `12-10 12:12` 李 "거품은 결국 꺼진다"‥부동산 급락 대책 점검 지시 - MBC 뉴스 — *MBC 뉴스*
+- `12-10 11:30` 외교부·국방부도 세종 간다더니…첫 문턱부터 난항 [부동산360] - 헤럴드경제 — *헤럴드경제*
 - `12-10 11:20` "모든 거품은 결국 꺼진다" 이 대통령, 부동산 급락 대책 점검 지시 - MBC 뉴스 — *MBC 뉴스*
 
 ## 🌍 AI·빅테크
-- `12-10 11:06` Why is Nvidia CEO Jensen Huang taking a $1 annual salary despite his $111 billion fortune? - شبكة تواصل الإخبارية — *شبكة تواصل الإخبارية*
-- `12-10 10:41` Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters — *Reuters*
-- `12-10 10:38` Nscale to temporarily pause work at West Virginia AI campus over financing delays - Reuters — *Reuters*
-- `12-10 10:30` Apollo CEO Warns: "Entire AI Ecosystem Dependent on Nvidia Is at Risk" - 재경일보 — *재경일보*
-- `12-10 10:07` Neocloud spending forecast cut 41% amid tight financing: Nvidia - Crypto Briefing — *Crypto Briefing*
-- `12-10 09:55` Apollo's Rowan Warns Nvidia's Financing Pullback Could Stall the AI Boom - BigGo Finance — *BigGo Finance*
-- `12-10 07:51` Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads - Bloomberg.com — *Bloomberg.com*
-- `12-10 07:07` Nvidia Warns AI Computing Neoclouds May Face Financing Delays, Filing Says - marketscreener.com — *marketscreener.com*
+- `12-10 19:30` The Bank of Nvidia: When the Money Stops, So Do the Bulldozers - The Dark Side Of The Boom — *The Dark Side Of The Boom*
+- `12-10 19:26` Apollo CEO warns Nvidia turmoil threatens AI investment boom - Private Equity Wire — *Private Equity Wire*
+- `12-10 18:53` Nvidia-backed CoreWeave prepares for an AI winter - Yahoo Finance Singapore — *Yahoo Finance Singapore*
+- `12-10 18:36` US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com — *Bloomberg.com*
+- `12-10 18:28` Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters — *Reuters*
+- `12-10 18:00` Nvidia reveals the scale of its troubles: Export restrictions, financial risks, and scandals surrounding Jensen Huang - NEWS.am TECH — *NEWS.am TECH*
+- `12-10 16:51` Nvidia files delayed financial report amid ongoing crisis - NEWS.am TECH — *NEWS.am TECH*
+- `12-10 16:00` Nvidia-backed Nscale halts $45B Anthropic data center over financing delays - Crypto Briefing — *Crypto Briefing*
 
 ## 🌍 연준·금리
-- `12-10 11:44` Fed raises rates again, defying Trump’s demand for a cut - The Washington Post — *The Washington Post*
-- `12-10 11:33` Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com — *Bloomberg.com*
-- `12-10 11:27` Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters — *Reuters*
-- `12-10 11:25` What a Fed rate hike means for your mortgage, car loan and credit cards - The Washington Post — *The Washington Post*
-- `12-10 11:15` Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News — *ABC11 News*
-- `12-10 11:04` KTIC 840 AM/98.3 FM/98.7 FM - Federal Reserve raises rates again, with 2 more hikes expected in 2027 - Rural Radio Network — *Rural Radio Network*
-- `12-10 10:45` Live updates: Federal Reserve lifts key interest rate, signals more hikes despite Trump’s pressure - Dallas News — *Dallas News*
-- `12-10 10:28` Warsh Shrugs Off Trump and Delivers Strong Message on Inflation - Bloomberg.com — *Bloomberg.com*
+- `12-10 19:35` Federal Reserve raises key interest rate by a quarter point, signals more hikes to come in 2027 - WKYC — *WKYC*
+- `12-10 19:28` The Federal Reserve finds itself in a tricky position over rate decisions - Reuters — *Reuters*
+- `12-10 19:26` Federal Reserve lifts benchmark rate by a quarter point - ROI-NJ — *ROI-NJ*
+- `12-10 19:22` Inflation report will land a day after Fed hikes rates - ABC News - Breaking News, Latest News and Videos — *ABC News - Breaking News, Latest News and Videos*
+- `12-10 19:00` Federal Reserve lifts key interest rate - Bedford Gazette — *Bedford Gazette*
+- `12-10 18:45` How the Fed's interest rate hike could affect consumer prices - NPR — *NPR*
+- `12-10 18:18` Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift - WSJ — *WSJ*
+- `12-10 18:14` Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027 - Morningstar — *Morningstar*
 
 ## 🌍 유가·지정학
-- `12-10 12:02` Oil Price (WTI) on Dec 11, 2026 - Robinhood — *Robinhood*
-- `12-10 11:25` Hawaiian Electric Lands $3 Billion U.S. Energy Financing Commitment - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-10 10:57` Egypt raises fuel prices by 10% amid Iran war’s impact on energy markets - Crypto Briefing — *Crypto Briefing*
-- `12-10 10:32` US urges shipowners to increase oil shipments through Strait of Hormuz - FT - Iran International — *Iran International*
-- `12-10 10:00` China's Crude Buying Spree May Be Short-Lived - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-10 09:48` The US economy’s changing vulnerability to oil shocks - CEPR — *CEPR*
-- `12-10 09:00` Chevron Plans to Hold Its Permian Output Flat Through the 2030s - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-10 08:00` Scott Bessent Says Iran Will Lose All Oil Income by Month-End for the ‘First Time in 47 Years,’ ‘Undone’ by Trump: Tehran Says Hormuz Offer ‘Still on the Table’ - Yahoo — *Yahoo*
+- `12-10 19:15` India Seeks to Become a Safe Haven for Gulf Oil Transfers - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-10 18:56` Japan deepens Middle East oil ties despite Iran war risks - TradingView — *TradingView*
+- `12-10 18:39` Oil edges down on excess supply expectations - Reuters — *Reuters*
+- `12-10 18:20` What Would Iran Lose if Iraq Took Control of Its Oil and Gas? - ASHARQ AL-AWSAT English — *ASHARQ AL-AWSAT English*
+- `12-10 18:17` Japan deepens Middle East oil ties despite Iran war risks - Reuters — *Reuters*
+- `12-10 17:30` China Faces Its Biggest Oil Demand Slump on Record - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-10 17:15` Google Backs Upgrade of 16 Hydropower Plants in Japan - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-10 17:05` More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz - Bloomberg.com — *Bloomberg.com*
 
 ## 🌍 시장 전반
-- `12-10 11:05` Chinese Shares Open Higher on Wall Street Tech Rally - marketscreener.com — *marketscreener.com*
-- `12-10 10:45` Physical AI rally builds ahead of CES 2027 in South Korea as component stocks surge by double digits - BigGo Finance — *BigGo Finance*
-- `12-10 10:28` Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - Reuters — *Reuters*
-- `12-10 10:22` The 24 ASX 200 stocks that weathered every 2026 selloff - Market Index — *Market Index*
-- `12-10 10:00` Don't Let the Rally Fool You: SentinelOne Stock Is Still Undervalued - The Motley Fool — *The Motley Fool*
-- `12-10 09:41` Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily — *Investor's Business Daily*
-- `12-10 09:02` KOSPI opens 3% higher as chip stocks rally - Chosunbiz — *Chosunbiz*
-- `12-10 08:56` Samsung Electronics Up 4%, SK Hynix Up 5% in Premarket Surge; South Korean Stocks Poised for Strong 'Super Thursday' on US Chip Rally - BigGo Finance — *BigGo Finance*
+- `12-10 18:57` NSE hits Rs 6 lakh crore milestone as shares rally to record high despite market-wide losses - The Times of India — *The Times of India*
+- `12-10 18:49` India equity fund flows slump to 42-month low as November rally spurs profit taking - Reuters — *Reuters*
+- `12-10 18:29` Experian slips as Deutsche Bank downgrades stock to ’hold’ after 20% rally - Investing.com — *Investing.com*
+- `12-10 16:03` Vingroup stocks lead market rally as Pham Nhat Vuong gains nearly $1 billion - Báo VietNamNet — *Báo VietNamNet*
+- `12-10 16:01` KOSPI rises 1.7% as chip stocks rally despite hawkish Fed - Chosunbiz — *Chosunbiz*
+- `12-10 15:26` India equity fund investments hit 42-month low as investors cash in on stock gains By Reuters - Investing.com — *Investing.com*
+- `12-10 15:19` India Stock Fund Inflows Sink to Multi-Year Low in November - Bloomberg.com — *Bloomberg.com*
+- `12-10 15:13` Australian shares edge up as miners rally; bank pullback caps gains - marketscreener.com — *marketscreener.com*
