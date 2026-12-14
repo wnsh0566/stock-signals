@@ -1,79 +1,81 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-12 21:24 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-14 19:08 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-12 20:07` 2주 연속 ‘검은 금요일’…코스피 반등 열쇠는 - JTBC — *JTBC*
-- `12-12 20:04` AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성 - Investing.com 한국어 — *Investing.com 한국어*
-- `12-12 19:48` [증시] 호찌민 증시서 올해 외국인 53억 달러 순매도… 마산컨슈머에 매도 집중 - 굿모닝베트남미디어 — *굿모닝베트남미디어*
-- `12-12 18:30` ‘만스피’ 꿈꾸다 5000선 위태…2027년 코스피 반등 가를 5가지 변수 - 데일리25 — *데일리25*
-- `12-12 18:02` [주末머니]"中증시, 상반기 수출 정점…하반기엔 OO주 주목 " - 아시아경제 — *아시아경제*
-- `12-12 16:01` 또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감 - 머니투데이 — *머니투데이*
-- `12-12 15:51` ‘1만피’는커녕 ‘7천피’도 장담 못 한다?…글로벌 IB들 전망 줄하향 - 경기일보 — *경기일보*
-- `12-12 15:18` 앤트로픽(ANT), 러셀1000 편입…14일 미국 증시 개장부터 반영 - 제민일보 — *제민일보*
+- `12-14 18:40` 코스피 반등 5,100선 회복...미 AI 기업 실적발표에 촉각 - YTN — *YTN*
+- `12-14 18:39` 코스피, 기관 매수세에 5130선 상승 마감...유가 하락 항공株 ‘강세’도 - www.ksdaily.co.kr — *www.ksdaily.co.kr*
+- `12-14 18:19` [중국증시-마감] 당국 증시 부양에 상승…미중 정상회담 관망세 - 연합인포맥스 — *연합인포맥스*
+- `12-14 18:11` “코스피 팔고 코스닥 담은 외국인”…코스피 1.3%·코스닥 3.7% 상승 마감 - 디지털데일리 — *디지털데일리*
+- `12-14 18:08` [마감시황] 코스피,저가 매수세에 1.32% 반등...코스닥 3.71% 상승 - 한양경제 — *한양경제*
+- `12-14 17:50` 코스피, 5%대 급락 딛고 5100선 회복…외인 매도세에 추세 반등은 '안갯속' - www.hidomin.com — *www.hidomin.com*
+- `12-14 17:48` [도쿄증시-마감] 닛케이, AI·반도체주 강세에 2% 가까이 상승 - 연합인포맥스 — *연합인포맥스*
+- `12-14 17:42` 코스피, 1%대 반등 5100선 회복…코스닥은 3.71% 상승 - 더나은미래 — *더나은미래*
 
 ## 🇰🇷 반도체·HBM
-- `12-12 21:03` [조타수] 낸드 값 일주일 새 20% 폭락에도 반도체 호황 끝 단정 어려운 이유 - 콕스뉴스 — *콕스뉴스*
-- `12-12 21:00` 한국 진출 30주년 앞둔 트럼프, 반도체 장비 서비스 인력 늘린다 -③ - www.mfgkr.com — *www.mfgkr.com*
-- `12-12 21:00` AI 반도체는 왜 빛으로 데이터를 주고받을까 -⑥ - www.mfgkr.com — *www.mfgkr.com*
-- `12-12 21:00` 트럼프 반도체 사업 연 매출 10억 유로 이상 - ② - MFG Inc — *MFG Inc*
-- `12-12 21:00` 다이아몬드에 전기가 흐르는 길을 새기다 -⑤ - www.mfgkr.com — *www.mfgkr.com*
-- `12-12 20:49` [반도체포커스] 마이크론, 차량용 LPDDR6 세계 최초 샘플 출하…최태원 SK회장도 "무궁무진한 수요는 계속될 것" - 이코노미트리뷴 — *이코노미트리뷴*
-- `12-12 20:44` 반도체 하루 만에 부활, 브로드컴 9% 치솟았다…유가 폭락에 에너지주는 '털썩' - 콕스뉴스 — *콕스뉴스*
-- `12-12 20:21` [오케이부쌤 부동산칼럼] 호남 반도체 클러스터 250만 평 조성 추진…광주 부동산 시장에 어떤 변화 가져올까 - 패트론타임스 — *패트론타임스*
+- `12-14 19:06` 정부, ‘반도체 클러스터 지정계획’ 공고…경기도, 지자체 유치전 참전 - 기호일보 — *기호일보*
+- `12-14 19:00` 반도체머니로 버틴 단기채 시장...'차환대란' 먹구름 - 마켓인 — *마켓인*
+- `12-14 18:46` 한솔PNS, 반도체 소재 공장에 AI 입힌다…울산사업장 AX 추진 - 매일일보 — *매일일보*
+- `12-14 18:34` '800조 반도체' 성공 전략은... 송영길, 전남광주시의회 특강 - OhmyNews — *OhmyNews*
+- `12-14 18:28` 이선정의 반도체 현장 30년, '삼성에서 30년, 이제 팹 아웃' 출간 - 매일일보 — *매일일보*
+- `12-14 18:26` 전남광주통합특별시, 반도체 뒷받침할 미래에너지 산업 육성…50여 전략 과제 발굴 - 매일일보 — *매일일보*
+- `12-14 18:21` “반도체부터 AI 서버까지 핵심기술 유출 엄단”... 中 최고인민검찰원, 지식재산 침해 주요 사건 5건 공개 - 특허뉴스 — *특허뉴스*
+- `12-14 18:11` 젠슨 황 스캔들 불똥?… 美, 중국 내 한국 반도체 공장 ‘정조준’ - 서울신문 — *서울신문*
 
 ## 🇰🇷 금융주
-- `12-12 20:55` BNK금융그룹 자회사 5곳 차기 대표이사 최종 후보 선정 - 파이낸셜뉴스 — *파이낸셜뉴스*
-- `12-12 20:31` 김남구 한국투자금융 회장의 결실, 카디프생명 품고 보험업 첫발 - 파이낸셜포스트 — *파이낸셜포스트*
-- `12-12 19:55` BNK금융그룹, 5개 자회사 CEO 최종 후보 확정 - 투데이 부산 — *투데이 부산*
-- `12-12 16:20` BNK금융그룹, 자회사 5곳 대표이사 최종 후보 확정 - 이투데이 — *이투데이*
-- `12-12 14:10` 쇄신·안정 균형…BNK금융, 5개 자회사 CEO 최종 후보 확정 - 월요신문 — *월요신문*
-- `12-12 13:42` BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정 - 세계비즈 — *세계비즈*
-- `12-12 13:29` BNK금융그룹, 자회사 5곳 CEO 최종 후보 선정 - 뉴시스 — *뉴시스*
-- `12-12 13:17` BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정 - 국제신문 — *국제신문*
+- `12-14 18:56` 한국금융지주, 카디프생명 인수…중장기 WM 시너지 - 컨슈머치 — *컨슈머치*
+- `12-14 18:40` [베트남 증시] '바닥권' 유동성에 강보합 마감...은행주엔 대규모 블록딜 - 뉴스핌 — *뉴스핌*
+- `12-14 18:00` [취재후일담]우리금융 최대주주는 어쩌다 직원들이 됐을까 - 아시아투데이 — *아시아투데이*
+- `12-14 17:48` 신한·KB국민·우리카드 CEO 연임…하나카드만 ‘쇄신’ 택했다 - CEO스코어데일리 — *CEO스코어데일리*
+- `12-14 17:45` 우리금융, 청년 금융 AI 인재 56명 배출…실무형 인재 육성 - 여론과뉴스 — *여론과뉴스*
+- `12-14 17:29` 김남구 한국투자금융지주 '종합금융그룹'의 딜레마 : 보험사 인수 부담 덜었지만 키우는 게 숙제 - Howl.Link — *Howl.Link*
+- `12-14 17:21` [파이낸스워치] 돈 잘 버는 금융지주, 생산적·포용금융엔 온도차…우리금융 '두각' - 이코노미트리뷴 — *이코노미트리뷴*
+- `12-14 16:48` 한미 금리 올렸는데 은행주 9% 급락 … 예대마진의 공식이 깨졌다 - 뉴데일리 경제 — *뉴데일리 경제*
 
 ## 🇰🇷 정책·거시
-- `12-11 08:51` 재건축 속도 높인다면서 핵심 규제는 그대로… 정부 공급대책 실효성 논란 - 충청메트로 — *충청메트로*
+- `12-14 11:26` 정부, 연내 전월세 시장 안정화 추가 대책 발표 - nbn 시사경제 — *nbn 시사경제*
+- `12-13 17:03` 홍지선 “서울·경기 토허구역 재지정 무게…전월세 등 추가 대책 연내 발표” - 브릿지경제 — *브릿지경제*
+- `12-13 09:41` "부동산 투기 박멸"...'초강력' 대책 나오나 - 한경매거진 — *한경매거진*
 
 ## 🌍 AI·빅테크
-- `12-12 21:11` Nvidia faces scrutiny over its role in AI financing - Traders Union — *Traders Union*
-- `12-12 19:55` U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ — *WSJ*
-- `12-12 19:00` Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune — *Fortune*
-- `12-12 15:24` NVIDIA's "rent instead of sell" exacerbates N... - 链捕手ChainCatcher — *链捕手ChainCatcher*
-- `12-12 11:10` NVIDIA shifts to a leasing model; Nscale exacerbates "debt crisis"! AI cloud stocks suffer consecutive sharp declines, dragging down Dell as well. - 富途牛牛 — *富途牛牛*
-- `12-12 11:05` Palantir's Karp Calls Anthropic and Palantir the AI Leaders, Backs Nvidia's Huang - BigGo Finance — *BigGo Finance*
-- `12-12 10:33` Palantir CEO names two strongest AI stocks as Nvidia stock tumbles - AOL.com — *AOL.com*
-- `12-12 07:50` Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - Yahoo Finance — *Yahoo Finance*
+- `12-14 17:20` GPT-6.3 Astra gives OpenAI a boost, but its dire finances bite - Techzine Global — *Techzine Global*
+- `12-14 15:06` Nvidia: Evercore cuts price target on rising neocloud financing risks - Yahoo Finance — *Yahoo Finance*
+- `12-14 14:35` AI Chip Stocks Diverge: What Separated Nvidia's 8% Weekly Drop From Broadcom's 10% Gain - BigGo Finance — *BigGo Finance*
+- `12-14 14:21` Nvidia investors may be walking into a dangerous trap - Yahoo Finance — *Yahoo Finance*
+- `12-14 13:28` CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy? - TIKR.com — *TIKR.com*
+- `12-14 12:10` Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off - Yahoo Finance — *Yahoo Finance*
+- `12-14 10:45` US Futures Rebound After Wall Street's AI Rout; Nvidia Probe, Fed Hikes Loom Over Year-End - BigGo Finance — *BigGo Finance*
+- `12-14 09:42` Asia stocks bounce, eyes on central banks and Nvidia - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 연준·금리
-- `12-12 19:00` Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg — *Bloomberg*
-- `12-12 18:16` FOMC Summary of Economic Projections, December 2026 - Federal Reserve Bank of St. Louis — *Federal Reserve Bank of St. Louis*
-- `12-12 13:33` News | Fed officials warn inflation could worsen, prompting more rate hikes - CoStar — *CoStar*
-- `12-12 08:39` What the Fed rate hike means for credit cards, mortgages and savings - New Hampshire Union Leader — *New Hampshire Union Leader*
-- `12-12 07:55` Fed governor on Trump’s email: ‘I read it and deleted it’ - The Hill — *The Hill*
-- `12-12 07:52` Inflation is so persistent that it’s “borderline disturbing,” says Chicago Fed President Austan Goolsbee - Marketplace.org — *Marketplace.org*
-- `12-12 07:35` Fed’s Waller Makes the Case for Smaller, Steadier Rate Hikes - Barron's — *Barron's*
-- `12-12 06:41` Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - CFO Dive — *CFO Dive*
+- `12-14 18:35` Federal Reserve Hikes Again by a Quarter Point; S&P 500 Falls 3.19% for the Week as Wall Street Fears a Repeat of the 2018 Christmas Crash - BigGo Finance — *BigGo Finance*
+- `12-14 18:28` Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027 - The Globe and Mail — *The Globe and Mail*
+- `12-14 18:06` Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027 - The Motley Fool — *The Motley Fool*
+- `12-14 16:07` U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes - WSJ — *WSJ*
+- `12-14 15:58` Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead - BeInCrypto — *BeInCrypto*
+- `12-14 15:57` Gold falls as Fed rate-hike expectations weigh on prices - سانا — *سانا*
+- `12-14 14:07` Gold holds steady with inflation data in focus - CNBC — *CNBC*
+- `12-14 13:16` Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook - Livemint — *Livemint*
 
 ## 🌍 유가·지정학
-- `12-12 20:04` Two oil tankers hit naval mines in Strait of Hormuz - AzerNews — *AzerNews*
-- `12-12 19:13` ESTIMATED OIL PRICE ROLLBACK⛽📉 Effective Tuesday, December 15, 2026, oil companies will implement a fuel price adjustments in pump prices nationwide. Here are the estimated price decreases per liter: #AllYouNeedToKnow - Facebook — *Facebook*
-- `12-12 19:01` Iran War Could Usher in a New Energy World Order - The New York Times — *The New York Times*
-- `12-12 17:41` ‘The Light Switch in My Office Is on My Wall’: Iran’s Pezeshkian Slams Trump and Bessent, While US Oil Bl - Benzinga — *Benzinga*
-- `12-12 17:30` Treasury Department Targets Iran’s Oil Network - The Presidential Prayer Team — *The Presidential Prayer Team*
-- `12-12 15:55` Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz — *Haaretz*
-- `12-12 15:16` Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says - The Jerusalem Post — *The Jerusalem Post*
-- `12-12 12:33` “Today’s Price Has Very Little to Do With Our Capital Plans”, Says Chevron’s CEO. Oil Just Hit Its Lowest Since August - Yahoo Finance — *Yahoo Finance*
+- `12-14 19:01` BP agrees $3.6bn deal to exit North Sea after 60 years - BBC — *BBC*
+- `12-14 18:51` Iran Strikes US Base in Kuwait as Three Oil Tankers Catch Fire near Hormuz - Palestine Chronicle — *Palestine Chronicle*
+- `12-14 18:49` Oil Prices Rise As Iran-Backed Houthis Threaten Saudi Arabia - MarketForces Africa — *MarketForces Africa*
+- `12-14 18:45` OIL PRICE WATCH: Diesel down by P4/L on December 15 - ABS-CBN — *ABS-CBN*
+- `12-14 18:31` UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online — *Yemen Online*
+- `12-14 18:30` TotalEnergies to Sell Stake in Two Offshore Congo Oil Fields - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-14 18:26` ROLLBACK BEFORE CHRISTMAS WEEK! 🚗🎄 Motorists will welcome lower pump prices this week as oil companies announced on Monday major rollbacks of P0.40 per liter for gasoline, P4.00 per liter for diesel, and P4.30 per liter for kerosene. READ: https://www.gmanetwork.com/news/money/companies/1012554/pump-price-rollback-set-tuesday-dec-15-2026-diesel-kerosene-down-by-p4-liter/story/ - Facebook — *Facebook*
+- `12-14 18:24` Euro slips against Canadian Dollar as Hormuz tanker attack boosts oil - FXStreet — *FXStreet*
 
 ## 🌍 시장 전반
-- `12-12 19:23` Nvidia’s $952 Billion Rally Fades as Markets Turn - Bloomberg — *Bloomberg*
-- `12-12 11:22` Icahn Enterprises (IEP) Just Pulled Off a Surprising Rally - Yahoo Finance — *Yahoo Finance*
-- `12-12 08:35` 'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom - MoneyWise.com — *MoneyWise.com*
-- `12-12 07:48` Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - Coinpaper — *Coinpaper*
-- `12-12 07:16` US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under — *Stocks Down Under*
-- `12-12 07:06` Dow Ends Week Lower as AI Stock Selloff Ripples Continue, Down 154 Points - BigGo Finance — *BigGo Finance*
-- `12-12 06:22` "Markets hate uncertainty." Should investors expect a Santa Claus rally? - Oninvest — *Oninvest*
-- `12-12 06:21` US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg — *Bloomberg*
+- `12-14 17:18` Capital market stocks rally up to 5% on report of LTCG tax abolition, Angel One leads gains - The Economic Times — *The Economic Times*
+- `12-14 16:48` Japanese Stocks Rally on Tech Stabilization as Oil Rebounds on Supply Concerns - marketscreener.com — *marketscreener.com*
+- `12-14 14:52` Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg.com — *Bloomberg.com*
+- `12-14 14:00` Dark clouds over U.S. stock market's Santa rally... Will the S&P 500 decline for a third straight month? - 재경일보 — *재경일보*
+- `12-14 13:53` Japan’s Nikkei jumps nearly 2% as tech stocks rally, strong Tankan survey lifts sentiment - The Economic Times — *The Economic Times*
+- `12-14 13:45` Asia stocks rally into rate decisions, Nvidia test - Reuters — *Reuters*
+- `12-14 13:40` South Korean shares jump 2% as chipmakers rally, investors eye central bank meetings - The Economic Times — *The Economic Times*
+- `12-14 13:35` Frequency Electronics Defies Market Selloff, Jumps 30% On Strong Earnings (NASDAQ:FEIM) - Seeking Alpha — *Seeking Alpha*
