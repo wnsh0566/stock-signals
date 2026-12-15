@@ -1,73 +1,82 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-15 14:51 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-16 01:10 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- ⚠️ 수집 실패: HTTPError
+- `12-16 00:30` 2조8200억 팔아치운 외국인, 코스피 장중 4900 무너져 - 동아일보 — *동아일보*
+- `12-16 00:11` 외국인 2.8조 던지고 코스피 장중 4900대 깨져…美 PPI 부담 - 머니투데이 — *머니투데이*
+- `12-16 00:05` 뉴욕증시, 상승 출발 후 혼조세… “AI 인프라 우려 완화” - Chosunbiz — *Chosunbiz*
+- `12-16 00:03` 20조 자사주 매입도 끝나…코스피 5000 사수 위태위태 - 중앙일보 — *중앙일보*
+- `12-16 00:03` 20조 자사주 매입도 끝나…코스피 5000 사수 위태위태 - 미주중앙일보 — *미주중앙일보*
+- `12-16 00:02` AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로 - 머니투데이 — *머니투데이*
+- `12-16 00:00` "코스피 대형주 주춤, 코스닥은 빠른 순환매"…연말·연초 증시 전망은 - 뉴시스 — *뉴시스*
+- `12-16 00:00` "13억 계좌서 10억이 사라졌다"…코스피 9300→5000 급락에 멍든 개미들 - 뉴시스 — *뉴시스*
 
 ## 🇰🇷 반도체·HBM
-- `12-15 14:37` SK하이닉스 잇따른 '日 공장 투자' 검토설…그 배경의 네 가지 맥락 - 오피니언뉴스 — *오피니언뉴스*
-- `12-15 14:34` 최태원의 승부수…SK하이닉스, 日 반도체 후공정 공장 신설 추진 - 매일일보 — *매일일보*
-- `12-15 14:34` "메모리 성능이 곧 AI 성능"…SK하이닉스, 'IEDM 2026' 기조연설 - 신아일보 — *신아일보*
-- `12-15 14:33` 반도체·로봇·냉각…삼성·SK·LG, AI 투자 전선 넓힌다 - 매일일보 — *매일일보*
-- `12-15 14:33` SK하이닉스, HBM 넘어 ‘맞춤형 AI 메모리’로 승부 - 아시아투데이 — *아시아투데이*
-- `12-15 14:31` “얼마나 작게 만드냐는 끝났다” SK하이닉스, IEDM 2026서 던진 ‘통합 AI 메모리 플랫폼’ 승부수 - 뉴스퀘스트 — *뉴스퀘스트*
-- `12-15 14:31` SK하이닉스, 협력사 인재 육성…인턴 수료자 76.5% 정규직 전환 - 뉴스1 — *뉴스1*
-- `12-15 14:30` 신현송 "내년 예산 집행되면 반도체 이익 국민경제 환원 속도 빨라질 것" - 연합인포맥스 — *연합인포맥스*
+- `12-16 00:41` 695조 '반도체' 매출 절반 휩쓴 '메모리'..삼전닉스 존재감 더 커졌다 - 머니투데이 — *머니투데이*
+- `12-16 00:34` LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설 구축 - 조선일보 — *조선일보*
+- `12-16 00:30` “SK하이닉스, 日 미야기현에 반도체 후공정 공장 건설 추진” - 동아일보 — *동아일보*
+- `12-16 00:30` AI 반도체 기업 리벨리온, 공공부문 공략 첫 행사 - 동아일보 — *동아일보*
+- `12-16 00:14` “반도체 잭팟, 왜 현 세대만 나눠 쓰려 하나” - 중앙일보 — *중앙일보*
+- `12-16 00:12` 엔비디아, 중국 매출 272% 폭증에도 AI 반도체 출하 제동…350억 달러 주문 향방은 - 제민일보 — *제민일보*
+- `12-16 00:06` 딥시크, 엔비디아·화웨이 반도체 결합…차세대 AI 모델로 기술 경쟁 가속 - 제민일보 — *제민일보*
+- `12-16 00:03` LG이노텍, 2030년까지 반도체 기판에 3조 투자 - 미주중앙일보 — *미주중앙일보*
 
 ## 🇰🇷 금융주
-- `12-15 14:37` [MD포커스] 美 금리 올렸는데 은행주 급락 무슨 일?…실적 불확실성까지 산적 - 마이데일리 — *마이데일리*
-- `12-15 14:18` [마켓라이브] 외국인 2조 매도에 코스피 3%대 급락…하나금융지주 9%↓ - 한국경제 — *한국경제*
-- `12-15 14:17` 한미 기준금리 인상에도 은행주 약세…경기 둔화 우려·자본규제 강화 부담 - 폴리뉴스 Polinews — *폴리뉴스 Polinews*
-- `12-15 14:17` [오후 시황] 외국인 2조 매도에 코스피 3%대 급락… 하나금융지주 9%↓ - 한국경제 — *한국경제*
-- `12-15 12:56` [뉴욕증시] 고금리·AI 우려에 필리 3% 급락, 은행주도 휘청···오라클 4%↑ - 서울파이낸스 — *서울파이낸스*
-- `12-15 11:52` 하나·신한·우리 8~10%대 급락에…은행주 쓸어담았다 [주식 초고수는 지금] - 서울경제 — *서울경제*
-- `12-15 11:19` [특징주] 신한·하나 7%대 급락…시장금리 하락이 원인 - 자본시장뉴스 — *자본시장뉴스*
-- `12-15 11:08` 초고수들, 8% 급락한 하나금융지주 샀다…왜? - 한국경제 — *한국경제*
+- `12-15 23:58` 롯데쇼핑 ‘주주 쿠폰·적립’… 고민 깊어지는 금융지주[뉴스 분석] - 서울신문 — *서울신문*
+- `12-15 23:32` [금융지주 임원 인사 전망][농협금융] 5대 은행장 인선 '막차'…강태영 거취 주목 : 네이버 블로그 - Naver Blog — *Naver Blog*
+- `12-15 23:31` [금융지주 임원 인사 전망][농협금융] 차기 회장 후보군에 또 관료출신…금융권 이력 살펴보니 : 네이버 블로그 - Naver Blog — *Naver Blog*
+- `12-15 23:15` 美 은행주 줄줄이 급락…장단기 금리차 축소에 경기 둔화 경고음 - 뉴스핌 — *뉴스핌*
+- `12-15 18:11` 美 'AI 자금난' 악재 금융주 일제히 하락 - 파이낸셜뉴스 — *파이낸셜뉴스*
+- `12-15 18:00` 투자 고수 톱픽은 하나금융지주 [한경 프리미엄9 TODAY] - 한국경제 — *한국경제*
+- `12-15 17:38` 농협금융 회장 3파전…금감원 현직 임원 포함 이해충돌 논란 - 한양경제 — *한양경제*
+- `12-15 17:19` [오늘의 금융지주] 새마을금고중앙회·KB금융 - 파이낸셜리뷰 — *파이낸셜리뷰*
 
 ## 🇰🇷 정책·거시
+- `12-15 15:26` 공급 대책 쏟아내면 뭐하나…법안 65%, 국회 문턱 못넘었다 [부동산360] - 헤럴드경제 — *헤럴드경제*
+- `12-15 14:06` 한은 "정부 에너지대책, 물가 0.8%p 낮춰…상당기간 2% 상회" - 뉴스핌 — *뉴스핌*
+- `12-14 17:07` 전월세 안정화 대책 연내 발표…공급 확대·청년 월세 지원 유력 - 뉴스핌 — *뉴스핌*
 - `12-14 11:26` 정부, 연내 전월세 시장 안정화 추가 대책 발표 - nbn 시사경제 — *nbn 시사경제*
-- `12-13 17:03` 홍지선 “서울·경기 토허구역 재지정 무게…전월세 등 추가 대책 연내 발표” - 브릿지경제 — *브릿지경제*
 
 ## 🌍 AI·빅테크
-- `12-15 14:16` Nvidia Halts Shipments of AI Chips to China Under US Export Rules - Global Banking & Finance Review — *Global Banking & Finance Review*
-- `12-15 13:26` NVIDIA-Backed UK AI Cloud Company Nscale Seeks Financial Guarantees From NVIDIA - 조선일보 — *조선일보*
-- `12-15 12:00` META_TITLE_QUOTE - Yahoo Finance — *Yahoo Finance*
-- `12-15 11:56` ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth - Yahoo Finance — *Yahoo Finance*
-- `12-15 09:41` Wall Street indexes fall 1% as AI concerns persist - Reuters — *Reuters*
-- `12-15 09:25` AI Investor Sentiment Wavers: Nvidia Price Targets Slashed in Succession as Market Cap Falls Below $3 Trillion - BigGo Finance — *BigGo Finance*
-- `12-15 07:35` Chip Stocks Bleed as Nvidia's AI Leadership Stalls, Dragging Wall Street Lower - BigGo Finance — *BigGo Finance*
-- `12-15 07:15` Reeling market, Nvidia worries shroud AI growth in uncertainty - Finance & Commerce — *Finance & Commerce*
+- `12-16 00:47` Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure — *Beinsure*
+- `12-16 00:09` Nvidia stopping shipments of approved AI chips to China: Report - Yahoo Finance — *Yahoo Finance*
+- `12-15 23:15` European shares retreat, US futures attempt rebound ahead of inflation data - Reuters — *Reuters*
+- `12-15 23:14` Less AI Capex Means “Less Wholesale Loan Growth,” Says JPMorgan’s CFO. Jamie Dimon’s Bank Isn’t Insulated After All - TIKR.com — *TIKR.com*
+- `12-15 22:44` Nvidia stock forecast 2027: Why did Bank of America cut its target 36% yet keep a buy rating? Guess how mu - The Economic Times — *The Economic Times*
+- `12-15 21:58` Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView — *TradingView*
+- `12-15 21:42` Are Worries Over AI Funding Behind Nvidia's 3.1% Fall to USD 123.62 on Monday? - Kalkine — *Kalkine*
+- `12-15 21:00` SoftBank’s AI Debt: The Risk Behind Its Arm and OpenAI Bets - Disruption Banking — *Disruption Banking*
 
 ## 🌍 연준·금리
-- `12-15 14:42` In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23 — *KOKI FOX 23*
-- `12-15 11:03` Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ — *WSJ*
-- `12-15 10:41` Dollar at one-year high; pressure ahead from central bank rate moves - CNBC — *CNBC*
-- `12-15 10:02` Fed Chair Kevin Warsh Just Defied President Donald Trump -- and It Likely Won't Be the Last Time - Nasdaq — *Nasdaq*
-- `12-15 10:01` A United Fed - Stay-At-Home Macro — *Stay-At-Home Macro*
-- `12-15 10:01` Global Central Banks Set for Rate Hikes as Tightening Domino Continues - 조선일보 — *조선일보*
-- `12-15 08:19` Trump’s False, Unsupported Claims About Interest Rates - FactCheck.org — *FactCheck.org*
-- `12-15 07:18` Fed rate hikes in 2027 will be data-dependent: Ex-Fed vice chairman - Fox Business — *Fox Business*
+- `12-15 23:34` Core PPI data 'continue to disappoint' amid elevated inflation - InvestmentNews — *InvestmentNews*
+- `12-15 23:22` Federal Reserve: Markets see two hikes in first half of 2027 - BNY - FXStreet — *FXStreet*
+- `12-15 21:59` Farm Debt in 2027: 75% of Agricultural Lenders Expect More Loan Restructuring - AgroLatam — *AgroLatam*
+- `12-15 21:30` Federal Reserve independence triumphs over Donald Trump - Financial Times — *Financial Times*
+- `12-15 21:12` The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool — *The Motley Fool*
+- `12-15 21:06` Third Quarter 2026 Agricultural Credit Conditions and Lender Expectations for the Year Ahead - Successful Farming — *Successful Farming*
+- `12-15 20:01` Top CD rates today, Dec. 15, 2026: Lock in up to up to 5.15% - Fortune — *Fortune*
+- `12-15 19:55` Quincy broker expects Fed rate increase to slow housing market, here’s why - WGEM — *WGEM*
 
 ## 🌍 유가·지정학
-- `12-15 14:45` Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-15 14:30` Iran says 2 more oil tankers struck mines east of Hormuz - Muslim Network TV — *Muslim Network TV*
-- `12-15 14:26` Global oil market highlights in November 2026 as reported by OPEC (Report) - IranOilGas — *IranOilGas*
-- `12-15 14:16` Iranian heavy oil price at over $81 in November: OPEC data - IranOilGas — *IranOilGas*
-- `12-15 14:04` How War and Blockade will change Iran’s Oil Sales: Destination to Landing Port - Informed Comment — *Informed Comment*
-- `12-15 14:00` Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg — *Bloomberg*
-- `12-15 13:57` Tankers Head Back to Oil-Transfer Hubs Near Hormuz Despite Risks - Bloomberg — *Bloomberg*
-- `12-15 13:33` Crude oil price today: Brent edges lower despite OPEC’s higher demand outlook - BusinessLine — *BusinessLine*
+- `12-16 00:41` Oil Price Forecast: Brent Could Average Below $80 by the End of 2027 - Coinpaper — *Coinpaper*
+- `12-16 00:40` Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg - TradingView — *TradingView*
+- `12-16 00:30` Qatar Restarts All Undamaged LNG Production Units - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-16 00:30` Iran: We have oil and continue to sell it - AzerNews — *AzerNews*
+- `12-16 00:22` BP Targets $4 Billion Buyback Revival After Aggressive Debt Cuts - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-16 00:21` The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ — *WSJ*
+- `12-16 00:19` Oil Slips Even As Strait Of Hormuz Risks Build - Finimize — *Finimize*
+- `12-16 00:00` Energy and Tech Deals Drive Eurasian Investment Push at Miami G20 - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
-- `12-15 14:10` Is the Stock Selloff at a Breaking Point? What's Driving It and What to Watch This Week - Around Prague — *Around Prague*
-- `12-15 14:04` Europe's market rally faces a 2027 stress test - Reuters — *Reuters*
-- `12-15 13:11` Textile Stocks Rally After India-US Trade Deal: Gokaldas Exports Surge Over 6%, Vardhman Up 3% - NDTV Profit — *NDTV Profit*
-- `12-15 12:35` Wall Street rebounds as tech stocks rally - IDNFinancials — *IDNFinancials*
-- `12-15 12:26` Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily — *Investor's Business Daily*
-- `12-15 12:10` GAIL Shares Rally 43%, But JPMorgan Downgrades To Neutral On March Quarter Margin Risk - NDTV Profit — *NDTV Profit*
-- `12-15 11:30` Missed The Real Estate Rally? Jefferies' Mahesh Nandurkar Sees Realty Stocks As An Underrated 2027 Bet | Here's Why - NDTV Profit — *NDTV Profit*
-- `12-15 09:41` Wall Street indexes fall 1% as AI concerns persist - Reuters — *Reuters*
+- `12-15 23:58` Is There a Santa Rally? What Happens to the Stock Market at Christmas - MoneyMagpie — *MoneyMagpie*
+- `12-15 23:35` US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg — *Bloomberg*
+- `12-15 23:13` NET Stock Could Rally Nearly 40% As JPMorgan Raises Target — Citi Sees $8.6B AI Deal Boosting Profit Margins - Yahoo Finance — *Yahoo Finance*
+- `12-15 22:15` WTI Oil Below $80/Barrel May Not Signal A Stock Market Rally For Next Year (SPY) - Seeking Alpha — *Seeking Alpha*
+- `12-15 22:09` Investors Stick to ‘America First’ Trade as Global Stocks Rally - Bloomberg — *Bloomberg*
+- `12-15 22:05` Argos Holdings GP Sells $400 Million of Chewy Stock After Rally - Benzinga — *Benzinga*
+- `12-15 21:50` The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming - Yahoo Finance — *Yahoo Finance*
+- `12-15 21:37` The Stock Market Passed the Oracle Test. Anthropic Is Next. - Barron's — *Barron's*
