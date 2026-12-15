@@ -1,81 +1,73 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-15 07:35 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-15 14:51 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-15 07:33` [브라질증시] 재정 우려 등 경제 불확실성에 하락...헤알화도 후퇴 - 뉴스핌 — *뉴스핌*
-- `12-15 07:08` 뉴욕증시, AI 투자·고금리 우려 지속…3대지수 1%대 하락(종합) - 연합뉴스 — *연합뉴스*
-- `12-15 07:00` 美 경제에 '굿뉴스'인데…코스피에는 '배드뉴스'? - 뉴시스 — *뉴시스*
-- `12-15 06:51` [글로벌증시] 기술주 부진에 뉴욕증시 하락…나스닥 1.2%↓ - 연합뉴스 한민족센터 — *연합뉴스 한민족센터*
-- `12-15 06:40` AI 투자 불안에 금융주까지 휘청…뉴욕증시 1%대 급락 - 파이낸셜뉴스 — *파이낸셜뉴스*
-- `12-15 06:39` 뉴욕증시, 장 초반 반등 꺾여…다우 494포인트 하락 - 경북매일 — *경북매일*
-- `12-15 06:37` 뉴욕증시, 기술주·은행주 약세에 1%대↓…엔비디아 19개월만에 최저 - 연합뉴스TV — *연합뉴스TV*
-- `12-15 06:34` 뉴욕증시 1%대 하락…오라클 장 마감 후 강세 [월가 업&다운] - 한국경제 — *한국경제*
+- ⚠️ 수집 실패: HTTPError
 
 ## 🇰🇷 반도체·HBM
-- `12-15 07:33` "SK하이닉스, 日 미야기현에 반도체 후공정 공장 신설 계획" - 연합뉴스TV — *연합뉴스TV*
-- `12-15 07:33` SK하이닉스, 日 미야기현에 첫 반도체 공장 추진...후공정 거점 구축 - 뉴스핌 — *뉴스핌*
-- `12-15 07:32` 닛케이 "SK하이닉스, 日 미야기현에 반도체 후공정 공장 추진" - 한국경제 — *한국경제*
-- `12-15 07:30` “반도체 조정, 기회지만…변동성 더 커질 것” SOXL 운용사 CEO의 경고 - 한국경제 — *한국경제*
-- `12-15 07:23` 닛케이 "SK하이닉스, 日 미야기현에 반도체 후공정 공장 신설 검토" - 더트래커 — *더트래커*
-- `12-15 07:15` 반도체·은행주 털썩…S&P 7000선 붕괴[뉴욕마감] - 머니투데이 — *머니투데이*
-- `12-15 07:10` "SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획" - 연합뉴스 — *연합뉴스*
-- `12-15 07:06` 정부, ‘반도체 클러스터 지정계획’ 공고…경기도, 지자체 유치전 참전 - 기호일보 — *기호일보*
+- `12-15 14:37` SK하이닉스 잇따른 '日 공장 투자' 검토설…그 배경의 네 가지 맥락 - 오피니언뉴스 — *오피니언뉴스*
+- `12-15 14:34` 최태원의 승부수…SK하이닉스, 日 반도체 후공정 공장 신설 추진 - 매일일보 — *매일일보*
+- `12-15 14:34` "메모리 성능이 곧 AI 성능"…SK하이닉스, 'IEDM 2026' 기조연설 - 신아일보 — *신아일보*
+- `12-15 14:33` 반도체·로봇·냉각…삼성·SK·LG, AI 투자 전선 넓힌다 - 매일일보 — *매일일보*
+- `12-15 14:33` SK하이닉스, HBM 넘어 ‘맞춤형 AI 메모리’로 승부 - 아시아투데이 — *아시아투데이*
+- `12-15 14:31` “얼마나 작게 만드냐는 끝났다” SK하이닉스, IEDM 2026서 던진 ‘통합 AI 메모리 플랫폼’ 승부수 - 뉴스퀘스트 — *뉴스퀘스트*
+- `12-15 14:31` SK하이닉스, 협력사 인재 육성…인턴 수료자 76.5% 정규직 전환 - 뉴스1 — *뉴스1*
+- `12-15 14:30` 신현송 "내년 예산 집행되면 반도체 이익 국민경제 환원 속도 빨라질 것" - 연합인포맥스 — *연합인포맥스*
 
 ## 🇰🇷 금융주
-- `12-15 07:30` 'CEO 한 명이냐 두 명이냐'…금융지주 증권사 엇갈린 경영 해법 - 비즈워치 — *비즈워치*
-- `12-15 07:15` 반도체·은행주 털썩…S&P 7000선 붕괴[뉴욕마감] - 머니투데이 — *머니투데이*
-- `12-15 07:10` 오라클 실적양호 시간외 반등…은행주, 기술주 하락 - 코리아리포트 — *코리아리포트*
-- `12-15 07:08` 뉴욕증시, AI 투자·고금리 우려 지속…3대지수 1%대 하락(종합) - 연합뉴스 — *연합뉴스*
-- `12-15 07:00` [4대금융 CEO 인사지도①] 리딩금융 쟁투, KB-신한의 선택은 '파격과 안정' - 뉴스투데이 — *뉴스투데이*
-- `12-15 07:00` 농협금융 회장 인선 '관료 출신 3파전', 시중 금융지주와 다른 이유는 - FETV — *FETV*
-- `12-15 06:55` 뉴욕증시, 은행주·기술주 약세에 하락 마감…나스닥 1.2%↓ - 증권일보 — *증권일보*
-- `12-15 06:45` 나스닥 1.2% 하락… 반도체·은행주 동반 약세 - IT조선 — *IT조선*
+- `12-15 14:37` [MD포커스] 美 금리 올렸는데 은행주 급락 무슨 일?…실적 불확실성까지 산적 - 마이데일리 — *마이데일리*
+- `12-15 14:18` [마켓라이브] 외국인 2조 매도에 코스피 3%대 급락…하나금융지주 9%↓ - 한국경제 — *한국경제*
+- `12-15 14:17` 한미 기준금리 인상에도 은행주 약세…경기 둔화 우려·자본규제 강화 부담 - 폴리뉴스 Polinews — *폴리뉴스 Polinews*
+- `12-15 14:17` [오후 시황] 외국인 2조 매도에 코스피 3%대 급락… 하나금융지주 9%↓ - 한국경제 — *한국경제*
+- `12-15 12:56` [뉴욕증시] 고금리·AI 우려에 필리 3% 급락, 은행주도 휘청···오라클 4%↑ - 서울파이낸스 — *서울파이낸스*
+- `12-15 11:52` 하나·신한·우리 8~10%대 급락에…은행주 쓸어담았다 [주식 초고수는 지금] - 서울경제 — *서울경제*
+- `12-15 11:19` [특징주] 신한·하나 7%대 급락…시장금리 하락이 원인 - 자본시장뉴스 — *자본시장뉴스*
+- `12-15 11:08` 초고수들, 8% 급락한 하나금융지주 샀다…왜? - 한국경제 — *한국경제*
 
 ## 🇰🇷 정책·거시
 - `12-14 11:26` 정부, 연내 전월세 시장 안정화 추가 대책 발표 - nbn 시사경제 — *nbn 시사경제*
 - `12-13 17:03` 홍지선 “서울·경기 토허구역 재지정 무게…전월세 등 추가 대책 연내 발표” - 브릿지경제 — *브릿지경제*
-- `12-13 09:41` "부동산 투기 박멸"...'초강력' 대책 나오나 - 한경매거진 — *한경매거진*
 
 ## 🌍 AI·빅테크
+- `12-15 14:16` Nvidia Halts Shipments of AI Chips to China Under US Export Rules - Global Banking & Finance Review — *Global Banking & Finance Review*
+- `12-15 13:26` NVIDIA-Backed UK AI Cloud Company Nscale Seeks Financial Guarantees From NVIDIA - 조선일보 — *조선일보*
+- `12-15 12:00` META_TITLE_QUOTE - Yahoo Finance — *Yahoo Finance*
+- `12-15 11:56` ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth - Yahoo Finance — *Yahoo Finance*
+- `12-15 09:41` Wall Street indexes fall 1% as AI concerns persist - Reuters — *Reuters*
+- `12-15 09:25` AI Investor Sentiment Wavers: Nvidia Price Targets Slashed in Succession as Market Cap Falls Below $3 Trillion - BigGo Finance — *BigGo Finance*
+- `12-15 07:35` Chip Stocks Bleed as Nvidia's AI Leadership Stalls, Dragging Wall Street Lower - BigGo Finance — *BigGo Finance*
 - `12-15 07:15` Reeling market, Nvidia worries shroud AI growth in uncertainty - Finance & Commerce — *Finance & Commerce*
-- `12-15 07:05` OpenAI releases 'Skydive,' an AI model you can control by talking to it - Yahoo Finance — *Yahoo Finance*
-- `12-15 06:25` Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says - MarketWatch — *MarketWatch*
-- `12-15 06:20` Dow plunges 400 pts, Nasdaq over 1% as AI concerns linger - The Economic Times — *The Economic Times*
-- `12-15 06:04` Nvidia shares slide as Wall Street closes lower on AI worries - Crypto Briefing — *Crypto Briefing*
-- `12-15 05:55` Perplexity Closes $35B Round as Nvidia Takes Substantial Stake - BigGo Finance — *BigGo Finance*
-- `12-15 05:51` Nvidia (NASDAQ:NVDA) Stock Falls Again as AI Financing Fears Threaten Chipmaker’s Growth Outlook - Stocks Down Under — *Stocks Down Under*
-- `12-15 04:29` Nvidia Will Rent Some Chips - Bloomberg.com — *Bloomberg.com*
 
 ## 🌍 연준·금리
-- `12-15 06:50` Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg.com — *Bloomberg.com*
-- `12-15 05:19` What the Fed's Half-Point Rate Cut Means for Real Estate Investors, According to Brandon Gilkey - finchannel — *finchannel*
-- `12-15 04:57` President and CEO of Minneapolis Federal Reserve Bank on interest rate increase, AI - KYMA — *KYMA*
-- `12-15 04:23` Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike - Norada Real Estate Investments — *Norada Real Estate Investments*
-- `12-15 04:19` Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters — *Reuters*
-- `12-15 04:00` Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance — *Yahoo Finance*
-- `12-15 03:49` White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her - ABC News - Breaking News, Latest News and Videos — *ABC News - Breaking News, Latest News and Videos*
-- `12-15 03:17` Goldman Sachs warns Fed rate hikes, AI risks could hit U.S. growth - Ticker News — *Ticker News*
+- `12-15 14:42` In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23 — *KOKI FOX 23*
+- `12-15 11:03` Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ — *WSJ*
+- `12-15 10:41` Dollar at one-year high; pressure ahead from central bank rate moves - CNBC — *CNBC*
+- `12-15 10:02` Fed Chair Kevin Warsh Just Defied President Donald Trump -- and It Likely Won't Be the Last Time - Nasdaq — *Nasdaq*
+- `12-15 10:01` A United Fed - Stay-At-Home Macro — *Stay-At-Home Macro*
+- `12-15 10:01` Global Central Banks Set for Rate Hikes as Tightening Domino Continues - 조선일보 — *조선일보*
+- `12-15 08:19` Trump’s False, Unsupported Claims About Interest Rates - FactCheck.org — *FactCheck.org*
+- `12-15 07:18` Fed rate hikes in 2027 will be data-dependent: Ex-Fed vice chairman - Fox Business — *Fox Business*
 
 ## 🌍 유가·지정학
-- `12-15 07:00` 5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-15 06:00` Who Owns Serica, the 2.8 Billon Buyer of BP's North Sea Business - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-15 05:59` DAILY OIL PRICE: December 14, 2026 - Odessa American — *Odessa American*
-- `12-15 05:53` The Iran war a threat to Middle East oil dominance - Troy Media — *Troy Media*
-- `12-15 05:44` Oil Futures End Little Changed as Gulf Risks Temper Oversupply Fears - WSJ — *WSJ*
-- `12-15 05:23` Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Bloomberg.com — *Bloomberg.com*
-- `12-15 05:21` UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online — *Yemen Online*
-- `12-15 04:44` Iran's regime remains economically resilient despite oil export collapse - The Jerusalem Post — *The Jerusalem Post*
+- `12-15 14:45` Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-15 14:30` Iran says 2 more oil tankers struck mines east of Hormuz - Muslim Network TV — *Muslim Network TV*
+- `12-15 14:26` Global oil market highlights in November 2026 as reported by OPEC (Report) - IranOilGas — *IranOilGas*
+- `12-15 14:16` Iranian heavy oil price at over $81 in November: OPEC data - IranOilGas — *IranOilGas*
+- `12-15 14:04` How War and Blockade will change Iran’s Oil Sales: Destination to Landing Port - Informed Comment — *Informed Comment*
+- `12-15 14:00` Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade - Bloomberg — *Bloomberg*
+- `12-15 13:57` Tankers Head Back to Oil-Transfer Hubs Near Hormuz Despite Risks - Bloomberg — *Bloomberg*
+- `12-15 13:33` Crude oil price today: Brent edges lower despite OPEC’s higher demand outlook - BusinessLine — *BusinessLine*
 
 ## 🌍 시장 전반
-- `12-15 07:09` Stock Futures Rise Monday After AI Selloff: Oracle, Nvidia and Inflation Data Ahead - Around Prague — *Around Prague*
-- `12-15 07:02` Stock-market Selloff Is Nearing a Critical Breaking Point, as Analysts See Few Signs of Imminent Rebound Ahead - Moomoo — *Moomoo*
-- `12-15 06:52` Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead - MarketWatch — *MarketWatch*
-- `12-15 06:41` S&P 500 and Dow Jones Prediction: Can US Stocks Rally 20% in 2027? - Coinpaper — *Coinpaper*
-- `12-15 06:02` U.S. Market Closes Lower as Comeback Rally Fails - TipRanks — *TipRanks*
-- `12-15 06:01` Wall Street falls with chip stocks; AI concerns linger - Reuters — *Reuters*
-- `12-15 05:32` Stocks pull back, euro extends decline - Reuters — *Reuters*
-- `12-15 04:15` TSX Today: Index Sinks More Than 200 Points as Morning Tech Rally Loses Steam - The Globe and Mail — *The Globe and Mail*
+- `12-15 14:10` Is the Stock Selloff at a Breaking Point? What's Driving It and What to Watch This Week - Around Prague — *Around Prague*
+- `12-15 14:04` Europe's market rally faces a 2027 stress test - Reuters — *Reuters*
+- `12-15 13:11` Textile Stocks Rally After India-US Trade Deal: Gokaldas Exports Surge Over 6%, Vardhman Up 3% - NDTV Profit — *NDTV Profit*
+- `12-15 12:35` Wall Street rebounds as tech stocks rally - IDNFinancials — *IDNFinancials*
+- `12-15 12:26` Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily — *Investor's Business Daily*
+- `12-15 12:10` GAIL Shares Rally 43%, But JPMorgan Downgrades To Neutral On March Quarter Margin Risk - NDTV Profit — *NDTV Profit*
+- `12-15 11:30` Missed The Real Estate Rally? Jefferies' Mahesh Nandurkar Sees Realty Stocks As An Underrated 2027 Bet | Here's Why - NDTV Profit — *NDTV Profit*
+- `12-15 09:41` Wall Street indexes fall 1% as AI concerns persist - Reuters — *Reuters*
