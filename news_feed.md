@@ -1,39 +1,39 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-17 03:59 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-17 11:42 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-17 03:21` 유럽증시, ECB·영란은행 금리 결정 하루 앞두고 약세…유로존 PMI 6개월 만 최저 - 뉴스핌 — *뉴스핌*
-- `12-17 00:03` 뉴욕증시, 기술주 저가매수 속 혼조 출발 - 연합인포맥스 — *연합인포맥스*
-- `12-17 00:00` 김영익 교수 "코스피 여전히 고평가…적극적 매수는 내년 상반기 이후" - 뉴시스 — *뉴시스*
-- `12-17 00:00` "코스피 PBR 0.85배 '역대급 저평가'…5~10% 더 빠지면 1997년 IMF 수준" - 뉴시스 — *뉴시스*
-- `12-17 00:00` "외인 팔고 개인 여력 없어"…연말 증시, 기관·증안펀드에 달렸다 - 뉴시스 — *뉴시스*
-- `12-16 23:00` 23시간 문 여는 美 증시, ‘미지의 해역’에 들어선 월가[이창수의 영어&뉴스 따라잡기] - 동아일보 — *동아일보*
-- `12-16 22:53` 코스피, 5,030선 사수…외국인 9거래일째 매도 - 연합뉴스 — *연합뉴스*
-- `12-16 22:50` 반도체주 저가 매수에 반등 성공...코스피,0.59% 상승 마감 By FinancialPost - Investing.com 한국어 — *Investing.com 한국어*
+- `12-17 11:28` 코스피, 반도체·보험주 강세에 장중 2%대 상승…5,100선 유지 - 산경투데이 — *산경투데이*
+- `12-17 11:25` [외환] 코스피 강세에도 소폭 상승…1,350원 초반대 - 연합인포맥스 — *연합인포맥스*
+- `12-17 11:23` 日 증시, 美 AI·반도체주 훈풍에 상승 개장 - 연합인포맥스 — *연합인포맥스*
+- `12-17 11:19` [오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피 - 한국경제 — *한국경제*
+- `12-17 11:17` 코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑ - 연합뉴스 — *연합뉴스*
+- `12-17 11:07` LNG선 `잭팟`에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항 - 매일신문 — *매일신문*
+- `12-17 11:05` 올해 증시 30일 폐장…새해 첫 증시는 1월 4일 오전 10시 개장 - 강원도민일보 — *강원도민일보*
+- `12-17 11:03` 증시·美금리·유가 상승에 전일 되돌림…국고 10년 7.4bp↑ - KB Think — *KB Think*
 
 ## 🇰🇷 반도체·HBM
-- `12-17 03:06` "中, 엔비디아 첨단 반도체 조달 추진…비밀 공군기지서 사용 목적" - 뉴스1 — *뉴스1*
-- `12-17 03:05` 3분기 반도체 매출 또 최고치…옴디아, 연간 1조9,000억달러 전망 - 뉴스탭 — *뉴스탭*
-- `12-17 02:32` 미중 정상, 반도체 협력 합의…트럼프 "반도체 더 수출할 용의 있다" - 머니투데이 — *머니투데이*
-- `12-17 01:56` 삼성전자, 美 텍사스 반도체 투자 1330억 달러로 확대 - 뉴스핌 — *뉴스핌*
-- `12-17 01:30` 삼성전자, 텍사스 반도체 투자 최대 1,330억 달러로 확대…공장 3곳 추가 계획 - Investing.com 한국어 — *Investing.com 한국어*
-- `12-17 01:21` 'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대 - 한국경제 — *한국경제*
-- `12-17 01:00` 삼성전자, 텍사스 투자 1330억달러로 확대 추진…첨단 반도체 공장 3곳 추가 - 블루밍비트 — *블루밍비트*
-- `12-17 00:45` 트럼프 "中에 반도체 수출 확대… 대만 지도자 언행 지지 안한다" - 조선일보 — *조선일보*
+- `12-17 11:40` SK하이닉스 미야기 공장 검토설…지사 기대 속 협의는 아직 - 글로벌이코노믹 — *글로벌이코노믹*
+- `12-17 11:35` 삼성, 韓美정상회담 앞두고 美 반도체에 130조 추가 투자 - 전파신문 — *전파신문*
+- `12-17 11:26` 에이치PE, 나이스그룹 12년 인연…아이티엠반도체 '믿을맨' 등판 - 톱데일리 — *톱데일리*
+- `12-17 11:23` 중국 첫 반간첩법 적용 한국인 반도체 기술자 징역 8년 - 경향신문 — *경향신문*
+- `12-17 11:21` 삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자 - 매일경제 마켓 — *매일경제 마켓*
+- `12-17 11:19` [오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피 - 한국경제 — *한국경제*
+- `12-17 11:07` 초고수들, 반도체 두고 엇갈린 선택…삼성전자 이틀 연속 사고, SK하이닉스 팔아 - 한국경제 — *한국경제*
+- `12-17 11:06` TTA, 국산 AI반도체 성능 인증 개시…공공시장 진출 지원 - 전자신문 — *전자신문*
 
 ## 🇰🇷 금융주
-- `12-17 00:35` 韓·美·日 은행주, 동반 약세 보이는 까닭은? - 조선일보 — *조선일보*
-- `12-16 21:40` 하나금융그룹, '하나 소셜벤처 유니버시티 5기' 성과 공유회...11월 '소셜벤처' 관심도 급등 - 빅데이터뉴스 — *빅데이터뉴스*
-- `12-16 21:38` 급락하던 은행주 일제히 반등…배당·주주환원 기대감 부각 - 베타뉴스 — *베타뉴스*
-- `12-16 18:13` [마켓H] 글로벌 금융주 동반 약세…국내 은행주 펀더멘털은 이상 없다 - 한스경제 — *한스경제*
-- `12-16 17:53` 4대 금융 ‘순익 20조’ 눈앞… 연말 조달비용·충당금 부담 변수 - 아시아투데이 — *아시아투데이*
-- `12-16 17:40` 美 긴축 우려에 은행주 한 주 새 10% 넘게 빠져 - MTN 머니투데이방송 — *MTN 머니투데이방송*
-- `12-16 17:37` 급락세는 일단 멈췄지만 … 방어株라던 은행도 '불안' - 매일경제 마켓 — *매일경제 마켓*
-- `12-16 17:33` iM금융그룹, 아이들 크리스마스 소원 이뤄준다…‘산타크루’ 동참 - 경북일보 — *경북일보*
+- `12-17 11:17` ‘지금도 싸다’는 주주환원율 60% 이 종목[오늘, 이 종목] - 매일경제 — *매일경제*
+- `12-17 11:03` [더밸류 브리핑] 오늘의 하나금융 소식...하나금융그룹· 하나카드 - 더밸류뉴스 — *더밸류뉴스*
+- `12-17 10:35` BNK금융그룹, 2026 MSCI ESG 평가 최고등급 'AAA' 획득… 전 세계 은행 상위 14% 진입 - 아시아경제 — *아시아경제*
+- `12-17 09:41` 신한금융그룹, 화이트해커와 손잡고 ‘공격자의 눈’으로 금융 보안 강화 - 사회적경제뉴스 — *사회적경제뉴스*
+- `12-17 09:32` 메리츠금융지주 주가 상승 중 - 아시아뉴스통신 — *아시아뉴스통신*
+- `12-17 09:28` 한국금융지주 주가 하락 중 - 아시아뉴스통신 — *아시아뉴스통신*
+- `12-17 09:25` 우리금융지주 주가 상승 중 - 아시아뉴스통신 — *아시아뉴스통신*
+- `12-17 09:17` 하나금융지주, 12월 금융지주 브랜드평판 1위…아이엠·한국금융지주 ‘톱3’ - 팝콘뉴스 — *팝콘뉴스*
 
 ## 🇰🇷 정책·거시
 - `12-16 16:15` [아유경제_헤드라인] ‘2026 마무리’… 올해 부동산시장 이슈 ‘총정리’ - 아유경제 — *아유경제*
@@ -42,41 +42,41 @@
 - `12-15 14:06` 한은 "정부 에너지대책, 물가 0.8%p 낮춰…상당기간 2% 상회" - 뉴스핌 — *뉴스핌*
 
 ## 🌍 AI·빅테크
-- `12-17 03:30` Anthropic is in talks to borrow about $17 billion to buy Nvidia AI chips - Quartz — *Quartz*
-- `12-17 03:17` EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters — *Reuters*
-- `12-17 02:55` Anthropic Seeks $17 Billion to Buy Nvidia AI Chips - Peradaban.id — *Peradaban.id*
-- `12-17 02:50` Anthropic Reportedly in Talks to Borrow $17 Billion for Nvidia AI Chips From Goldman, Apollo and Blackstone - TipRanks — *TipRanks*
-- `12-17 02:49` Anthropic Reportedly Seeks First $17B Slice Of Nvidia’s $500B Financing Framework - TradingView — *TradingView*
-- `12-17 02:46` Anthropic in talks for $17bn financing to purchase Nvidia AI chips - Business Standard — *Business Standard*
-- `12-17 02:33` AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar — *Morningstar*
-- `12-17 02:13` Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance — *Yahoo Finance*
+- `12-17 10:28` Anthropic seeks $17 billion in financing to buy Nvidia chips - Chosunbiz — *Chosunbiz*
+- `12-17 09:51` The Bank of Nvidia Chip Financing Platform Finally Finds a Customer — But Who Underwrites the Risk? - The Dark Side Of The Boom — *The Dark Side Of The Boom*
+- `12-17 09:20` NVDA: Apollo and Goldman Sachs Explore New Financing for Nvidia AI Chip Purchases - GuruFocus — *GuruFocus*
+- `12-17 09:09` Wall Street Giants Team Up on New Structure to Back First Deal Under Nvidia's $500 Billion AI Chip Financing Framework - BigGo Finance — *BigGo Finance*
+- `12-17 08:50` Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report - New York Post — *New York Post*
+- `12-17 08:45` Anthropic in talks to raise US$17 billion to buy Nvidia chips - 联合早报 — *联合早报*
+- `12-17 08:00` EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters — *Reuters*
+- `12-17 07:58` Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters — *Reuters*
 
 ## 🌍 연준·금리
-- `12-17 03:43` Poll finds low approval for Trump and Fed interest rate hike - Ticker News — *Ticker News*
+- `12-17 11:08` Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year - www.foreignpolicyjournal.com — *www.foreignpolicyjournal.com*
+- `12-17 09:27` Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg — *Bloomberg*
+- `12-17 09:01` Europe’s major central banks poised to follow the Fed with year-end rate hikes - CNBC — *CNBC*
+- `12-17 06:54` Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate hikes have weighed on U.S. stocks. - 富途牛牛 — *富途牛牛*
+- `12-17 06:21` Cleveland fed's hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS — *News 5 Cleveland WEWS*
+- `12-17 04:54` Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters — *Reuters*
+- `12-17 03:43` Poll shows low approval for Trump and Fed’s rate hike - Ticker News — *Ticker News*
 - `12-17 03:25` Why The Cryptocurrency XRP Is Falling Again - Nasdaq — *Nasdaq*
-- `12-17 02:10` The Fed's "family fight," in two speeches - Axios — *Axios*
-- `12-17 02:00` The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool — *The Motley Fool*
-- `12-17 01:56` Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters — *Reuters*
-- `12-17 01:42` Fed rate hikes may not quickly bring down inflation — and could damage the economy instead - MarketWatch — *MarketWatch*
-- `12-17 01:25` Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg.com — *Bloomberg.com*
-- `12-17 01:11` New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun — *Baltimore Sun*
 
 ## 🌍 유가·지정학
-- `12-17 03:46` Gas price-fixing lawsuit includes EG America, Kwik Trip, Murphy Oil USA, QuickChek, Speedway and Wawa - CSP Daily News — *CSP Daily News*
-- `12-17 03:41` Gold Slumps As USD Advances Following A Surge In Crude Oil Prices - Nasdaq — *Nasdaq*
-- `12-17 03:34` Iran says oil tankers on fire in Hormuz, announces new 'phase of management' - The Korea Times — *The Korea Times*
-- `12-17 03:25` Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel — *The Times of Israel*
-- `12-17 03:21` Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon — *Alaska Beacon*
-- `12-17 03:20` TSX opens lower as gold price drop offsets oil gains - Investing.com — *Investing.com*
-- `12-17 02:56` Four oil tankers on fire in Strait of Hormuz, Iran's IRGC says - The Jerusalem Post — *The Jerusalem Post*
-- `12-17 02:45` IRGC says four oil tankers exploded near Strait of Hormuz - Middle East Eye — *Middle East Eye*
+- `12-17 11:37` Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC — *CNBC*
+- `12-17 11:03` Commodity Corner: Oil extends gains on supply concerns; gold price steadies - TradingView — *TradingView*
+- `12-17 11:02` Iran says oil tankers on fire in Strait of Hormuz - Neos Kosmos — *Neos Kosmos*
+- `12-17 10:35` Risk-Appetite Rebound and Oil Price Surge Push US Treasury Yields Higher Across the Curve, Long End Leads Losses - BigGo Finance — *BigGo Finance*
+- `12-17 10:07` Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants - Al Jazeera — *Al Jazeera*
+- `12-17 10:06` Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg — *Bloomberg*
+- `12-17 10:04` Oil Prices Rose As Strait Of Hormuz Risks Came Back - Finimize — *Finimize*
+- `12-17 10:00` Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada's GDP by 7.3% - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
-- `12-17 02:55` Emerging markets lose their shine as Fed tests two-year rally - Reuters — *Reuters*
-- `12-17 02:08` US Stock Futures Climb as Anthropic Rally Energizes AI Trade - Bloomberg.com — *Bloomberg.com*
-- `12-17 01:43` US Stock Market Today: Nasdaq Rebounds as AI Chip Stocks Rally After Dow’s 786-Point Sell-Off - Stocks Down Under — *Stocks Down Under*
-- `12-17 01:35` Taiwan Stock Market Plunges Over 1,000 Points Before Reversing to Green: Analyst Zhou Daiyun Says Chip Supply Chain Leading the Way, Signals of Year-End Recovery Rally Emerging - BigGo Finance — *BigGo Finance*
-- `12-17 01:22` Is It Too Late For a Santa Claus Rally? - The Motley Fool — *The Motley Fool*
-- `12-17 01:03` Tower Semiconductor climbs 8% as chip stocks rally, rebounding from a monthly slide (TSEM) - Seeking Alpha — *Seeking Alpha*
-- `12-17 00:42` PLPC Stock Climbs 23.6% in a Year: Can the Rally Continue? - Yahoo Finance — *Yahoo Finance*
-- `12-17 00:39` Allegro MicroSystems climbs 7% amid a broad chip-stock rally (ALGM) - Seeking Alpha — *Seeking Alpha*
+- `12-17 11:13` Wall Street Climbs As Tech Stocks Lead Broad Market Rally - BusinessToday Malaysia — *BusinessToday Malaysia*
+- `12-17 11:13` [Opening Market] KOSPI Reclaims 5,100 Amid Semiconductor Rally - Businesskorea — *Businesskorea*
+- `12-17 10:57` Stocks rally ahead on cues from Wall Street, central banks loom - Reuters — *Reuters*
+- `12-17 10:56` Is the U.S. Stock Rally Just a Flash in the Pan? CCC-Rated Junk Bond Spreads Surge Past Three-Year High - BigGo Finance — *BigGo Finance*
+- `12-17 10:51` Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg — *Bloomberg*
+- `12-17 10:50` Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - The Motley Fool — *The Motley Fool*
+- `12-17 10:16` Bessent says Fed 'lacks foresight' on rates as dollar hits 21-month high - CEO Economy — *CEO Economy*
+- `12-17 10:02` Japanese Shares Open Higher as Semiconductor Stocks Rally - marketscreener.com — *marketscreener.com*
