@@ -1,29 +1,29 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-17 19:28 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-17 19:57 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
+- `12-17 19:38` "달리는 말에 올라타면 다친다"…증시 고수들이 찍은 종목 - 한국경제 — *한국경제*
 - `12-17 19:13` [亞증시-종합] 기술주 강세 속 日·臺 ↑…중국 혼조·홍콩 ↓ - 연합인포맥스 — *연합인포맥스*
 - `12-17 19:09` 코스피, 2%대 상승 5150선 마감...소프트웨어株 ‘상승’도 - www.ksdaily.co.kr — *www.ksdaily.co.kr*
 - `12-17 18:51` 잇단 호재에 반도체주 강세…코스피 5,153 마감 - 연합뉴스TV — *연합뉴스TV*
+- `12-17 18:47` [베트남 증시] 대형주 약세·중소형주 강세 속 혼조 마감…VN지수 1,640선 후퇴 - 뉴스핌 — *뉴스핌*
+- `12-17 18:35` 코스피 2.3% 상승…3거래일 만에 5100대 - 코리아리포트 — *코리아리포트*
+- `12-17 18:33` 자사주 매입 남은 실탄 7000억뿐… 산타랠리 멀어지나 [증시, 자사주 실탄 소진] - 파이낸셜뉴스 — *파이낸셜뉴스*
 - `12-17 18:17` [중국증시-마감] 미중 반도체 협력 기대 vs 내수 부진 우려 속 혼조 - 연합인포맥스 — *연합인포맥스*
-- `12-17 18:15` [외환-마감] 코스피 회복에 네고까지…1,340원대로 하락 - 연합인포맥스 — *연합인포맥스*
-- `12-17 18:00` 코스피, 美 반도체 훈풍·기관 ‘사자’에 2%대 상승…5100선 회복 - 더나은미래 — *더나은미래*
-- `12-17 17:46` [도쿄증시-마감] 닛케이, AI·반도체주 강세에 약 3% ↑…59,000선 회복 - 연합인포맥스 — *연합인포맥스*
-- `12-17 17:35` 하루 9천억 '큰손' 사라진다...SK하이닉스 자사주 매입 종료에 코스피 긴장 - KBC광주방송 — *KBC광주방송*
 
 ## 🇰🇷 반도체·HBM
 - `12-17 18:56` SK하이닉스, 차세대 HBM에 3D 메모리 적용하나…시뮬레이션 검증 - www.fetv.co.kr — *www.fetv.co.kr*
+- `12-17 18:51` SK하이닉스, 20조원 규모 자사주 매입 완료…넉 달 새 60조원 - 아이뉴스24 — *아이뉴스24*
+- `12-17 18:41` SK하이닉스, 총 60조 규모 자사주 매입 완료…당분간 매수 공백 - 이데일리 — *이데일리*
 - `12-17 18:35` 애플·마이크론, 85억 달러 규모 메모리 반도체 협력…美 최초, 저전력 D램 생산 나선다 - 인공지능신문 — *인공지능신문*
 - `12-17 18:30` 곽노정 SK하이닉스 사장 “AI 격변기, 본원 경쟁력 강화” - 서울경제TV — *서울경제TV*
 - `12-17 18:26` 신정훈 의원, 호남 반도체부터 동복댐 주민 보상까지…의정활동 3관왕 - 매일일보 — *매일일보*
 - `12-17 18:23` 곽노정 SK하이닉스 사장, 호실적에도 ‘겸손’ 주문… “새로운 각오로 내년 준비” - Chosunbiz — *Chosunbiz*
-- `12-17 18:17` [중국증시-마감] 미중 반도체 협력 기대 vs 내수 부진 우려 속 혼조 - 연합인포맥스 — *연합인포맥스*
-- `12-17 18:14` [단독] 반도체 호황 꺾이나 했는데…하이닉스 사장의 반박 - 블루밍비트 — *블루밍비트*
-- `12-17 18:11` 곽노정 SK하이닉스 사장 "AI 투자 불확실성 커져…안주해선 안 돼" - 연합인포맥스 — *연합인포맥스*
+- `12-17 18:21` SK하이닉스 곽노정 “성과에 자부심 갖되 겸손한 자세 유지해야” - 아시아투데이 — *아시아투데이*
 
 ## 🇰🇷 금융주
 - `12-17 18:52` 금융위, 잇단 해킹에 5대 금융지주·은행 소집 - 전자신문 — *전자신문*
@@ -40,7 +40,6 @@
 - `12-16 12:58` 이재명 정부 부동산 대책, 또 세금… 해외 진보 사례와 비교해 보니 - 현장언론 민플러스 — *현장언론 민플러스*
 
 ## 🌍 AI·빅테크
-- `12-17 19:09` Anthropic seeks $17 billion financing to buy Nvidia AI chips - Today.Az — *Today.Az*
 - `12-17 18:39` Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs - BigGo Finance — *BigGo Finance*
 - `12-17 17:57` AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - Yahoo Finance — *Yahoo Finance*
 - `12-17 17:36` Jensen Huang Returns With Stronger Circular Financing, Direct Loans and Deferred Payments - 조선일보 — *조선일보*
@@ -48,33 +47,34 @@
 - `12-17 16:36` Nvidia offers Amazon year-long payment window for AI chips - ET CIO SEA — *ET CIO SEA*
 - `12-17 16:22` Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia. - The Globe and Mail — *The Globe and Mail*
 - `12-17 15:45` OpenAI targets Korean finance, plans to train 1,000 in AI security - Chosunbiz — *Chosunbiz*
+- `12-17 15:40` Anthropic Seeks $17 Billion Funding to Purchase Nvidia AI Chips - 재경일보 — *재경일보*
 
 ## 🌍 연준·금리
+- `12-17 19:09` Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com — *Bloomberg.com*
 - `12-17 18:20` Gold gains as dollar softens; Fed rate concerns linger - Reuters — *Reuters*
 - `12-17 16:41` Gold rebounds from two-week low as markets weigh Fed rate outlook - سانا — *سانا*
 - `12-17 16:01` Gold rebounds from two-week low as investors assess Fed rate outlook - Firstpost — *Firstpost*
 - `12-17 14:21` Gold rebounds from two-week low as markets assess Fed rate outlook - CNBC — *CNBC*
-- `12-17 14:16` Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com — *Bloomberg.com*
 - `12-17 12:38` Dow Erases 2026 Gains, Falling 1.62% as Hot Core PPI Fuels Fed Rate-Hike Bets - Latin Times — *Latin Times*
 - `12-17 09:01` Europe’s major central banks poised to follow the Fed with year-end rate hikes - CNBC — *CNBC*
 - `12-17 07:29` Economic Sentiment Holds Steady Despite the Fed’s December Rate Hike - CivicScience — *CivicScience*
 
 ## 🌍 유가·지정학
+- `12-17 19:47` Two oil tankers hit mines near Strait of Hormuz, Iran says - Middle East Eye — *Middle East Eye*
 - `12-17 19:26` Violating Oil Tanker Catches Fire after Hitting Sea Mine: Iran Army - Tasnim — *Tasnim*
+- `12-17 19:18` Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz - investingLive — *investingLive*
+- `12-17 19:03` Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg.com — *Bloomberg.com*
 - `12-17 18:51` Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows - WSJ — *WSJ*
 - `12-17 18:45` Soaring LNG Prices Push Global Coal Demand Toward Another Record High - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 - `12-17 18:43` Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters — *Reuters*
 - `12-17 18:26` Iran’s navy says oil tanker catches fire after hitting mine in Strait of Hormuz - Arab News — *Arab News*
-- `12-17 18:21` Oil tanker hits mine, catches fire east of Hormuz - Mehr News Agency — *Mehr News Agency*
-- `12-17 18:19` Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin - Bloomberg.com — *Bloomberg.com*
-- `12-17 18:00` Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg.com — *Bloomberg.com*
 
 ## 🌍 시장 전반
+- `12-17 19:34` US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint — *Livemint*
 - `12-17 19:18` Asian stock markets climb amid renewed faith in AI boom - Al Jazeera — *Al Jazeera*
 - `12-17 19:00` The AI Stock Selloff Is Here and the Market Is Just Fine - Bloomberg.com — *Bloomberg.com*
 - `12-17 18:55` Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap - Bloomberg.com — *Bloomberg.com*
 - `12-17 18:43` Taiwan Defies Stock Selloff With First Rate Hike Since 2024 - Bloomberg.com — *Bloomberg.com*
 - `12-17 18:33` Emerging markets lose their shine as Fed tests two-year rally - Reuters — *Reuters*
 - `12-17 17:49` European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB - investingLive — *investingLive*
-- `12-17 17:35` Japan 20-year bond yields surge after weak auction, stock rally weighs on debt - The Economic Times — *The Economic Times*
 - `12-17 17:30` [Closing Market] KOSPI Jumps 2.26% Past 5,150 on AI Chip Rally Amid Won Sliding to 1,344 Per Dollar - Businesskorea — *Businesskorea*
