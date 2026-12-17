@@ -1,82 +1,80 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-17 12:25 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-17 18:39 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-17 11:47` 뉴욕 3대 증시 반등 힘입어 코스피 상승 출발 - YTN — *YTN*
-- `12-17 11:28` 코스피, 반도체·보험주 강세에 장중 2%대 상승…5,100선 유지 - 산경투데이 — *산경투데이*
-- `12-17 11:25` [외환] 코스피 강세에도 소폭 상승…1,350원 초반대 - 연합인포맥스 — *연합인포맥스*
-- `12-17 11:24` 올해 증시 30일 폐장…새해 1월 4일 오전 10시 정규장 개장 - 미디어재단 TBS — *미디어재단 TBS*
-- `12-17 11:24` '美 반도체 열기' 삼전닉스 강세…코스피 5100선 반등 - SBS Biz — *SBS Biz*
-- `12-17 11:23` 日 증시, 美 AI·반도체주 훈풍에 상승 개장 - 연합인포맥스 — *연합인포맥스*
-- `12-17 11:19` [오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피 - 한국경제 — *한국경제*
-- `12-17 11:17` 코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑ - 매일경제 마켓 — *매일경제 마켓*
+- `12-17 18:17` [중국증시-마감] 미중 반도체 협력 기대 vs 내수 부진 우려 속 혼조 - 연합인포맥스 — *연합인포맥스*
+- `12-17 18:15` [외환-마감] 코스피 회복에 네고까지…1,340원대로 하락 - 연합인포맥스 — *연합인포맥스*
+- `12-17 18:00` 코스피, 美 반도체 훈풍·기관 ‘사자’에 2%대 상승…5100선 회복 - 더나은미래 — *더나은미래*
+- `12-17 17:46` [도쿄증시-마감] 닛케이, AI·반도체주 강세에 약 3% ↑…59,000선 회복 - 연합인포맥스 — *연합인포맥스*
+- `12-17 17:35` 하루 9천억 '큰손' 사라진다...SK하이닉스 자사주 매입 종료에 코스피 긴장 - KBC광주방송 — *KBC광주방송*
+- `12-17 17:33` 미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피 - 매일경제 마켓 — *매일경제 마켓*
+- `12-17 17:33` 미래기금 20조, 증시 투입 … '가뭄에 단비' - 매일경제 마켓 — *매일경제 마켓*
+- `12-17 17:32` 코스피 이틀째 상승...애플 12조원 베팅에 삼전닉스 살아났다 - 금융소비자뉴스 — *금융소비자뉴스*
 
 ## 🇰🇷 반도체·HBM
-- `12-17 12:17` 삼성전자 181조 투자에…美 ‘AI 반도체 자립’ 퍼즐 맞춰진다 - 이투데이 — *이투데이*
-- `12-17 12:00` '반도체 호황'에…작년 기업 세전 순이익 26% 급증 - 매일경제 마켓 — *매일경제 마켓*
-- `12-17 12:00` 메모리 반도체 매출 1조달러 시대…삼성·SK, AI 호황의 중심 - PRESS9 — *PRESS9*
-- `12-17 11:57` AMD·딜로이트, 기업용 AI 시장 공략…반도체와 컨설팅 결합 - 제민일보 — *제민일보*
-- `12-17 11:44` 엔비디아·브로드컴·마이크론, 2027년 AI 반도체 성장 경쟁 재점화 - 제민일보 — *제민일보*
-- `12-17 11:40` SK하이닉스 미야기 공장 검토설…지사 기대 속 협의는 아직 - 글로벌이코노믹 — *글로벌이코노믹*
-- `12-17 11:40` 반도체 공급망 재편 나선 美 빅테크…애플·스페이스X 잇단 동맹 - 아시아경제 — *아시아경제*
-- `12-17 11:36` 반도체 호황이 벌어준 ‘시간’ 사용법[시평] - 문화일보 — *문화일보*
+- `12-17 18:35` 애플·마이크론, 85억 달러 규모 메모리 반도체 협력…美 최초, 저전력 D램 생산 나선다 - 인공지능신문 — *인공지능신문*
+- `12-17 18:30` 곽노정 SK하이닉스 사장 “AI 격변기, 본원 경쟁력 강화” - 서울경제TV — *서울경제TV*
+- `12-17 18:26` 신정훈 의원, 호남 반도체부터 동복댐 주민 보상까지…의정활동 3관왕 - 매일일보 — *매일일보*
+- `12-17 18:23` 곽노정 SK하이닉스 사장, 호실적에도 ‘겸손’ 주문… “새로운 각오로 내년 준비” - Chosunbiz — *Chosunbiz*
+- `12-17 18:21` SK하이닉스 곽노정 “성과에 자부심 갖되 겸손한 자세 유지해야” - 아시아투데이 — *아시아투데이*
+- `12-17 18:11` 곽노정 SK하이닉스 사장 "AI 투자 불확실성 커져…안주해선 안 돼" - 연합인포맥스 — *연합인포맥스*
+- `12-17 18:11` SK하이닉스 안현 사장, 스톡옵션 행사…71억원 상당 주식 취득 - 연합인포맥스 — *연합인포맥스*
+- `12-17 18:08` 곽노정 SK하이닉스 사장 "성과에 자부심 갖되 겸손해야" - 아이뉴스24 — *아이뉴스24*
 
 ## 🇰🇷 금융주
-- `12-17 11:39` JB우리캐피탈, JB금융에 1900억 중간배당…작년 연간 배당액 육박 - 뉴스톱 — *뉴스톱*
-- `12-17 11:17` ‘지금도 싸다’는 주주환원율 60% 이 종목[오늘, 이 종목] - 매일경제 — *매일경제*
-- `12-17 11:03` [더밸류 브리핑] 오늘의 하나금융 소식...하나금융그룹· 하나카드 - 더밸류뉴스 — *더밸류뉴스*
-- `12-17 10:35` BNK금융그룹, 2026 MSCI ESG 평가 최고등급 'AAA' 획득… 전 세계 은행 상위 14% 진입 - 아시아경제 — *아시아경제*
-- `12-17 10:27` [리포트 브리핑]한국금융지주, '높은 자본효율성에 더해지는 배당 매력' 목표가 255,000원 - 상상인증권 - 뉴스핌 — *뉴스핌*
-- `12-17 09:41` 신한금융그룹, 화이트해커와 손잡고 ‘공격자의 눈’으로 금융 보안 강화 - 사회적경제뉴스 — *사회적경제뉴스*
-- `12-17 09:32` 메리츠금융지주 주가 상승 중 - 아시아뉴스통신 — *아시아뉴스통신*
-- `12-17 09:28` 한국금융지주 주가 하락 중 - 아시아뉴스통신 — *아시아뉴스통신*
+- `12-17 18:32` 이재근 KB금융지주 회장, 자산운용 대표도 70년대생 전진배치 - 한양경제 — *한양경제*
+- `12-17 18:02` 조달비용 상승·당국 제재 등 악재에 4대 금융주 부침…주주환원 통해 내년 반등하나 - 아시아투데이 — *아시아투데이*
+- `12-17 17:54` [뱅크 NOW] IBK기업은행·JB금융그룹·제주은행 - 위키리크스한국 — *위키리크스한국*
+- `12-17 17:26` BNK금융, 모건스탠리캐피털인터내셔널 ESG 평가 최고등급 'AAA' 받아 - 비즈니스포스트 — *비즈니스포스트*
+- `12-17 17:24` [더밸류 브리핑] 오늘의 BNK금융그룹 소식...송년 재즈 공연·MSCI ESG 최고등급 - 더밸류뉴스 — *더밸류뉴스*
+- `12-17 17:11` [금융지주 풍향계] 우리금융, 보호아동 6500명에 성탄 선물 外 - 에너지경제신문 — *에너지경제신문*
+- `12-17 17:06` GIST–JB금융그룹, AI·금융 융합인재 양성 업무협약 체결… 특화 트랙 개설·산학협력관 신설 추진 - 스포트라이트유 — *스포트라이트유*
+- `12-17 16:57` [오늘의 금융지주] 우리금융·BNK금융 - 파이낸셜리뷰 — *파이낸셜리뷰*
 
 ## 🇰🇷 정책·거시
 - `12-16 16:15` [아유경제_헤드라인] ‘2026 마무리’… 올해 부동산시장 이슈 ‘총정리’ - 아유경제 — *아유경제*
 - `12-16 12:58` 이재명 정부 부동산 대책, 또 세금… 해외 진보 사례와 비교해 보니 - 현장언론 민플러스 — *현장언론 민플러스*
-- `12-15 15:26` 공급 대책 쏟아내면 뭐하나…법안 65%, 국회 문턱 못넘었다 [부동산360] - 헤럴드경제 — *헤럴드경제*
-- `12-15 14:06` 한은 "정부 에너지대책, 물가 0.8%p 낮춰…상당기간 2% 상회" - 뉴스핌 — *뉴스핌*
 
 ## 🌍 AI·빅테크
-- `12-17 12:09` Anthropic in talks for US$17 billion financing to buy Nvidia chips, source says - The Standard (HK) — *The Standard (HK)*
-- `12-17 10:28` Anthropic seeks $17 billion in financing to buy Nvidia chips - Chosunbiz — *Chosunbiz*
-- `12-17 09:51` The Bank of Nvidia Chip Financing Platform Finally Finds a Customer — But Who Underwrites the Risk? - The Dark Side Of The Boom — *The Dark Side Of The Boom*
-- `12-17 09:09` Wall Street Giants Team Up on New Structure to Back First Deal Under Nvidia's $500 Billion AI Chip Financing Framework - BigGo Finance — *BigGo Finance*
-- `12-17 08:50` Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report - New York Post — *New York Post*
-- `12-17 08:45` Anthropic in talks to raise US$17 billion to buy Nvidia chips - 联合早报 — *联合早报*
-- `12-17 08:00` EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters — *Reuters*
-- `12-17 07:58` Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters — *Reuters*
+- `12-17 17:57` AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - Yahoo Finance — *Yahoo Finance*
+- `12-17 17:57` AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - TradingView — *TradingView*
+- `12-17 17:36` Jensen Huang Returns With Stronger Circular Financing, Direct Loans and Deferred Payments - 조선일보 — *조선일보*
+- `12-17 16:42` Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia. - The Globe and Mail — *The Globe and Mail*
+- `12-17 16:37` NVIDIA (NVDA): Anthropic Seeks $17B Financing to Buy AI Chips - GuruFocus — *GuruFocus*
+- `12-17 16:36` Nvidia offers Amazon year-long payment window for AI chips - ET CIO SEA — *ET CIO SEA*
+- `12-17 15:45` OpenAI targets Korean finance, plans to train 1,000 in AI security - Chosunbiz — *Chosunbiz*
+- `12-17 15:40` Anthropic Seeks $17 Billion Funding to Purchase Nvidia AI Chips - 재경일보 — *재경일보*
 
 ## 🌍 연준·금리
-- `12-17 11:46` Rupee set to retreat on Fed-driven dollar rally, higher oil - Reuters — *Reuters*
-- `12-17 11:08` Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year - www.foreignpolicyjournal.com — *www.foreignpolicyjournal.com*
-- `12-17 09:27` Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com — *Bloomberg.com*
+- `12-17 16:41` Gold rebounds from two-week low as markets weigh Fed rate outlook - سانا — *سانا*
+- `12-17 16:01` Gold rebounds from two-week low as investors assess Fed rate outlook - Firstpost — *Firstpost*
+- `12-17 15:40` Gold rebounds from two-week low as markets assess Fed rate outlook - Reuters — *Reuters*
+- `12-17 14:46` Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS — *News 5 Cleveland WEWS*
+- `12-17 14:16` Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com — *Bloomberg.com*
+- `12-17 12:38` Dow Wipes Out 2026 Gains, Falling 1.62% as Hot Core PPI Fuels Fed Rate-Hike Bets - Latin Times — *Latin Times*
+- `12-17 11:08` Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year - Foreign Policy Journal — *Foreign Policy Journal*
 - `12-17 09:01` Europe’s major central banks poised to follow the Fed with year-end rate hikes - CNBC — *CNBC*
-- `12-17 06:54` Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate hikes have weighed on U.S. stocks. - 富途牛牛 — *富途牛牛*
-- `12-17 06:39` Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg.com — *Bloomberg.com*
-- `12-17 06:21` Cleveland fed's hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS — *News 5 Cleveland WEWS*
-- `12-17 04:54` Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters — *Reuters*
 
 ## 🌍 유가·지정학
-- `12-17 11:18` Oil Price Today (December 17): Brent crude rises to $87 as fresh strikes raise supply worries. What are ex - The Economic Times — *The Economic Times*
-- `12-17 11:03` Commodity Corner: Oil extends gains on supply concerns; gold price steadies - TradingView — *TradingView*
-- `12-17 11:00` Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ — *WSJ*
-- `12-17 10:35` Risk-Appetite Rebound and Oil Price Surge Push US Treasury Yields Higher Across the Curve, Long End Leads Losses - BigGo Finance — *BigGo Finance*
-- `12-17 10:28` Oil prices rise as Middle East tanker attacks revive supply concerns - Reuters — *Reuters*
-- `12-17 10:07` Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants - Al Jazeera — *Al Jazeera*
-- `12-17 10:06` Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg.com — *Bloomberg.com*
-- `12-17 10:04` Oil Prices Rose As Strait Of Hormuz Risks Came Back - Finimize — *Finimize*
+- `12-17 18:26` Iran’s navy says oil tanker catches fire after hitting mine in Strait of Hormuz - Arab News — *Arab News*
+- `12-17 18:21` Oil tanker hits mine, catches fire east of Hormuz - Mehr News Agency — *Mehr News Agency*
+- `12-17 18:19` Watch Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin - Bloomberg.com — *Bloomberg.com*
+- `12-17 18:00` Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg.com — *Bloomberg.com*
+- `12-17 17:46` Azerbaijan's Azeri Light Oil Price Rises to $94 per Barrel - Caspian Post — *Caspian Post*
+- `12-17 17:30` U.S. LNG Attracts Another Japanese Energy Giant - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-17 17:28` Rising Hormuz attacks drive up oil shipping costs, reshape tanker trade - Anadolu Ajansı — *Anadolu Ajansı*
+- `12-17 17:08` Has the oil industry cracked the Hormuz chokepoint? - The Economic Times — *The Economic Times*
 
 ## 🌍 시장 전반
-- `12-17 12:05` Fed Vice Chair Warns AI Data Center Debt Could Trigger Stock Selloff, Credit Crunch - BigGo Finance — *BigGo Finance*
-- `12-17 11:56` Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally - Bloomberg.com — *Bloomberg.com*
-- `12-17 11:29` Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-17 11:21` Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test - Yahoo Finance — *Yahoo Finance*
-- `12-17 11:13` Wall Street Climbs As Tech Stocks Lead Broad Market Rally - BusinessToday Malaysia — *BusinessToday Malaysia*
-- `12-17 11:13` [Opening Market] KOSPI Reclaims 5,100 Amid Semiconductor Rally - Businesskorea — *Businesskorea*
-- `12-17 10:57` Stocks rally ahead on cues from Wall Street, central banks loom - Reuters — *Reuters*
-- `12-17 10:56` Is the U.S. Stock Rally Just a Flash in the Pan? CCC-Rated Junk Bond Spreads Surge Past Three-Year High - BigGo Finance — *BigGo Finance*
+- `12-17 17:49` European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB - investingLive — *investingLive*
+- `12-17 17:40` Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg.com — *Bloomberg.com*
+- `12-17 17:35` Japan 20-year bond yields surge after weak auction, stock rally weighs on debt - The Economic Times — *The Economic Times*
+- `12-17 17:30` [Closing Market] KOSPI Jumps 2.26% Past 5,150 on AI Chip Rally Amid Won Sliding to 1,344 Per Dollar - Businesskorea — *Businesskorea*
+- `12-17 16:15` Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally - Bloomberg — *Bloomberg*
+- `12-17 16:07` Asian stocks rally as AI trades roar back, central banks loom - Yahoo Finance — *Yahoo Finance*
+- `12-17 15:55` KOSPI rises 2% as institutions buy and chip stocks rally - Chosunbiz — *Chosunbiz*
+- `12-17 15:44` Asian stock markets climb amid renewed faith in AI boom - Al Jazeera — *Al Jazeera*
