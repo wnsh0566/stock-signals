@@ -1,32 +1,32 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-18 19:31 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-18 19:49 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
+- `12-18 19:30` [亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 - 연합인포맥스 — *연합인포맥스*
 - `12-18 18:46` 미 반도체 훈풍에도 차가운 코스피…0.06% 하락 - 연합뉴스TV — *연합뉴스TV*
 - `12-18 18:21` [중국증시-마감] 美 반도체주 훈풍에도 혼조 마감 - 연합인포맥스 — *연합인포맥스*
 - `12-18 17:50` 코스피, 5150선 약보합 마감…‘검은 금요일’ 벗어났지만 산타랠리 불확실 - 굿모닝경제 — *굿모닝경제*
 - `12-18 17:40` [도쿄증시-마감] AI·반도체주 강세에 6만선 회복 - 연합인포맥스 — *연합인포맥스*
-- `12-18 17:30` [亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조 - KB Think — *KB Think*
+- `12-18 17:31` 코스피 ‘늑장’ 코스닥 ‘번복’…공시위반 132건 - 서울경제 — *서울경제*
 - `12-18 17:25` 5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤 - 주간동아 — *주간동아*
 - `12-18 17:14` 코스피, 외국인 11거래일째 매도에 하락…5,150선 방어 - 산경투데이 — *산경투데이*
-- `12-18 17:12` 오늘의 증시 - MBC 뉴스 — *MBC 뉴스*
 
 ## 🇰🇷 반도체·HBM
+- `12-18 19:35` SK하이닉스 주가, 오늘 하락하는 이유는? - Investing.com 한국어 — *Investing.com 한국어*
 - `12-18 19:21` 삼성전자, 올해 D램 매출 1위 탈환 전망…SK하이닉스와 격차 10%p - www.sisaworld.kr — *www.sisaworld.kr*
+- `12-18 18:57` 여주시·시민대책위, SK용인 반도체 2차 용수 공급 반발…육·수상 궐기·TF 압박 - 경기일보 — *경기일보*
 - `12-18 18:54` 충북도, 반도체 클러스터 지정 위해 산·학·관 협력체계 구축 - 경충일보 — *경충일보*
 - `12-18 18:52` (로컬포커스) ‘반도체 수도’ 용인 처인구 교통 지도 바뀐다 - 용인신문 — *용인신문*
 - `12-18 18:51` 반도체 산단·처인 개발… 하수처리 용량 확대 - 용인신문 — *용인신문*
 - `12-18 18:50` SK하이닉스, 용인 반도체 클러스터 방류수 안성 고삼저수지 우회하기로…방류 기준도 강화 - 경인일보 — *경인일보*
 - `12-18 18:46` 미 반도체 훈풍에도 차가운 코스피…0.06% 하락 - 연합뉴스TV — *연합뉴스TV*
-- `12-18 18:25` SK하이닉스, 기획예산처와 탄소제거 산업 육성 MOU - 디일렉 — *디일렉*
-- `12-18 18:22` AGI·휴머노이드 시대, "中 반도체 진격, 칩 성능 넘어 시스템 경쟁" - 뉴스핌 — *뉴스핌*
 
 ## 🇰🇷 금융주
-- `12-18 19:23` [인사] 우리금융지주·우리은행 - 뉴스저널리즘 — *뉴스저널리즘*
+- `12-18 19:29` [인사] 우리금융그룹 - www.fetv.co.kr — *www.fetv.co.kr*
 - `12-18 18:52` 우리금융, 지주·은행 조직개편…정보보호센터·영업추진그룹 신설 - 뉴시안 — *뉴시안*
 - `12-18 18:52` 우리금융, 지주·은행 해킹대응체계 일원화…외부 전문가 수혈 - 스마트투데이 — *스마트투데이*
 - `12-18 18:19` 우리금융그룹, 포용금융·정보보호 강화…우리은행 영업조직 재편·세대교체 - 웹이코노미 — *웹이코노미*
@@ -53,6 +53,7 @@
 - `12-18 08:17` Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 연준·금리
+- `12-18 19:34` Most major central banks hiked in unison this year, but 2027 looks different - WKZO — *WKZO*
 - `12-18 18:52` Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters — *Reuters*
 - `12-18 18:24` Trump is 'disappointed' in Fed Chairman Warsh 'so far' - Yahoo Finance — *Yahoo Finance*
 - `12-18 16:16` Gold heads for second weekly loss as Fed rate hike bets weigh on bullion - Investing.com — *Investing.com*
@@ -60,17 +61,23 @@
 - `12-18 12:27` Why Gulf's economic rebound in 2027 will not be plain sailing - The National — *The National*
 - `12-18 12:26` Gold set for second weekly fall as Fed rate concerns loom - CNBC — *CNBC*
 - `12-18 11:57` BOJ raises rates to 1.5%; most hikes in a single year since 1989 - Nikkei Asia — *Nikkei Asia*
-- `12-18 11:55` Federal Reserve leaves interest rates unchanged - KOIN.com — *KOIN.com*
 
 ## 🌍 유가·지정학
+- `12-18 19:22` Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz - Kurdistan24 — *Kurdistan24*
+- `12-18 19:16` Iran reports four oil tankers hit by explosions in Hormuz - energynews.pro — *energynews.pro*
 - `12-18 19:07` Brent crude oil price on Dec 21, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood — *Robinhood*
 - `12-18 19:00` South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 - `12-18 18:54` Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC — *CNBC*
 - `12-18 18:45` TotalEnergies Backs 18 Million-Ton Expansion of Texas LNG Project - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 - `12-18 18:31` Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ — *WSJ*
 - `12-18 18:29` Asian refiners rethink Middle East oil contracts after Iran war - The Arab Weekly — *The Arab Weekly*
-- `12-18 18:20` Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out - Defence24.com — *Defence24.com*
-- `12-18 18:05` Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war - سانا — *سانا*
 
 ## 🌍 시장 전반
-- ⚠️ 수집 실패: HTTPError
+- `12-18 19:30` Joseph Grinkorn Predicts MEGA Santa Claus Rally as Wall Street Prepares for a Powerful Market Rebound - StreetInsider — *StreetInsider*
+- `12-18 19:24` Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5% - CoinCodex — *CoinCodex*
+- `12-18 18:10` Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen - Yahoo Finance — *Yahoo Finance*
+- `12-18 18:01` Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally - Bloomberg — *Bloomberg*
+- `12-18 17:36` US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg — *Bloomberg*
+- `12-18 17:16` Japanese Stocks Extend Gains as AI, Semiconductor Shares Rally; Oil Gains - marketscreener.com — *marketscreener.com*
+- `12-18 16:58` Nvidia rally drives strong gains across US stock markets - AzerNews — *AzerNews*
+- `12-18 16:53` [Closing Market] KOSPI Slides After Rally Despite Micron-Led Gains - Businesskorea — *Businesskorea*
