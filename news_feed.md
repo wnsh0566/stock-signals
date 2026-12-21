@@ -1,80 +1,73 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-21 11:27 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-21 19:25 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-21 11:08` 코스피 흐름 연동 속 국고채 보합권 혼조…3년물 1bp↑ - KB Think — *KB Think*
-- `12-21 11:08` 美월가의 中증시 낙관론 빗나가…MSCI 중국지수 23% 급락 - 더구루 — *더구루*
-- `12-21 11:04` 국채선물 하락 출발…美증시 산타랠리 속 코스피 주시 - 연합인포맥스 — *연합인포맥스*
-- `12-21 10:48` [AI MY 뉴스] 21일 중국증시 '美 산타랠리 기대·中 LPR 주목…물가와 정책 변수 주시' - 뉴스핌 — *뉴스핌*
-- `12-21 10:45` [장중시황] 코스피, 외국인 매도에 상승폭 축소…5170선 등락 - 브릿지경제 — *브릿지경제*
-- `12-21 10:37` [2026 증시 결산①] 사상 최대 실적에도 ‘반토막’ 삼전닉스···내년엔? - 시사저널e — *시사저널e*
-- `12-21 10:37` BofA "美 증시, 저가 매수 유입에도 내년 초까지 부진 전망…경고 신호 포착" - 연합인포맥스 — *연합인포맥스*
-- `12-21 10:36` 국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think — *KB Think*
+- `12-21 19:08` 내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수 - 한겨레 — *한겨레*
+- `12-21 18:51` 현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세 - 네이버페이 머니스토리 — *네이버페이 머니스토리*
+- `12-21 18:40` 코스피, 기관 매수세에 2%대 상승 5290선 마감...현대차그룹株 ‘동반 상승’도 - www.ksdaily.co.kr — *www.ksdaily.co.kr*
+- `12-21 18:13` [외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로 - 연합인포맥스 — *연합인포맥스*
+- `12-21 18:12` [중국증시-마감] 美 대중 반도체 규제 우려에도 상승…정책 기대 - 연합인포맥스 — *연합인포맥스*
+- `12-21 18:04` 코스피, 장중 5300선 돌파 뒤 5290.34 마감…기관 1조2962억 매수에 2.72% 급등 - 제민일보 — *제민일보*
+- `12-21 17:49` 현대차 15% 폭등…코스피 5300선 턱밑까지 '껑충' - SBS Biz — *SBS Biz*
+- `12-21 17:47` ‘산타랠리’ 발목 잡는 AI 비관론… 연말연시 코스피 ‘안갯속’ - 부산일보 — *부산일보*
 
 ## 🇰🇷 반도체·HBM
-- `12-21 11:15` 이종민 에이직랜드 대표 “글로벌 반도체 디자인하우스 ‘빅3’ 도약” - 문화일보 — *문화일보*
-- `12-21 11:15` 5대 은행 정기예금 70％가 기업 돈…반도체 호황이 견인 - 미디어재단 TBS — *미디어재단 TBS*
-- `12-21 11:11` HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자' - 글로벌이코노믹 — *글로벌이코노믹*
-- `12-21 11:10` "메모리 반도체 수혜는 완제품 제조사가"…순수 기업 담은 ETF 나온다 - 머니투데이 — *머니투데이*
-- `12-21 11:08` 美 빅테크 AI 투자 1조2000억달러… 반도체 장비·전력기기 수출길 열린다 - 조선일보 — *조선일보*
-- `12-21 11:08` [특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세 - 비즈트리뷴 — *비즈트리뷴*
-- `12-21 11:05` HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF' - www.thecommoditiesnews.com — *www.thecommoditiesnews.com*
-- `12-21 11:01` [친절한 경제] 뉴욕증시 반등, 미 상원 반도체 수출통제 강화…한국 기업은 무엇을 봐야 하나 - https://www.standingout.kr/ — *https://www.standingout.kr/*
+- `12-21 19:08` 내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수 - 한겨레 — *한겨레*
+- `12-21 19:06` 이남오 함평군수, 민형배 시장에 110만 평 규모 반도체 배후 산단 조성 건의 > 뉴스 - 더코리아 — *더코리아*
+- `12-21 18:50` “현장 맞춤형 교육으로 AI·반도체 전문인력 키운다” - 아이굿뉴스 — *아이굿뉴스*
+- `12-21 18:36` SK하이닉스 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹어 - 한겨레 — *한겨레*
+- `12-21 18:21` 800조 반도체 투자에도 전남광주 기업 ´사각지대´ 우려 커진다 - 무등일보 — *무등일보*
+- `12-21 18:12` [중국증시-마감] 美 대중 반도체 규제 우려에도 상승…정책 기대 - 연합인포맥스 — *연합인포맥스*
+- `12-21 18:10` 올해 삼전닉스 반도체 설비투자 120조원대… AI 수요 대응까진 ‘시차’ - 한국일보 — *한국일보*
+- `12-21 18:09` 미국 상원, 대중 AI 반도체 수출 규제 강화 법안 통과 - 블루밍비트 — *블루밍비트*
 
 ## 🇰🇷 금융주
-- `12-21 11:24` 신한은행, IRP 로보어드바이저 일임서비스 출시…연금 운용 지원 - 이지경제 — *이지경제*
-- `12-21 10:41` 금리 인상에도 은행주 뒷걸음… 조달 비용 증가에 대손 부담 - Chosunbiz — *Chosunbiz*
-- `12-21 10:26` 우리금융, 지주·은행 조직개편···포용금융·정보보호 전담체계 구축 - 뉴스포스트 — *뉴스포스트*
-- `12-21 10:26` 신한은행, 금감원 포용금융 시상식 2개 부문 수상 - 이지경제 — *이지경제*
-- `12-21 09:53` BNK금융지주, 경남은행장 김태한 연임 후보·시스템 대표 배진호 추천 - 인더뉴스 — *인더뉴스*
-- `12-21 09:47` 4대 금융지주, 주담대 위험가중치 최대 4배…주주환원 영향은 - PRESS9 — *PRESS9*
-- `12-21 09:42` 역대 최장 하락에 싸진 美 은행주…오펜하이머, 웰스파고·씨티 '아웃퍼폼' 상향 - 연합인포맥스 — *연합인포맥스*
-- `12-21 09:33` [모닝 리포트] "은행주 방어 매력 여전해도...주도주 반등 땐 초과상승 쉽지 않아" - 뉴스핌 — *뉴스핌*
+- `12-21 18:36` [더밸류 브리핑] 오늘의 금융계 소식...대산농촌재단· 하나금융지주 - 더밸류뉴스 — *더밸류뉴스*
+- `12-21 18:12` 지난주 BNK금융만 웃더니…은행주 상승률 1~3위 휩쓴 지방금융 - 뉴스락 — *뉴스락*
+- `12-21 17:24` 이찬진 "금융지주 CEO 선임 절차 점검, 주총 전 공개"···NH 관여설 일축 - 서울파이낸스 — *서울파이낸스*
+- `12-21 17:11` 이찬진 4대 금융지주 이사회 정조준 : 회장부터 은행장 인선까지 들여다보고 주총 전 결과 공개 - 허프포스트코리아 — *허프포스트코리아*
+- `12-21 17:11` 이찬진 "내달 금융지주 경영승계 집중 점검…가계대출 총량관리 유효" - 파이낸셜뉴스 — *파이낸셜뉴스*
+- `12-21 16:57` 이찬진 금감원장, 금융지주 CEO 인선 적정성 따진다…주총 전 평가 공개 - FETV — *FETV*
+- `12-21 16:53` 하나금융그룹, 대전 서민금융 복합지원센터 개소…지역 밀착형 포용금융 확대 - 파이낸스투데이 — *파이낸스투데이*
+- `12-21 16:50` 하나금융, 대전·충청 포용금융 거점 구축…민관 협력 강화 - 뉴스워치 — *뉴스워치*
 
 ## 🇰🇷 정책·거시
 - `12-20 20:07` 카드뉴스 - 홍보자료 - 알림마당 - 금융위원회 — *금융위원회*
 - `12-20 14:41` 97주 만에 꺾인 서울 아파트값…李정부 부동산 대책 통했나 - 쿠키뉴스 — *쿠키뉴스*
 
 ## 🌍 AI·빅테크
-- `12-21 11:16` SpaceX, Broadcom and Nvidia: Why Elon Musk Could Need His Own AI Chip - Coinpaper — *Coinpaper*
-- `12-21 10:18` Dolphin Daily | Anthropic Tops $2T, OpenAI's Loans Tighten: AI Duo Diverge? - Longbridge — *Longbridge*
-- `12-21 10:01` Nvidia AI chips booked in S’pore shipped from US to other countries: Shanmugam - The Straits Times — *The Straits Times*
-- `12-21 09:36` OpenAI Shuts Down Runaway Experimental Model; Lenders Tighten Financing Terms; Compute Investment Outlook Clouded - BigGo Finance — *BigGo Finance*
-- `12-21 09:25` Wall Street Cuts Nvidia Targets While Raising Broadcom as the Safer AI Trade - BigGo Finance — *BigGo Finance*
-- `12-21 08:35` OpenAI Lenders Concerned About Startup’s Creditworthiness - PYMNTS.com — *PYMNTS.com*
-- `12-21 08:25` Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding - SiliconANGLE — *SiliconANGLE*
-- `12-21 07:06` OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune — *Fortune*
+- `12-21 18:33` ORCL, AMZN Stocks In Focus As Lenders Reportedly Impose Terms On OpenAI — Broadcom Agrees To Backstop Jalapeno Chip Deployment - Yahoo Finance — *Yahoo Finance*
+- `12-21 18:04` JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain - TradingView — *TradingView*
+- `12-21 18:03` OpenAI Halts AI Agent Experiment After Rogue Goals Emerge - Global Banking & Finance Review — *Global Banking & Finance Review*
+- `12-21 16:19` OpenAI's Hardware Delay, Premji Invest's $1.5bn AI & Robotics Fund, and the Coming Inference Silicon Shift - Dealroom — *Dealroom*
+- `12-21 15:47` Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks - Yahoo Finance — *Yahoo Finance*
+- `12-21 15:07` OpenAI faces tighter financing as Anthropic raises funds more easily - Chosunbiz — *Chosunbiz*
+- `12-21 14:20` OpenAI Faces Tougher Terms on New Chip-Backed Loans: FT - The Defiant — *The Defiant*
+- `12-21 14:00` A $1.25 trillion valuation, but tougher loans: Why OpenAI faces lender scrutiny - Firstpost — *Firstpost*
 
 ## 🌍 연준·금리
-- `12-21 11:01` Gold rises as markets await US inflation data for Fed rate clues - The Economic Times — *The Economic Times*
-- `12-21 11:00` Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T - TradingView — *TradingView*
-- `12-21 10:41` Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It? - Coinpaper — *Coinpaper*
-- `12-21 07:15` Trump claims 3-point interest rate cut could generate $20T over a decade - TradingView — *TradingView*
-- `12-21 05:00` Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com — *Bloomberg.com*
-- `12-21 03:17` Wall Street's "Shadow Banks" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind? - The Motley Fool — *The Motley Fool*
-- `12-20 23:30` Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it - CNBC — *CNBC*
-- `12-20 07:20` Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos — *ABC News - Breaking News, Latest News and Videos*
+- ⚠️ 수집 실패: HTTPError
 
 ## 🌍 유가·지정학
-- `12-21 11:03` US no closer to ending Iran war despite Hormuz oil recovery, Rubio says - The Express Tribune — *The Express Tribune*
-- `12-21 10:53` OIL PRICE WATCH: Rollbacks seen before Christmas - ABS-CBN — *ABS-CBN*
-- `12-21 10:49` Oil prices rise on supply worries stoked by Middle East attacks - CNBC — *CNBC*
-- `12-21 10:25` Two oil tankers catch fire after hitting sea mines in Strait of Hormuz - Rediff.com — *Rediff.com*
-- `12-21 10:25` Oil Prices Set for Weekly Gain as Iran Expands Attacks Beyond Strait of Hormuz - International Business Times — *International Business Times*
-- `12-21 10:05` Oil rally raises fresh inflation fears as Iran escalates attacks on tankers - Newswav — *Newswav*
-- `12-21 09:27` Oil Prices Rose As Red Sea And Hormuz Risks Grew - Finimize — *Finimize*
-- `12-21 09:13` Oil extends advance as Iran steps up tanker attacks in Mideast - The Business Times — *The Business Times*
+- `12-21 19:24` Oil price today: Brent retreats below $90 as Middle East shipping risks mount - Invezz — *Invezz*
+- `12-21 19:11` What We Know About Iran’s Military Budget - The New York Times — *The New York Times*
+- `12-21 19:10` Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine - The New York Times — *The New York Times*
+- `12-21 18:30` Canada Says New Oil Pipeline Is Critical to National Security - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-21 17:53` Iran Vows to Sustain Oil Exports Through Alternative Routes Amid Sanctions - The Sentinel - of this Land, for its People — *The Sentinel - of this Land, for its People*
+- `12-21 17:42` Iran army says another oil tanker caught fire after striking naval mine - Yeni Safak English — *Yeni Safak English*
+- `12-21 17:41` Iran Appoints Hamid Bovard as Oil Minister Amid Production Recovery Efforts - Egypt Oil & Gas — *Egypt Oil & Gas*
+- `12-21 17:30` Iran War Deepens China's Dependence on U.S. Ethane - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
-- `12-21 10:51` Futures Fall After Big Rally; 17 Actionable Stocks - Investor's Business Daily — *Investor's Business Daily*
-- `12-21 10:07` Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-21 08:11` [Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제 — *아시아경제*
-- `12-21 08:05` Stock Futures Drift Higher After Best Market Rally Since April 2025 - Barron's — *Barron's*
-- `12-21 07:55` Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years - BigGo Finance — *BigGo Finance*
-- `12-21 07:06` OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune — *Fortune*
-- `12-21 06:00` S&P 500: The Last Rally Before The Fed Breaks The Market (Technical Analysis) - Seeking Alpha — *Seeking Alpha*
-- `12-21 01:19` US Stock Market This Week: Will the Dow Jones and Nasdaq Extend Their Rally Ahead of Christmas? - Stocks Down Under — *Stocks Down Under*
+- `12-21 19:13` BTIG: SPX 6% rally raises questions about a lasting market bottom - Investing.com — *Investing.com*
+- `12-21 19:08` US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027 - Livemint — *Livemint*
+- `12-21 19:00` Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year. - MarketWatch — *MarketWatch*
+- `12-21 19:00` The ‘Santa Claus Rally’ Has Disappointed Investors for 3 Years. Do You Still Believe? - Investopedia — *Investopedia*
+- `12-21 18:45` AI Investment Doubts Sink Year-End Rally as Foreigners Dump $9.1 Billion in South Korean Stocks, Leaving KOSPI in the Fog - BigGo Finance — *BigGo Finance*
+- `12-21 18:28` South Korean stock stabilisation fund is in operation, market watchdog chief says - Reuters — *Reuters*
+- `12-21 18:27` Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap - Bloomberg.com — *Bloomberg.com*
+- `12-21 18:00` Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week - Yahoo Finance — *Yahoo Finance*
