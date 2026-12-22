@@ -1,80 +1,81 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-22 04:43 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-22 12:28 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-22 03:26` 뉴욕증시, 4거래일 연속 상승 시도…나스닥 0.29%↑ - 블루밍비트 — *블루밍비트*
-- `12-22 03:11` 유럽증시, 산타 랠리 기대감 속에 일제히 상승… 방산 3.5%↑, 자동차 2.3%↑ - 뉴스핌 — *뉴스핌*
-- `12-22 00:50` 미 국채가 하락…증시 산타 랠리 기대감에 10년물 5%대 재진입 - 연합인포맥스 — *연합인포맥스*
-- `12-22 00:30` [머니 컨설팅]급등락 증시에 지쳤다면 ‘알짜’ ETF가 대안 - 동아일보 — *동아일보*
-- `12-22 00:13` [사진] ‘산타랠리 기대감’ 코스피 2.7% 반등 - 미주중앙일보 — *미주중앙일보*
-- `12-22 00:00` "하락 과정에서의 반등일 뿐"…김영익, 연말 증시 상승에 신중론 - 뉴시스 — *뉴시스*
-- `12-21 23:56` 뉴욕증시, 기술주 강세에 상승 출발 - 연합뉴스 — *연합뉴스*
-- `12-21 23:48` 뉴욕증시, 기술주 강세에 상승 출발…나스닥 0.73%↑ - Chosunbiz — *Chosunbiz*
+- `12-22 11:53` 코스피, 장중 내림세 지속…반도체주 일제히 하락 - 연합뉴스TV — *연합뉴스TV*
+- `12-22 11:45` 美 반도체 규제에 신중한 亞 증시…일단 보합세[Asia오전] - 머니투데이 — *머니투데이*
+- `12-22 11:43` [오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다 - 한국경제 — *한국경제*
+- `12-22 11:41` 코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴 - 산경투데이 — *산경투데이*
+- `12-22 11:40` [2026 증시 결산④] 휴머노이드 열풍에도 고점 밑도는 로봇주···수익화 성과가 관건 - 시사저널e — *시사저널e*
+- `12-22 11:30` 외국인 230조 팔고 개미는 90조 샀다…언제까지 버텨야 하나 - 머니투데이 — *머니투데이*
+- `12-22 11:29` 코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대 - 연합뉴스 — *연합뉴스*
+- `12-22 11:29` [외환] 코스피 약세 속 소폭 상승…1.80원↑ - 연합인포맥스 — *연합인포맥스*
 
 ## 🇰🇷 반도체·HBM
-- `12-22 04:37` AI 데이터센터 투자 확산…삼성전자·SK하이닉스 다음 수혜주는? - 핀포인트뉴스 — *핀포인트뉴스*
-- `12-22 03:35` [기획 메모리 호황의 수명을 묻다 ②] SK하이닉스·삼성 중국 공장, 미국 '1년 허가'로 장비 들인다 - 글로벌이코노믹 — *글로벌이코노믹*
-- `12-22 03:05` [美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사람이 급하다…2030년 15만 7000명 모자라 - 글로벌이코노믹 — *글로벌이코노믹*
-- `12-22 03:01` 미 상원, 대중 AI 반도체 수출규제 강화 법안 만장일치 통과…하원 21일 심의 - Korea Times Chicago — *Korea Times Chicago*
-- `12-22 02:47` 미 상원, 대중국 첨단 AI 반도체 수출 규제 강화 법안 통과 - VOA 한국어 홈페이지 — *VOA 한국어 홈페이지*
-- `12-22 02:23` 삼성전자·SK하이닉스, 악재에도 올랐다…증권가가 ‘1월 말’ 주목하는 이유 - 데일리25 — *데일리25*
-- `12-22 02:19` [알고보니] 대한민국은 왜 반도체 강국이 됐을까? - 강릉뉴스 — *강릉뉴스*
-- `12-22 02:12` 中, 美상원 반도체 수출통제법 통과에 반발…"단호히 조치할 것" - 조세금융신문 — *조세금융신문*
+- `12-22 12:14` ‘K자 양극화 해소’ 현금성 지원… 반도체 세수로 ‘돈풀기’ 논란 - 문화일보 — *문화일보*
+- `12-22 12:13` 안성시 “반도체 방류수로 인한 농작물 피해, SK하이닉스가 보상” - 천지일보 — *천지일보*
+- `12-22 12:10` 美의회 '中반도체 고사 법안' 통과…"강력 규제" - 연합뉴스 한민족센터 — *연합뉴스 한민족센터*
+- `12-22 12:10` 美의회 ’中반도체 고사 법안’ 통과…“강력 규제“ - 연합뉴스TV — *연합뉴스TV*
+- `12-22 12:04` 내년 경제도 AI가 이끈다...반도체 쏠림은 경계 - 지디넷코리아 — *지디넷코리아*
+- `12-22 12:04` 美, 中 반도체 규제 확대… 동맹국도 압박 - 천지일보 — *천지일보*
+- `12-22 12:01` '엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과 - BBC — *BBC*
+- `12-22 12:00` 스티커 붙이듯 반도체 위에 '신소재' 붙인다…성공률 94% - 연합뉴스 — *연합뉴스*
 
 ## 🇰🇷 금융주
-- `12-22 03:52` 회장 잘 뽑았나… 금융지주 이사회 검증대 - 머니투데이 — *머니투데이*
-- `12-21 19:43` 이찬진 "내년 1월 금융지주 승계절차 집중 점검…주총 전 결과 공개" [금감원장 기자간담회] - 한국금융신문 — *한국금융신문*
-- `12-21 18:36` [더밸류 브리핑] 오늘의 금융계 소식...대산농촌재단· 하나금융지주 - 더밸류뉴스 — *더밸류뉴스*
-- `12-21 18:12` 지난주 BNK금융만 웃더니…은행주 상승률 1~3위 휩쓴 지방금융 - 뉴스락 — *뉴스락*
-- `12-21 17:24` 이찬진 "금융지주 CEO 선임 절차 점검, 주총 전 공개"···NH 관여설 일축 - 서울파이낸스 — *서울파이낸스*
-- `12-21 16:57` 이찬진 금감원장, 금융지주 CEO 인선 적정성 따진다…주총 전 평가 공개 - FETV — *FETV*
-- `12-21 16:53` 하나금융그룹, 대전 서민금융 복합지원센터 개소…지역 밀착형 포용금융 확대 - 파이낸스투데이 — *파이낸스투데이*
-- `12-21 16:50` 하나금융, 대전·충청 포용금융 거점 구축…민관 협력 강화 - 뉴스워치 — *뉴스워치*
+- `12-22 12:00` 5대 금융지주·산은·기은, 기업대출·투자 114조↑…가계대출의 6배 - 연합인포맥스 — *연합인포맥스*
+- `12-22 11:41` [금융 거버넌스 개혁] 3년은 짧다…반복되는 ’셀프 연임’ 논란 왜? - 주주경제신문 — *주주경제신문*
+- `12-22 11:16` [이슈&논란] 금융지주 승계 검증하겠다던 금감원, 농협금융 앞에서는 말끝 흐렸다…이찬진의 '선택적 승계 검증' - 뉴스스페이스 — *뉴스스페이스*
+- `12-22 10:41` 증권·보험 품은 임종룡, 이제는 수익성 승부…우리금융 '2기 경영' 속도 낸다 - 테크M — *테크M*
+- `12-22 10:39` 하나금융티아이, 금융 특화 AI 플랫폼 개발…그룹 관계사 확대 - 이지경제 — *이지경제*
+- `12-22 10:27` [넘버스노트] 메리츠금융지주에 반대표 던졌던 다올자산운용 - 넘버스 — *넘버스*
+- `12-22 10:21` KB금융그룹, 오픈AI와 AI 전환·사이버 보안 협력 강화…금융 AI 혁신 가속화 - 파이낸스투데이 — *파이낸스투데이*
+- `12-22 10:03` 연말 배당 시즌의 역설…고배당株 줄줄이 `찬바람` - 매일신문 — *매일신문*
 
 ## 🇰🇷 정책·거시
+- `12-21 15:32` 숫자만 앞세운 공급대책...2028년 서울 입주 절벽 '경고등' - 일요경제 — *일요경제*
 - `12-20 18:34` 카드뉴스 - 홍보자료 - 알림마당 - 금융위원회 — *금융위원회*
 - `12-20 14:41` 97주 만에 꺾인 서울 아파트값…李정부 부동산 대책 통했나 - 쿠키뉴스 — *쿠키뉴스*
 
 ## 🌍 AI·빅테크
-- `12-22 03:54` OpenAI Faces Mounting Financing Pressure as Nvidia's $105 Billion Guarantee Comes Into Focus - Kriptofoni — *Kriptofoni*
-- `12-22 03:13` Broadcom Is Taking On More Financial Risk to Help Fund OpenAI’s Chip Expansion - TipRanks — *TipRanks*
-- `12-22 02:30` Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6% - 24/7 Wall St. — *24/7 Wall St.*
-- `12-22 02:25` Nvidia's 2027 Outlook Clouded by Financing Questions, Rising Customer Chip Ambitions - BigGo Finance — *BigGo Finance*
-- `12-22 01:57` OpenAI launches Voyager partner program, giving some organizations early access to its top models - Yahoo Finance — *Yahoo Finance*
-- `12-22 01:39` Apollo, Goldman design debt structure for Nvidia’s $500B chip financing plan - Crypto Briefing — *Crypto Briefing*
-- `12-22 00:47` As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity - Yahoo Finance — *Yahoo Finance*
-- `12-22 00:46` OpenAI’s Lenders Are Asking Tough Questions as Its Financial Situation Deteriorates - Futurism — *Futurism*
+- `12-22 10:24` KB Financial discusses AI transformation with OpenAI - The Korea News Plus — *The Korea News Plus*
+- `12-22 09:35` South Korea's KB Financial Adopts OpenAI's Daybreak, Strengthening AX and Security - BigGo Finance — *BigGo Finance*
+- `12-22 08:59` OpenAI offers some partners advanced AI models unavailable to public - Yahoo Finance UK — *Yahoo Finance UK*
+- `12-22 07:50` OpenAI Offers Select Firms Access to Advanced AI Models - Global Banking & Finance Review — *Global Banking & Finance Review*
+- `12-22 07:37` Nvidia faces uncertain future as Senate targets AI exports - TheStreet — *TheStreet*
+- `12-22 06:51` AVGO Stock Rises as Broadcom Backs OpenAI Chip Financing - FinanceFeeds — *FinanceFeeds*
+- `12-22 06:48` Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance — *Yahoo Finance*
+- `12-22 06:40` House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 연준·금리
-- `12-22 04:23` The S&P 500 fell nearly 12% from its October record, then rebounded - qz.com — *qz.com*
-- `12-22 04:17` Mortgage Rates Today: Rates Fall to 7.26% Despite 85% Odds of a January Fed Hike - Coinpaper — *Coinpaper*
-- `12-22 02:43` PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway - 24/7 Wall St. — *24/7 Wall St.*
-- `12-22 02:27` The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - AOL.com — *AOL.com*
-- `12-22 02:12` Why higher rates might pack less punch for corporate America - Axios — *Axios*
-- `12-22 02:07` The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - The Motley Fool — *The Motley Fool*
-- `12-22 01:59` Gold slips to near three-week low as rate-hike bets lift yields - Reuters — *Reuters*
-- `12-21 23:15` Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood - 24/7 Wall St. — *24/7 Wall St.*
+- `12-22 11:55` U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 - finance.biggo.com — *finance.biggo.com*
+- `12-22 10:50` Dollar holds ground ahead of key U.S. inflation reading - CNBC — *CNBC*
+- `12-22 09:28` Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Nation Thailand — *Nation Thailand*
+- `12-22 09:25` CICC: The More Credible the Federal Reserve's Hawkish Guidance, the Fewer Actual Rate Hikes - BigGo Finance — *BigGo Finance*
+- `12-22 08:36` What the Fed will be watching in this week's inflation report - Marketplace.org — *Marketplace.org*
+- `12-22 07:58` Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters — *Reuters*
+- `12-22 07:22` Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says - investingLive — *investingLive*
+- `12-22 06:49` Bank of Korea Expects U.S. Inflation to Stay Above Target Next Year - 조선일보 — *조선일보*
 
 ## 🌍 유가·지정학
-- `12-22 04:30` Saudi Arabia Pumps More Crude Than in January but Exports Less - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-22 04:01` Oil Price (WTI) on Dec 22, 2026 - Robinhood — *Robinhood*
-- `12-22 04:00` Central Asia Faces a Winter Fuel Crisis as Supplies Run Short - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-22 03:30` ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-22 03:29` Hormuz Attacks Worry Traders, But Oil Mixed As Fundamentals Remain Robust - Ship & Bunker — *Ship & Bunker*
-- `12-22 03:23` Iranian Parliament Confirms Hamid Bovard as Oil Minister: 8 outlets compared - NewsCord — *NewsCord*
-- `12-22 03:00` Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-22 02:50` Oil Price Forecast: Brent Tops $90.53, WTI $81.74 on Hormuz Strikes; $94.90 and $85.16 in Play - TradingNEWS — *TradingNEWS*
+- `12-22 11:55` Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance — *BigGo Finance*
+- `12-22 11:28` Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher - The Economic Times — *The Economic Times*
+- `12-22 11:08` Oil prices steady as Hormuz attacks offset by higher Saudi crude exports - Business Standard — *Business Standard*
+- `12-22 11:05` South Korea to Phase Out Oil Price Cap System Next Year, Pairing It With Flexible Fuel Tax Adjustments - BigGo Finance — *BigGo Finance*
+- `12-22 09:54` Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5% - CEO Economy — *CEO Economy*
+- `12-22 09:00` China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-22 08:58` Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks - investingLive — *investingLive*
+- `12-22 08:12` Oil tops US$90 after Hormuz ship strikes as Hong Kong bus fares and power tariffs rise in January - International Business Times — *International Business Times*
 
 ## 🌍 시장 전반
-- `12-22 04:30` Could a Santa rally herald a strong 2027 for the stock market? - The Times — *The Times*
-- `12-22 03:48` ‘The path is now clear for a robust rally into 2027,’ says Morgan Stanley's Mike Wilson (SP500) - Seeking Alpha — *Seeking Alpha*
-- `12-22 03:34` Bloom Energy Stock Cools Off After Last Week's AI Power Rally: What's Going On? - Benzinga — *Benzinga*
-- `12-22 03:31` S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-22 03:16` Rubrik, IBD Stock Of The Day, Rides Cybersecurity Rally As Platform Strategy Evolves - Investor's Business Daily — *Investor's Business Daily*
-- `12-22 03:03` European stocks extend the rally to start the holiday-shortened week - investingLive — *investingLive*
-- `12-22 03:03` That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money - MarketWatch — *MarketWatch*
-- `12-22 02:58` US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes - Bloomberg.com — *Bloomberg.com*
+- `12-22 11:44` US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained - Livemint — *Livemint*
+- `12-22 11:35` Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com — *Bloomberg.com*
+- `12-22 10:46` Can Indian stock market see a Santa Claus rally in 2026? Analysts weigh in - Business Standard — *Business Standard*
+- `12-22 09:59` South Korea turns to CEO behind 1,800% rally to fix its stock market - The Business Times — *The Business Times*
+- `12-22 09:52` Global Market Today: Asian stocks muted in early trade after US rally - The Economic Times — *The Economic Times*
+- `12-22 09:04` Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters — *Reuters*
+- `12-22 09:00` U.S. stock futures edge higher as investors weigh tech rally and Nvidi… - Rich Picks Daily — *Rich Picks Daily*
+- `12-22 08:45` U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh - Eurasia Business News — *Eurasia Business News*
