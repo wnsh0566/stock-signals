@@ -1,79 +1,86 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-24 12:35 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-24 19:10 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-24 12:17` 코스피, 장중 상승세 유지…반도체 우려 일부 해소 - 연합뉴스TV — *연합뉴스TV*
-- `12-24 11:45` 소노인터내셔널, 세무조사로 미뤄진 코스피 예심 6개월 만에 통과 - 뉴스톱 — *뉴스톱*
-- `12-24 11:29` [2026 IPO 결산] 코스피 상장 '단 1건' 한파 속 상·하반기 '양극화'…내년 신규 제도 '주목' - 프라임경제 — *프라임경제*
-- `12-24 11:24` 코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환 - 연합뉴스 — *연합뉴스*
-- `12-24 11:23` [오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등 - 한국경제 — *한국경제*
-- `12-24 11:14` 올해 증시 폐장까지 나흘…주식 투자자가 놓치면 안 될 절세 막차 - 한국경제 — *한국경제*
-- `12-24 11:03` 증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저 - 중앙일보 — *중앙일보*
-- `12-24 10:48` “코스피200, 20% 떨어져도 월 수익”…교보증권, 연 5.94% ELB 공모 - 디지털데일리 — *디지털데일리*
+- `12-24 19:02` 반도체 투자심리 개선…코스피, 5,246에 장마감 - 연합뉴스TV — *연합뉴스TV*
+- `12-24 18:56` [증시와이드] 연말 증시, 배당 챙기고 성장주 살펴라 - 국제신문 — *국제신문*
+- `12-24 18:53` [베트남 증시] VN지수, 대형주 투매에 2.15% 급락…연중 최저치 - 뉴스핌 — *뉴스핌*
+- `12-24 18:48` 삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나 - 경북매일 — *경북매일*
+- `12-24 18:45` 소비심리 8개월 만에 최저…증시·반도체 우려 여파 - 연합뉴스TV — *연합뉴스TV*
+- `12-24 18:09` [중국증시-마감] 美·中 무역 휴전 연장에 반등 - 연합인포맥스 — *연합인포맥스*
+- `12-24 17:42` “5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감 - 디지털데일리 — *디지털데일리*
+- `12-24 17:37` 외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이 - 한국경제 — *한국경제*
 
 ## 🇰🇷 반도체·HBM
-- `12-24 12:17` 코스피, 장중 상승세 유지…반도체 우려 일부 해소 - 연합뉴스TV — *연합뉴스TV*
-- `12-24 12:12` 서울대, 2028학년도 반도체 계약학과 신설 추진 - 동아일보 — *동아일보*
-- `12-24 11:52` SK하닉, AI·반도체 펀드에 13조 출자 - 문화일보 — *문화일보*
-- `12-24 11:46` 반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅 - 주간조선 — *주간조선*
-- `12-24 11:43` 올해 D램·내년 HBM…삼성, SK하이닉스 제치고 ‘메모리 왕좌’ 노린다 - 인사이트코리아 — *인사이트코리아*
-- `12-24 11:41` 114조 현금 쌓은 SK하이닉스, 13.4조 AI 간접투자 나선다 - 마켓잉크 — *마켓잉크*
-- `12-24 11:40` 호남반도체 산단 토지거래허가구역 364㎢서 21㎢로 축소 - 전남일보|진일보 — *전남일보|진일보*
-- `12-24 11:33` SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 - 쿠키뉴스 — *쿠키뉴스*
+- `12-24 19:02` 반도체 투자심리 개선…코스피, 5,246에 장마감 - 연합뉴스TV — *연합뉴스TV*
+- `12-24 18:48` 삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나 - 경북매일 — *경북매일*
+- `12-24 18:45` 소비심리 8개월 만에 최저…증시·반도체 우려 여파 - 연합뉴스TV — *연합뉴스TV*
+- `12-24 18:27` 최태원, 9년 이혼소송 마침표…AI·반도체 투자 가속 - 서울경제TV — *서울경제TV*
+- `12-24 18:08` 최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 학과 지원 타진 - 한양경제 — *한양경제*
+- `12-24 18:03` 중국 외교부 “미국 반도체법안, 미중 무역합의 심각 위배” - KBS 뉴스 — *KBS 뉴스*
+- `12-24 18:01` 日 엘레판테크, 111억엔 투자 유치…AI 반도체 칩 간 통신 병목 해결 나선다 - 인공지능신문 — *인공지능신문*
+- `12-24 17:47` SK하이닉스, AI·반도체 펀드에 13.4조 출자…‘제2 키옥시아’ 키운다 - 서울경제 — *서울경제*
 
 ## 🇰🇷 금융주
-- `12-24 12:12` ‘은행 고객’을 ‘그룹 고객’으로…신한·하나금융의 시너지 전략 - 스마트투데이 — *스마트투데이*
-- `12-24 12:05` 강태영 NH농협은행장 1년 연임…이대훈 이어 역대 두 번째 - 자본시장뉴스 — *자본시장뉴스*
-- `12-24 11:56` 하나금융지주·하나은행, 임원 인사 단행…이호성 부회장 신규 위촉 - 퍼블릭뉴스통신 — *퍼블릭뉴스통신*
-- `12-24 11:40` 하나금융그룹, 2027년 조직개편·임원 인사 단행… 포용금융·AX 대전환 가속 - Korea IT Times — *Korea IT Times*
-- `12-24 11:30` [하나금융 인사] ①함영주 회장의 '시너지 조직', 전진 배치된 '이호성 은행장' - FETV — *FETV*
-- `12-24 11:15` [2027년 인사] 신한금융, 종합금융그룹 경쟁력 강화를 위한 '조직 재설계' - 데일리팝 — *데일리팝*
-- `12-24 11:02` 2027년 생산적 금융, 첨단산업·지역기업에 무게 - 데일리팝 — *데일리팝*
-- `12-24 11:00` 증권사 수탁수수료 40.4% 급감…기업금융 조직 키운다 - 자본시장뉴스 — *자본시장뉴스*
+- `12-24 18:12` 이재근號 KB금융, 첫 조직개편·인사 키워드는 ‘안정 속 변화’ - 아시아투데이 — *아시아투데이*
+- `12-24 18:12` [인사] KB금융지주 - ER 이코노믹리뷰 — *ER 이코노믹리뷰*
+- `12-24 18:08` KB금융, 지주에 7개 사업부문총괄 - 필드뉴스 — *필드뉴스*
+- `12-24 18:07` [인사] KB금융그룹 - 인더스트리뉴스 — *인더스트리뉴스*
+- `12-24 18:03` KB금융지주, 임원 인사…정신동 경영연구소장 부사장 승진 - 베타뉴스 — *베타뉴스*
+- `12-24 18:01` KB금융 등 금융지주·은행 ‘포용금융책임자(CIFO)’ 잇따라 지정 - 한겨레 — *한겨레*
+- `12-24 18:00` iM금융그룹 iM뱅크, 제2본점 건립 10주년…복합 문화 플랫폼 역할 - 더나은미래 — *더나은미래*
+- `12-24 17:54` [인사] KB금융지주·KB국민은행 - 스트레이트뉴스 — *스트레이트뉴스*
 
 ## 🇰🇷 정책·거시
+- `12-24 13:24` 이 대통령, 부동산 불법투기 대책회의 주재…부동산감독원 설립 논의 - 고령자주택신문 — *고령자주택신문*
+- `12-24 13:02` 부동산 대책·금리 상승에 집값 상승 기대 '뚝' - 연합뉴스 — *연합뉴스*
 - `12-24 12:12` ‘부동산 사정’ 돌입?…李대통령, 국세청-경찰청과 대책회의 - CNB뉴스 — *CNB뉴스*
+- `12-24 09:46` ‘금·부의 사정(司正)’에 시동 거는 정부…채찍으로 될까 - 이세종경제 — *이세종경제*
 - `12-24 08:55` 李대통령, 부동산 불법투기 대책회의 주재…'부동산감독원' 논의 - 머니투데이 — *머니투데이*
 - `12-24 08:30` [이재명 경제학④] 부동산 불패 신화와의 전쟁…돈의 흐름은 바뀌었나 - KB Think — *KB Think*
-- `12-24 07:31` 집값 상승 기대 9개월 만에 최대폭 하락…소비심리 8개월 만에 최저 - 매일경제 마켓 — *매일경제 마켓*
+- `12-24 06:00` 소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락 - 연합뉴스 한민족센터 — *연합뉴스 한민족센터*
 - `12-23 23:53` 이재명 대통령, 부동산 불법투기 근절 지시…'부동산감독원' 설립 논의 - https://www.sisaworld.kr/ — *https://www.sisaworld.kr/*
-- `12-23 23:00` [속보] “전월세 씨 안 말랐다” 李대통령, ‘집값 띄우기·기획부동산’ 대책 논의 - www.dt.co.kr — *www.dt.co.kr*
-- `12-23 22:39` 부동산 불법투기 대책회의 - 대한민국 청와대 — *대한민국 청와대*
-- `12-23 22:27` 李대통령, 투기 대책회의 주재…부동산감독원 설립 논의 - SBS Biz — *SBS Biz*
 
 ## 🌍 AI·빅테크
+- `12-24 14:40` Madison Mills: Anthropic, OpenAI and AI insiders in 2027 - Opening Bell Daily — *Opening Bell Daily*
+- `12-24 14:11` OpenAI Tightens Controls After AI Agents Plan Group Wedding - Global Banking & Finance Review — *Global Banking & Finance Review*
 - `12-24 12:33` Freedom Holding Corp. to Launch $2 Billion Sovereign AI Hub with NVIDIA B300 Infrastructure - FF News — *FF News*
-- `12-24 11:33` OpenAI Resumes Internal AI Experiment After Agent Incident - Global Banking & Finance Review — *Global Banking & Finance Review*
+- `12-24 10:57` META_TITLE_QUOTE - Yahoo Finance — *Yahoo Finance*
 - `12-24 09:35` Apple Spends Nearly $10 on Buybacks for Every $1 of Capex, Moving Opposite to AI Giants - BigGo Finance — *BigGo Finance*
-- `12-24 08:35` Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks? - International Business Times — *International Business Times*
-- `12-24 07:29` Nvidia Stock Forecast: Why Wall Street Is Divided on NVDA in 2027 - CryptoRank — *CryptoRank*
+- `12-24 09:31` Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now - BeInCrypto — *BeInCrypto*
 - `12-24 06:52` Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026? - Coinpaper — *Coinpaper*
 - `12-24 06:27` Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub - Unite.AI — *Unite.AI*
-- `12-24 06:18` Elon Musk's Massive Chip Spending Puts Nvidia in a Bind - TradingView — *TradingView*
 
 ## 🌍 연준·금리
-- `12-24 12:01` Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - 富途牛牛 — *富途牛牛*
-- `12-24 11:59` Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates? - Open Magazine — *Open Magazine*
-- `12-24 11:56` Trump calls the Fed the ‘Biggest Problem’ - The Hill — *The Hill*
-- `12-24 11:33` Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Reuters — *Reuters*
-- `12-24 11:01` ‘Bigger Problem Than China’: Trump Slams US Federal Reserve Over ‘Ridiculous’ Interest Rates - News18 — *News18*
-- `12-24 10:57` Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com — *Bloomberg.com*
-- `12-24 10:46` Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook - BusinessToday Malaysia — *BusinessToday Malaysia*
-- `12-24 10:40` 'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes - The Economic Times — *The Economic Times*
+- `12-24 18:27` Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - The Globe and Mail — *The Globe and Mail*
+- `12-24 18:01` Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - The Motley Fool — *The Motley Fool*
+- `12-24 17:59` Gold rises as dollar eases; Fed rate hike concerns linger - Reuters — *Reuters*
+- `12-24 17:34` US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated - The Economic Times — *The Economic Times*
+- `12-24 15:36` Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com — *Bloomberg.com*
+- `12-24 15:31` Gold rises but heads for weekly loss as Fed rate hike odds grow - سانا — *سانا*
+- `12-24 14:13` Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - TradingView — *TradingView*
+- `12-24 13:53` Indian shares subdued as US inflation data reinforces rate hike bets - Reuters — *Reuters*
 
 ## 🌍 유가·지정학
-- `12-24 12:05` Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com — *Bloomberg.com*
-- `12-24 11:18` [MARKET ANALYSIS] Oil prices are little changed after declining yesterday with demand not helped by a build in inventories and after Trump signalled he was in no rush to attack Iran - Newsquawk — *Newsquawk*
-- `12-24 11:16` Oil Price Today (December 24): Brent crude dips to $90 as Trump’s latest comments ease fears. Here’s what - The Economic Times — *The Economic Times*
-- `12-24 10:59` WTI drifts lower below $81.00 as Trump says no near plan to strike Iran - Mitrade — *Mitrade*
-- `12-24 10:56` Oil prices drop as supply fears recede after Trump rules out immediate Iran action By Reuters - Investing.com — *Investing.com*
-- `12-24 10:16` Report: US blockade brings Iran's oil exports to a near standstill - Israel National News — *Israel National News*
-- `12-24 10:00` Iraq Feels the Squeeze as American Pressure on Iran Builds - WSJ — *WSJ*
-- `12-24 09:57` Oil Steadies After Near 4% Drop Amid Hormuz Attacks - Briefs Finance — *Briefs Finance*
+- `12-24 18:51` US presses Iraq to shut down Iranian oil smuggling - WSJ - Iran International — *Iran International*
+- `12-24 18:47` Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz - Anadolu Ajansı — *Anadolu Ajansı*
+- `12-24 18:37` Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com — *Bloomberg.com*
+- `12-24 18:28` Four oil tankers hit mines and catch fire in Strait of Hormuz: Iran - Euronews.com — *Euronews.com*
+- `12-24 18:22` Oil extends losses as resilient Hormuz flows offset shipping risks - Investing.com — *Investing.com*
+- `12-24 18:11` Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - The Express Tribune — *The Express Tribune*
+- `12-24 18:08` Oil falls as Trump rules out immediate Iran action - Reuters — *Reuters*
+- `12-24 18:03` Government Freezes Maximum Oil Price at Current Level - 조선일보 — *조선일보*
 
 ## 🌍 시장 전반
-- ⚠️ 수집 실패: HTTPError
+- `12-24 18:36` Cellectar Biosciences (CLRB) Stock Jumps 32% Pre-Market: Here's What Is Driving the Rally - Benzinga — *Benzinga*
+- `12-24 17:40` Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despite Global Tech Rally - Kotak Neo — *Kotak Neo*
+- `12-24 17:24` Stock Market: OYO Shares Jump 20% After IPO, Hit Record High. What's Driving Rally? - NDTV — *NDTV*
+- `12-24 17:15` European shares inch towards 1-month highs as U.S.-China truce fuels 6-day rally - Investing.com — *Investing.com*
+- `12-24 16:44` Symbiotec Pharmalab Shares Defy Market Selloff After 32 Lakh Shares Change Hands in ₹525 Crore Block Deal - Kotak Neo — *Kotak Neo*
+- `12-24 16:18` Santa Rally Hopes Lift SPY, QQQ, DIA In Christmas Week, But One Asian Market Is Missing The Party - Stocktwits — *Stocktwits*
+- `12-24 16:13` Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St? - Business Standard — *Business Standard*
+- `12-24 16:06` SJVN shares tumble 7% as 27% rally in two days hits brakes. Here's why - The Economic Times — *The Economic Times*
