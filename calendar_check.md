@@ -1,6 +1,6 @@
 # 📅 매크로 캘린더 대조 (자동 수집)
 
-> 생성: 2026-12-24 12:35 KST · 소스: ForexFactory 주간 피드(고임팩트 + 중앙은행 키워드·USD/EUR/JPY/CNY) vs calendar.json
+> 생성: 2026-12-24 19:10 KST · 소스: ForexFactory 주간 피드(고임팩트 + 중앙은행 키워드·USD/EUR/JPY/CNY) vs calendar.json
 > ⚠️ 소싱 전용 — 등재 여부 판단·실제 등재는 사람이(정본 = _automation/calendar.json → 리포 붙여넣기).
 > ✓ = 같은 KST 날짜에 등재 이벤트 있음(내용 일치까지 보장 안 함 — 라벨 육안 대조) / ⚠️ = 그 날짜에 등재 0건.
 
@@ -13,7 +13,7 @@
 | 2026-12-23 | 08:50 | JPY | Low | Monetary Policy Meeting Minutes | ⚠️ 미등재 후보 |
 | 2026-12-23 | 22:30 | USD | High | Core PCE Price Index m/m | ⚠️ 미등재 후보 |
 | 2026-12-23 | 22:30 | USD | High | Final GDP q/q | ⚠️ 미등재 후보 |
-| 2026-12-24 | 10:05 | JPY | High | BOJ Gov Ueda Speaks | ⚠️ 미등재 후보 |
+| 2026-12-24 | 12:44 | JPY | High | BOJ Gov Ueda Speaks | ⚠️ 미등재 후보 |
 | 2026-12-25 | 08:30 | JPY | Low | Unemployment Rate | ⚠️ 미등재 후보 |
 
 ## 다음 주
