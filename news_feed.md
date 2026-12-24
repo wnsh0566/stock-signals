@@ -1,6 +1,6 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-24 22:43 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-24 23:18 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
@@ -26,6 +26,7 @@
 - `12-24 19:58` TSMC, 4분기 파운드리 성장 독식 - 디일렉 — *디일렉*
 
 ## 🇰🇷 금융주
+- `12-24 22:53` 증권사 수탁수수료 40.4% 급감…기업금융 조직 키운다 - 자본시장뉴스 — *자본시장뉴스*
 - `12-24 22:01` KB금융그룹, 2027년 조직개편…AI·디지털 전환 및 포용금융 강화 - 웹이코노미 — *웹이코노미*
 - `12-24 21:31` KB금융, 지주에 7개 사업부문총괄 신설 … AI·포용금융 중심 '리딩 플랫폼' 도약 - 워크투데이 — *워크투데이*
 - `12-24 21:28` [인사] 우리금융지주·은행 - DealSite경제TV — *DealSite경제TV*
@@ -33,7 +34,6 @@
 - `12-24 21:20` [인사] 우리금융지주 - 퍼블릭타임스 — *퍼블릭타임스*
 - `12-24 21:16` [인사] 우리금융지주, 우리은행 인사 - 마일드경제 — *마일드경제*
 - `12-24 20:58` [인사]우리금융지주 - 머니투데이 — *머니투데이*
-- `12-24 20:57` [인사]KB금융지주·KB국민은행 - 머니투데이 — *머니투데이*
 
 ## 🇰🇷 정책·거시
 - `12-24 13:24` 이 대통령, 부동산 불법투기 대책회의 주재…부동산감독원 설립 논의 - 고령자주택신문 — *고령자주택신문*
@@ -60,27 +60,27 @@
 - `12-24 20:24` Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com — *Bloomberg.com*
 - `12-24 20:18` US inflation data raises prospect of January interest rate hike - Scottish Financial News — *Scottish Financial News*
 - `12-24 20:02` Accelerating Towards a Cliff: TS Lombard Sees One Last Hurrah Before the AI Boom Meets a 5% Fed - The Dark Side Of The Boom — *The Dark Side Of The Boom*
+- `12-24 19:32` Indian shares post worst week in 2 months on rate, oil woes - Reuters — *Reuters*
 - `12-24 19:30` Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027. - Barron's — *Barron's*
 - `12-24 19:29` Gold rises as dollar eases; Fed rate hike concerns linger - Reuters — *Reuters*
 - `12-24 18:27` Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - The Globe and Mail — *The Globe and Mail*
-- `12-24 18:01` Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - The Motley Fool — *The Motley Fool*
 
 ## 🌍 유가·지정학
 - `12-24 22:35` Trump remarks on Iran ease oil market concerns - PressReader — *PressReader*
 - `12-24 22:00` The U.S. Wants to Keep Choking Off Iran's Oil Exports. It's Now Targeting Smuggling Through Iraq. - Yahoo — *Yahoo*
 - `12-24 21:11` Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters — *Reuters*
-- `12-24 21:10` Oil steadies as Trump eases Iran fears amid tanker attacks - CNA — *CNA*
 - `12-24 21:00` Current price of oil as of December 24, 2026 - Fortune — *Fortune*
 - `12-24 20:47` Iran says 4 more oil tankers caught fire after striking mines east of Strait of Hormuz - 巴士的報 — *巴士的報*
-- `12-24 20:45` Western Oil Giants Set For $218 Billion Profit Windfall Amid Iran War - Yahoo — *Yahoo*
 - `12-24 20:04` Oil steadies as Trump eases Iran fears amid tanker attacks - The Lufkin Daily News — *The Lufkin Daily News*
+- `12-24 19:32` Indian shares post worst week in 2 months on rate, oil woes - Reuters — *Reuters*
+- `12-24 19:28` Iran claims four oil tankers struck mines while crossing Hormuz - AzerNews — *AzerNews*
 
 ## 🌍 시장 전반
+- `12-24 23:15` Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period - 24/7 Wall St. — *24/7 Wall St.*
+- `12-24 23:12` European shares edge up to 1-month highs as U.S.-China truce fuels 6-day rally - Investing.com — *Investing.com*
+- `12-24 22:30` Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com — *Bloomberg.com*
 - `12-24 22:21` Anthropic Stock Rebounds With 10% Rally After Rocky Start to Nasdaq-100 Membership - CoinCodex — *CoinCodex*
+- `12-24 22:20` What is a Santa rally and why does it happen? - The Guardian — *The Guardian*
 - `12-24 22:11` Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily — *Investor's Business Daily*
-- `12-24 22:11` What is a Santa rally and why does it happen? - The Guardian — *The Guardian*
-- `12-24 22:00` What the stock market's Santa Claus rally period could tell investors - LinkedIn — *LinkedIn*
+- `12-24 21:41` Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce - Investing.com — *Investing.com*
 - `12-24 21:24` Santa Rally or Year-End Sell-Off? What Lies Ahead for US Stocks - Coinpedia — *Coinpedia*
-- `12-24 21:24` Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-24 20:08` Charles River Stock Up 73.6% in a Year: What's Behind the Rally? - Yahoo Finance — *Yahoo Finance*
-- `12-24 20:01` What the Stock Market's Santa Claus Rally Period Could Tell Investors - Business Insider — *Business Insider*
