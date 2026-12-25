@@ -1,39 +1,39 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-24 23:48 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-25 11:43 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-24 23:26` [포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 - 연합뉴스TV — *연합뉴스TV*
-- `12-24 23:12` 뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락 - 뉴스핌 — *뉴스핌*
-- `12-24 21:02` 성공투자 오후증시 - 한국경제TV — *한국경제TV*
-- `12-24 20:21` 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 - 연합뉴스TV — *연합뉴스TV*
-- `12-24 20:08` 코스피, 미·중 무역휴전 연장에 이틀째 상승…코스닥은 하락 - 강원도민일보 — *강원도민일보*
-- `12-24 19:25` [마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세 - 자본시장뉴스 — *자본시장뉴스*
-- `12-24 19:02` 반도체 투자심리 개선…코스피, 5,246에 장마감 - 연합뉴스TV — *연합뉴스TV*
-- `12-24 18:53` [베트남 증시] VN지수, 대형주 투매에 2.15% 급락…연중 최저치 - 뉴스핌 — *뉴스핌*
+- `12-25 11:29` 日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조 - 연합인포맥스 — *연합인포맥스*
+- `12-25 11:26` [해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑ - 프라임경제 — *프라임경제*
+- `12-25 11:10` 증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시 - M이코노미뉴스 — *M이코노미뉴스*
+- `12-25 11:10` [미국증시] S&P500 7400 돌파…손정의 거품론 반박 - 자본시장뉴스 — *자본시장뉴스*
+- `12-25 10:55` 코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시 - 조선일보 — *조선일보*
+- `12-25 10:51` 뉴욕증시, 산타 랠리 기대에 일제히 상승…다우 0.86%↑ - 산경투데이 — *산경투데이*
+- `12-25 10:50` 코스피 9300대까지…증권가 전망 성적표 낙제 - 전남일보|진일보 — *전남일보|진일보*
+- `12-25 10:44` 반년 만에 42% 폭락한 코스피…증권가 “내년 최대 9000 간다” - 문화일보 — *문화일보*
 
 ## 🇰🇷 반도체·HBM
-- `12-24 23:34` SK하이닉스 100억달러 AI 펀드 출자…종목은 운용사가 고른다 - OBC 뉴스 — *OBC 뉴스*
-- `12-24 23:10` SK하이닉스, AI·반도체 펀드에 13조4,000억원 현금 출자…2027년 1년간 분기 분할 납입 - https://www.newscenterkorea.com/ — *https://www.newscenterkorea.com/*
-- `12-24 22:21` AI로 번 돈 다시 AI에…SK하이닉스, 외부 펀드에 최대 100억달러 출자 - 폴리타임즈 — *폴리타임즈*
-- `12-24 21:47` 마벨, 맞춤형 AI 반도체로 승부…데이터센터 시장 공략 가속 - 제민일보 — *제민일보*
-- `12-24 21:27` 29일부터 반도체 국가산단 주변 토허구역 축소 - KBC광주방송 — *KBC광주방송*
-- `12-24 21:25` SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 - KBS 뉴스 — *KBS 뉴스*
-- `12-24 21:23` 미중 ‘무역 휴전’ 6개월 연장…반도체 통제·희토류 보복 변수 - KBS 뉴스 — *KBS 뉴스*
-- `12-24 21:13` 중국 전문가 “반도체 수출 통제 땐 중국 반드시 반격” - 경향신문 — *경향신문*
+- `12-25 11:29` 日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조 - 연합인포맥스 — *연합인포맥스*
+- `12-25 11:12` SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매입 - 문화일보 — *문화일보*
+- `12-25 11:09` 인텔 주가 57.07달러로 밀려…중국 AI 반도체 수출 규제 불확실성 확대 - 제민일보 — *제민일보*
+- `12-25 10:59` [친절한 경제] 나스닥 1.20% 올랐는데 반도체는 왜 4.43% 빠졌나 - https://www.standingout.kr/ — *https://www.standingout.kr/*
+- `12-25 10:51` “용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야” - 기호일보 — *기호일보*
+- `12-25 10:37` 트럼프 "반도체 통제법 세부사항 대통령에 달려" - 연합뉴스TV — *연합뉴스TV*
+- `12-25 10:31` 트럼프 "대중 반도체 수출통제법, 서명할 것" - 연합뉴스TV — *연합뉴스TV*
+- `12-25 10:30` 삼성전자·SK하이닉스 지금 1000만원씩 사면…내년에 받을 배당금 얼마나 될까 - 데일리25 — *데일리25*
 
 ## 🇰🇷 금융주
-- `12-24 23:35` [금융지주 임원 인사 전망] [KB금융] 이재근號 지주 인사 임박…핵심 참모진 재편 : 네이버 블로그 - Naver Blog — *Naver Blog*
-- `12-24 22:53` 증권사 수탁수수료 40.4% 급감…기업금융 조직 키운다 - 자본시장뉴스 — *자본시장뉴스*
-- `12-24 22:01` KB금융그룹, 2027년 조직개편…AI·디지털 전환 및 포용금융 강화 - 웹이코노미 — *웹이코노미*
-- `12-24 21:31` KB금융, 지주에 7개 사업부문총괄 신설 … AI·포용금융 중심 '리딩 플랫폼' 도약 - 워크투데이 — *워크투데이*
-- `12-24 21:28` [인사] 우리금융지주·은행 - DealSite경제TV — *DealSite경제TV*
-- `12-24 21:24` [인사 ] KB금융지주·KB국민은행, ‘리딩 플랫폼’ 도약·‘One KB’ 실현 위한 2027년 조직개편 실시 - 서울뉴스통신 — *서울뉴스통신*
-- `12-24 21:20` [인사] 우리금융지주 - 퍼블릭타임스 — *퍼블릭타임스*
-- `12-24 21:16` [인사] 우리금융지주, 우리은행 인사 - 마일드경제 — *마일드경제*
+- `12-25 11:32` AI는 영업으로, 보안은 경영으로···4대 금융지주 조직개편에 담긴 전략 - 시사저널e — *시사저널e*
+- `12-25 11:30` 은행 넘어 종합금융 경쟁 본격화... 4대 금융지주, 새판 짠다 - 시장경제신문 — *시장경제신문*
+- `12-25 11:20` 4대 금융지주, 내년 조직개편 키워드는 '금융 신뢰’ … 포용금융·AI 보안 강화 - 워크투데이 — *워크투데이*
+- `12-25 11:18` 4대 금융지주, 포용금융 책임자 두고 AI 보안 강화 - 조선일보 — *조선일보*
+- `12-25 11:00` NH농협금융지주 차기 회장에 이세훈 금감원 수석부원장 내정 - IT비즈뉴스 — *IT비즈뉴스*
+- `12-25 09:16` 내년 조직 새판 짠 4대 금융지주…‘보안·AI’ 전면에 - 뉴시안 — *뉴시안*
+- `12-25 09:00` KB·신한·하나 은행장 교체…나이·부행장 경력 문턱 낮췄다 - 자본시장뉴스 — *자본시장뉴스*
+- `12-25 08:20` 4대 금융지주 조직 재정비…포용금융 확대·보안 역량 강화 - 서울경제TV — *서울경제TV*
 
 ## 🇰🇷 정책·거시
 - `12-24 23:37` [올댓차이나] 中, 2027년 부동산 안정대책…토지 공급과 재고 연계 - 뉴시스 — *뉴시스*
@@ -41,46 +41,46 @@
 - `12-24 13:02` 부동산 대책·금리 상승에 집값 상승 기대 '뚝' - 연합뉴스 — *연합뉴스*
 - `12-24 12:12` ‘부동산 사정’ 돌입?…李대통령, 국세청-경찰청과 대책회의 - CNB뉴스 — *CNB뉴스*
 - `12-24 09:46` ‘금·부의 사정(司正)’에 시동 거는 정부…채찍으로 될까 - 이세종경제 — *이세종경제*
-- `12-24 08:55` 李대통령, 부동산 불법투기 대책회의 주재…'부동산감독원' 논의 - 머니투데이 — *머니투데이*
 - `12-24 08:30` [이재명 경제학④] 부동산 불패 신화와의 전쟁…돈의 흐름은 바뀌었나 - KB Think — *KB Think*
 - `12-24 06:00` 소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락 - 연합뉴스 한민족센터 — *연합뉴스 한민족센터*
+- `12-23 23:53` 이재명 대통령, 부동산 불법투기 근절 지시…'부동산감독원' 설립 논의 - https://www.sisaworld.kr/ — *https://www.sisaworld.kr/*
 
 ## 🌍 AI·빅테크
-- `12-24 19:05` AI Capex May Have Peaked! Man Group Estimates Five Tech Giants Face $150 Billion Free Cash Flow Gap Next Year - BigGo Finance — *BigGo Finance*
-- `12-24 15:35` Burry Buys Broadcom in Bulk Two Days After Exiting Nvidia Stake, Calls It 'Winner of AI Localization' - BigGo Finance — *BigGo Finance*
-- `12-24 15:02` OpenAI crisis could hit Oracle as Wall Street weighs the risk - International Business Times — *International Business Times*
-- `12-24 14:40` Madison Mills: Anthropic, OpenAI and AI insiders in 2027 - Opening Bell Daily — *Opening Bell Daily*
-- `12-24 14:11` OpenAI Tightens Controls After AI Agents Plan Group Wedding - Global Banking & Finance Review — *Global Banking & Finance Review*
-- `12-24 12:33` Freedom Holding Corp. to Launch $2 Billion Sovereign AI Hub with NVIDIA B300 Infrastructure - FF News — *FF News*
-- `12-24 09:31` Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now - BeInCrypto — *BeInCrypto*
-- `12-24 06:18` Elon Musk's Massive Chip Spending Puts Nvidia in a Bind - Yahoo Finance — *Yahoo Finance*
+- `12-25 08:15` S&P’s Cut Dents Nvidia’s Role as “AI’s Central Bank.” CoreWeave Is the Real Loser - TIKR.com — *TIKR.com*
+- `12-25 07:55` Nvidia 10-Q Flags $118 Billion AI Financing Exposure as 2027 Spending Risk Mounts - BigGo Finance — *BigGo Finance*
+- `12-25 07:37` Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Globe and Mail — *The Globe and Mail*
+- `12-25 07:24` Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance — *Yahoo Finance*
+- `12-25 07:15` Nvidia flags financing risks to AI infrastructu... - Pluang — *Pluang*
+- `12-25 03:33` Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance — *Yahoo Finance*
+- `12-25 01:27` Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand - Yahoo Finance — *Yahoo Finance*
+- `12-25 01:20` Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 연준·금리
-- `12-24 23:20` Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca — *kalkine.ca*
-- `12-24 23:14` US Inflation Stays Hot as Markets Reprice the Federal Reserve’s 2027 Rate Path - kalkine.ca — *kalkine.ca*
-- `12-24 22:48` Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters — *Reuters*
-- `12-24 21:22` Trump rails against Fed in late night post before sharing pic with Hollywood icon - The Independent — *The Independent*
-- `12-24 20:24` Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com — *Bloomberg.com*
-- `12-24 20:18` US inflation data raises prospect of January interest rate hike - Scottish Financial News — *Scottish Financial News*
-- `12-24 20:02` Accelerating Towards a Cliff: TS Lombard Sees One Last Hurrah Before the AI Boom Meets a 5% Fed - The Dark Side Of The Boom — *The Dark Side Of The Boom*
-- `12-24 19:32` Indian shares post worst week in 2 months on rate, oil woes - Reuters — *Reuters*
+- `12-25 11:35` Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance — *BigGo Finance*
+- `12-25 09:45` Gold climbs 0.5% but heads for third consecutive weekly loss - Nation Thailand — *Nation Thailand*
+- `12-25 09:16` What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts - Українські Національні Новини (УНН) — *Українські Національні Новини (УНН)*
+- `12-25 05:09` Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco — *Kitco*
+- `12-25 05:00` Falling Rates – Lock In CD Yields Before the Fed’s First Cut, Then Refinance - Money Crashers — *Money Crashers*
+- `12-25 04:52` Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - WKZO — *WKZO*
+- `12-25 03:56` Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com — *Bloomberg.com*
+- `12-25 01:18` Trump blasts Federal Reserve in bizarre late-night Truth Social rant - The Independent — *The Independent*
 
 ## 🌍 유가·지정학
-- `12-24 22:35` Trump remarks on Iran ease oil market concerns - PressReader — *PressReader*
-- `12-24 22:03` Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com — *Bloomberg.com*
-- `12-24 22:00` The U.S. Wants to Keep Choking Off Iran's Oil Exports. It's Now Targeting Smuggling Through Iraq. - Yahoo — *Yahoo*
-- `12-24 21:11` Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters — *Reuters*
-- `12-24 21:00` Current price of oil as of December 24, 2026 - Fortune — *Fortune*
-- `12-24 20:47` Iran says 4 more oil tankers caught fire after striking mines east of Strait of Hormuz - 巴士的報 — *巴士的報*
-- `12-24 20:04` Oil steadies as Trump eases Iran fears amid tanker attacks - The Lufkin Daily News — *The Lufkin Daily News*
-- `12-24 19:32` Indian shares post worst week in 2 months on rate, oil woes - Reuters — *Reuters*
+- `12-25 11:12` OIL PRICE WATCH: Gasoline, diesel hike looms in last week of December - ABS-CBN — *ABS-CBN*
+- `12-25 09:56` Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News — *Gulf News*
+- `12-25 09:41` Oil Price (WTI) on Dec 29, 2026 - Robinhood — *Robinhood*
+- `12-25 08:25` Oil Ends Flat as Trump Dials Back Iran Threat; Brent Still Set for 48% Annual Gain - BigGo Finance — *BigGo Finance*
+- `12-25 08:12` IRGC Navy claims 3 oil tankers suffered after 'striking naval mines' in Hormuz - Gulf News — *Gulf News*
+- `12-25 07:14` WTI Price Forecast: Failed Breakout Raises Downside Risk - FXEmpire — *FXEmpire*
+- `12-25 07:00` Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-25 06:58` Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz - Anadolu Ajansı — *Anadolu Ajansı*
 
 ## 🌍 시장 전반
-- `12-24 23:41` US Stock Market Today: Nasdaq Up 0.6%, Dow Jumps 160 Points At Open As Investors Bet On Santa Rally - NDTV Profit — *NDTV Profit*
-- `12-24 23:15` Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period - 24/7 Wall St. — *24/7 Wall St.*
-- `12-24 23:12` European shares edge up to 1-month highs as U.S.-China truce fuels 6-day rally - Investing.com — *Investing.com*
-- `12-24 23:11` What is a Santa rally and why does it happen? - The Guardian — *The Guardian*
-- `12-24 22:48` Bitcoin rally lifts Coinbase, Strategy and Robinhood shares - Investing.com — *Investing.com*
-- `12-24 22:30` Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-24 22:21` Anthropic Stock Rebounds With 10% Rally After Rocky Start to Nasdaq-100 Membership - CoinCodex — *CoinCodex*
-- `12-24 22:11` Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily — *Investor's Business Daily*
+- `12-25 10:03` US Stock Market Trends (December 25): U.S. equities closed higher across the board on Christmas Eve, marking a second c… - 深潮TechFlow — *深潮TechFlow*
+- `12-25 09:51` Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보 — *조선일보*
+- `12-25 08:03` Will a Santa Claus rally boost your 401(k) this year? - USA Today — *USA Today*
+- `12-25 06:37` Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool — *The Motley Fool*
+- `12-25 06:05` Anthropic rally helps lift Nasdaq 1.2% during Christmas week (MU) - Seeking Alpha — *Seeking Alpha*
+- `12-25 05:02` Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily — *Investor's Business Daily*
+- `12-25 04:41` U.S. stock markets up on 'Santa Claus rally' in shortened week - upi — *upi*
+- `12-25 04:20` Why Is the US Stock Market Rising Today? Dow Jumps 430 Points as Santa Claus Rally Begins - Stocks Down Under — *Stocks Down Under*
