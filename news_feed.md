@@ -1,12 +1,12 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-25 23:15 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-25 23:43 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-25 21:48` 삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사' - 한국경제 — *한국경제*
+- `12-25 22:36` 뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조 - YTN — *YTN*
 - `12-25 21:26` 5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 - 전자신문 — *전자신문*
 - `12-25 21:23` "내년 코스피 5000~7000선 전망"…연초 증시 주요 변수는 - 뉴시스 — *뉴시스*
 - `12-25 18:51` [올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓ - 뉴시스 — *뉴시스*
@@ -16,14 +16,14 @@
 - `12-25 17:28` 코스피 3100조원 사라졌다…올해 주가 오른 종목은 10개 중 3개뿐 - 데일리25 — *데일리25*
 
 ## 🇰🇷 반도체·HBM
+- `12-25 23:35` 트럼프 "반도체 수출통제법 곧 서명"...중국, 보복 예고 - YTN — *YTN*
+- `12-25 23:30` [사설]‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야 - 동아일보 — *동아일보*
+- `12-25 23:01` 서울대, 학내 반발로 무산됐던 반도체 계약학과 7년 만에 재추진…2028학년도 40명 목표 - 위키트리 — *위키트리*
 - `12-25 22:57` 日, AI반도체·게임 등 17개 성장전략에 5년간 민관 160조엔 투자 확정 - 생생비즈플러스 — *생생비즈플러스*
 - `12-25 22:47` 중국, 미 반도체 수출통제법에 "단호히 반격" - 라디오코리아 — *라디오코리아*
 - `12-25 22:13` [연말기획]호남 반도체 클러스터 발표…6개월 만에 전격전 - KBC광주방송 — *KBC광주방송*
 - `12-25 22:07` 美 반도체·AI 수출통제 강화에 中 "단호히 반격"…기술패권 충돌 격화 - https://www.sisaworld.kr/ — *https://www.sisaworld.kr/*
 - `12-25 21:43` 中 관영매체 “美 반도체 수출통제, 기술혁신의 디딤돌 될 것” - 매일일보 — *매일일보*
-- `12-25 21:43` 트럼프 "반도체 통제법 서명"…중국 "단호히 대응" - SBS 뉴스 — *SBS 뉴스*
-- `12-25 21:41` 中, 美반도체법에 "단호히 반격" 거듭 경고(종합2보) - 연합뉴스 — *연합뉴스*
-- `12-25 21:35` SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입… ‘강남 사옥 시대’ 열리나? - 인더스트리뉴스 — *인더스트리뉴스*
 
 ## 🇰🇷 금융주
 - `12-25 21:17` 4대 금융지주 내년 조직개편 키워드…포용금융·AI·미래 먹거리 - 스트레이트뉴스 — *스트레이트뉴스*
@@ -59,11 +59,11 @@
 - `12-25 21:01` PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom — *The Dark Side Of The Boom*
 - `12-25 15:55` Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half - BigGo Finance — *BigGo Finance*
 - `12-25 14:05` What awaits Kevin Warsh and the US Fed in 2027 - Invezz — *Invezz*
+- `12-25 13:25` US Stocks to Watch FOMC Minutes Before Year-End; A Turbulent Year Driven by AI Concerns, Focus on December Rate Hike Debate - BigGo Finance — *BigGo Finance*
 - `12-25 13:15` Wall Street Expects Fed to Raise Rates Twice Starting January - 조선일보 — *조선일보*
 - `12-25 12:59` Federal Reserve Year-End Review: Major Changes in the "Warsh Era" Loom; Will 2027 Interest Rates Become Harder to Predict? - 富途牛牛 — *富途牛牛*
 - `12-25 12:30` Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times. - The Motley Fool — *The Motley Fool*
 - `12-25 11:35` Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance — *BigGo Finance*
-- `12-25 08:31` Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027. - Barron's — *Barron's*
 
 ## 🌍 유가·지정학
 - `12-25 22:09` Iran’s IRGC claims two oil tankers involved in ship-to-ship transfers ‘hit mines’ near Hormuz - Rudaw — *Rudaw*
@@ -76,11 +76,11 @@
 - `12-25 19:54` Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz - NewsCord — *NewsCord*
 
 ## 🌍 시장 전반
-- `12-25 22:23` AMD Stock $481: Chip-Bill Week Erases a Third of the Rally - FinanceFeeds — *FinanceFeeds*
 - `12-25 22:00` Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes — *Forbes*
 - `12-25 20:41` Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring - Yahoo Finance — *Yahoo Finance*
 - `12-25 20:28` CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance — *Yahoo Finance*
-- `12-25 18:17` Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month - The Economic Times — *The Economic Times*
+- `12-25 18:15` Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION — *WION*
+- `12-25 14:56` S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto — *BeInCrypto*
 - `12-25 14:29` Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo — *Kotak Neo*
 - `12-25 14:21` China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com — *Bloomberg.com*
-- `12-25 13:37` Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk - Investing.com — *Investing.com*
+- `12-25 08:03` Will a Santa Claus rally boost your 401(k) this year? - USA Today — *USA Today*
