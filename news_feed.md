@@ -1,39 +1,39 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-28 23:49 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-29 05:03 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-28 22:29` 빛줄기 뻗은 여의도…2027년 정미년 증시에 훈풍 불길 - 한국경제 — *한국경제*
-- `12-28 22:23` [미국 특징주] 美 증시 강세장, 2027년 벽두부터 시험대 - 뉴스핌 — *뉴스핌*
-- `12-28 22:03` 개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나 - 매일경제 — *매일경제*
-- `12-28 20:11` 미·중 ’반도체 수출’ 전운에… 코스피 2% 급락 - 연합뉴스TV — *연합뉴스TV*
-- `12-28 19:53` [인도증시] 美 대중 반도체 규제발 亞 증시 약세 속 나 홀로 반등...금융주 강세 - 뉴스핌 — *뉴스핌*
-- `12-28 19:41` 폐장 앞둔 코스피 '삼중고'…반도체·배당락에 쿠바 변수까지 - www.ebn.co.kr — *www.ebn.co.kr*
-- `12-28 19:37` [亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - 연합인포맥스 — *연합인포맥스*
-- `12-28 19:22` 美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세 - 연합인포맥스 — *연합인포맥스*
+- `12-29 05:00` 내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측 - 매일경제 — *매일경제*
+- `12-29 04:20` 하락장에 해외주식 팔아야 할까…美 증시 10년 분석해보니 - 파이낸셜뉴스 — *파이낸셜뉴스*
+- `12-29 04:13` 뉴욕증시, 미 쿠바 공습·반도체 규제에 하락 출발 - 경북매일 — *경북매일*
+- `12-29 03:57` 붉은 양의 해 첫 달, 증시 붉게 물들까 - 머니투데이 — *머니투데이*
+- `12-29 03:56` No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV — *한국경제TV*
+- `12-29 03:56` 유럽증시, 방어주·에너지주 힘입어 상승 마감…STOXX600 6주 최고 - 뉴스핌 — *뉴스핌*
+- `12-29 03:28` 뉴욕 증시, 미국의 쿠바 공격에 동반 하락세 - YTN — *YTN*
+- `12-29 00:50` 미국증시, 쿠바 공습·대중 반도체 발 하락 출발 - 한스경제 — *한스경제*
 
 ## 🇰🇷 반도체·HBM
-- `12-28 23:30` [마켓인사이드] 반도체 설비 증설 경쟁…시험대 오를 메모리 슈퍼사이클 - 뉴스투데이 — *뉴스투데이*
-- `12-28 23:03` 뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희토류주 급등 - 뉴스핌 — *뉴스핌*
-- `12-28 22:56` 트럼프도 반대한 '中반도체봉쇄법'1월 성립…삼성·SK에도 불똥 - 한국경제 — *한국경제*
-- `12-28 22:44` 美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] - 한국경제 — *한국경제*
-- `12-28 22:21` 뉴욕증시 프리뷰, 美 쿠바 공습·대중 반도체 규제에 선물 일제 하락…나스닥 1%↓ - 뉴스핌 — *뉴스핌*
-- `12-28 22:19` SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…"반도체업계 세계 최초 양산" - 비즈월드 — *비즈월드*
-- `12-28 21:50` SK하이닉스 계약 축소 나선 알리바바와 텐센트…낸드 라인 조정 관측 - 센머니 — *센머니*
-- `12-28 21:27` SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수 - 녹색경제신문 — *녹색경제신문*
+- `12-29 04:51` HBM 조정에도 장비주는 강세…한미반도체·원익IPS에 '쏠리는 시선' - 핀포인트뉴스 — *핀포인트뉴스*
+- `12-29 04:40` [경제 PICK] 삼성전자·SK하이닉스에 남은 또 다른 시한…31일 끝나는 美 장비 반입 허가 - 데일리25 — *데일리25*
+- `12-29 04:30` 트럼프 “3차대전 날수도”… 반도체 中수출 통제법 서명 거부 - 동아일보 — *동아일보*
+- `12-29 04:13` 미국 쿠바 공습 여파에 증시 하락…반도체·여행주 약세 - 라디오코리아 — *라디오코리아*
+- `12-29 04:13` 뉴욕증시, 미 쿠바 공습·반도체 규제에 하락 출발 - 경북매일 — *경북매일*
+- `12-29 04:00` 반도체 성공의 열쇠는 핵심광물 [자원의 지경학] - 주간조선 — *주간조선*
+- `12-29 04:00` [초점] 반도체 수출 역대 최대인데…주가 급락에 고가 소비 위축 우려 - 글로벌이코노믹 — *글로벌이코노믹*
+- `12-29 03:57` 남가주 화물 절도 표적 바뀌었다…엔비디아 AI 반도체 노린 조직범죄 - 라디오코리아 — *라디오코리아*
 
 ## 🇰🇷 금융주
-- `12-28 22:35` [하나금융그룹의 생산적 금융 ③] 반도체 3사에 70억원…심사는 함께, 투자 조건은 따로 - 웹이코노미 — *웹이코노미*
+- `12-29 03:28` iM금융지주 차기 회장 후보에 황병우 현 회장..."우수한 경영관리 능력" - 조세금융신문 — *조세금융신문*
+- `12-29 00:38` [하나금융그룹의 생산적금융⑤] 대전 기업 8곳에 130억원 투자…영남은 보증 한도 조기 소진 - 웹이코노미 — *웹이코노미*
+- `12-29 00:32` ‘낙하산’ 농협만 빼고… 빅4 은행장 선임 과정 조사 - 조선일보 — *조선일보*
+- `12-29 00:30` 금감원, 4대 금융지주 은행장 인선 들여다본다 - 동아일보 — *동아일보*
+- `12-29 00:30` [경제계 인사]iM금융지주 황병우 현 회장 연임 外 - 동아일보 — *동아일보*
+- `12-28 23:28` iM금융지주 차기 회장 후보, 현 황병우 회장 추천 - 프레시안 — *프레시안*
+- `12-28 22:35` [하나금융그룹의 생산적금융③] 반도체 3사에 70억원…심사는 함께, 투자 조건은 따로 - 웹이코노미 — *웹이코노미*
 - `12-28 22:18` iM금융지주, 황병우 현 회장 연임 가닥 - 스트레이트뉴스 — *스트레이트뉴스*
-- `12-28 21:55` 금융지주, 내년 AI 전환·포용금융 강화…미래 경쟁력 확보 총력 - 에너지경제신문 — *에너지경제신문*
-- `12-28 21:24` [하나금융그룹의 생산적 금융 ②] 코스닥 이전상장한 화장품 제조사, 공모금으로 공장 증설 추진 - 웹이코노미 — *웹이코노미*
-- `12-28 20:56` iM금융지주 황병우 회장 차기 회장 후보 선정...사실상 연임 - Tbc.co.kr — *Tbc.co.kr*
-- `12-28 20:53` 황병우 iM금융 회장, 시중금융그룹 안착 이끈다 - 에너지경제신문 — *에너지경제신문*
-- `12-28 20:35` 황병우 회장 2기 과제는 수익성 및 건전성 개선 - 영남일보 — *영남일보*
-- `12-28 20:14` 황병우 iM금융그룹 회장 연임…2기 체제 출범 - 대구일보 — *대구일보*
 
 ## 🇰🇷 정책·거시
 - `12-28 10:00` 재경부 올해의 정책 MVP 대상에 '청년 일자리 대책'…외환시장 안정화·부동산 세제 개편 '최우수상' - 아시아경제 — *아시아경제*
@@ -42,41 +42,41 @@
 - `12-27 20:00` 투기 단속 나선 정부…대경권 “실수요 회복 대책도 병행돼야” - 경북일보 — *경북일보*
 
 ## 🌍 AI·빅테크
+- `12-29 03:25` OpenAI Reportedly Targets 2027 IPO After Missing Internal Growth Targets - Coinpaper — *Coinpaper*
+- `12-29 02:46` Nvidia, AMD and Micron Stocks in Focus as OpenAI Revenue Shortfall Fuels AI Spending Concerns - Stocks Down Under — *Stocks Down Under*
+- `12-29 02:18` Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount - Yahoo Finance — *Yahoo Finance*
+- `12-29 02:11` AI Safety Standards Under Fire in OpenAI, Anthropic Lawsuit - Global Banking & Finance Review — *Global Banking & Finance Review*
+- `12-29 01:45` OpenAI Expands ChatGPT’s Financial Tools With GPT-6.3 Astra - TechRepublic — *TechRepublic*
+- `12-29 01:03` Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St. — *24/7 Wall St.*
+- `12-29 00:40` Cerebras Sinks 9% as OpenAI’s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks - Yahoo Finance — *Yahoo Finance*
 - `12-28 20:00` Weekly Recap: Broadcom revenue rises 97% and reportedly backstops OpenAI chip financing - TradingView — *TradingView*
-- `12-28 18:04` CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target - Yahoo Finance — *Yahoo Finance*
-- `12-28 14:01` OpenAI’s rocky road to IPO - Financial Times — *Financial Times*
-- `12-28 13:28` Singapore charges Megaspeed with financial crimes - Yahoo Finance Singapore — *Yahoo Finance Singapore*
-- `12-28 09:17` Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI? - Yahoo Finance — *Yahoo Finance*
-- `12-28 09:14` Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - Coinpaper — *Coinpaper*
-- `12-28 04:30` Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI - Yahoo Finance — *Yahoo Finance*
-- `12-28 02:00` AI debt insurance cost surges to record level - Financial Times — *Financial Times*
 
 ## 🌍 연준·금리
-- `12-28 23:44` Trump condemns the Federal Reserve as the United States’ ‘most dangerous enemy’ - MS NOW — *MS NOW*
-- `12-28 23:37` Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News — *Bitcoin News*
-- `12-28 23:01` FOMC meeting schedule 2027: All Fed decision dates - www.equiti.com — *www.equiti.com*
-- `12-28 22:24` Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US - Brussels Signal — *Brussels Signal*
-- `12-28 21:52` Trump Calls Federal Reserve US Enemy and Demands Rate Cuts - cwibc.co.id — *cwibc.co.id*
-- `12-28 21:51` Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’ - Fortune — *Fortune*
-- `12-28 21:38` Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates - Quartz — *Quartz*
-- `12-28 21:36` Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike - Nacionale — *Nacionale*
+- `12-29 04:10` Trump demands lower rates, says the Fed – not China or Russia – is the country’s ‘most dangerous enemy’ - Deseret News — *Deseret News*
+- `12-29 03:57` Trump calls Federal Reserve 'most dangerous enemy' of United States - upi — *upi*
+- `12-29 03:33` Trump calls Federal Reserve ‘most dangerous enemy’ over rate hikes - Crypto Briefing — *Crypto Briefing*
+- `12-29 03:11` President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With - The Motley Fool — *The Motley Fool*
+- `12-29 03:00` Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News — *Bitcoin News*
+- `12-29 02:50` New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook - Crowdfund Insider — *Crowdfund Insider*
+- `12-29 02:42` Trump says Fed a bigger enemy to US than China, Russia - The Hill — *The Hill*
+- `12-29 02:20` Why The Federal Reserve Cannot Tame US Inflation - TalkMarkets - Howl.Link — *Howl.Link*
 
 ## 🌍 유가·지정학
-- `12-28 23:00` Asia Bargains for Better Term Oil Supply Deals for 2027 - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-28 22:50` Oil futures stabilise after spike from US strike on Cuba - Reuters — *Reuters*
-- `12-28 22:07` Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com — *Bloomberg.com*
-- `12-28 22:00` Two oil tankers explode near Oman on Strait of Hormuz: IRGC - Middle East Eye — *Middle East Eye*
-- `12-28 21:50` Iran says talks with Iraq ‘constructive’ amid attacks on Iraqi oil exports - Rudaw — *Rudaw*
-- `12-28 21:41` Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI - Mehr News Agency — *Mehr News Agency*
-- `12-28 21:30` European Gas Prices Near Four-Month Low as Stock Draws Slow - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-28 21:24` US Strikes Havana While Oil Market Stays Focused on Hormuz - energynews.pro — *energynews.pro*
+- `12-29 05:01` Iran war latest: Trump says Tehran is in its ‘final period’ - thenationalnews.com — *thenationalnews.com*
+- `12-29 04:38` Iraq transfers oil shipping risks to buyers amid Hormuz disruptions - Oil & Gas 360 — *Oil & Gas 360*
+- `12-29 04:30` U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-29 04:00` Where Investors Are Turning in 2027 as Easy AI Profits Dry Up - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-29 03:36` Oil shrugs off Cuba strikes despite risk of Hormuz replay - Al-Monitor — *Al-Monitor*
+- `12-29 03:30` India Adds Record Renewable Energy Capacity in 2026 - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-29 03:00` Trump's LNG Play to Pull Iraq Out of Iran's Orbit - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-29 02:42` US strikes on Cuba put India on oil-price watch amid inflation concerns - Business Standard — *Business Standard*
 
 ## 🌍 시장 전반
+- `12-29 04:54` Xerox Stock Continues its Rally: What's Happening? - Benzinga — *Benzinga*
+- `12-29 04:44` Target and Dollar Tree Stocks Rise. Retailers Buck the Market Selloff. - Barron's — *Barron's*
+- `12-29 01:37` Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk. - Barron's — *Barron's*
+- `12-29 00:59` Sensex Gains 340 Points as Banking and Real Estate Stocks Lead Market Rally - INDIA New England News — *INDIA New England News*
+- `12-29 00:26` Oak Hill Bio tumbles 22%, reversing some of last week's rally (OAKH) - Seeking Alpha — *Seeking Alpha*
+- `12-29 00:13` Shopify stock drops amid broad market selloff - StreetInsider — *StreetInsider*
+- `12-28 22:59` Cuba strikes and a China chip export ban are threatening to crush the year-end rally - Yahoo Finance — *Yahoo Finance*
 - `12-28 22:52` 1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing ₹375-crore order - Livemint — *Livemint*
-- `12-28 22:41` A jump in the stock market’s fear gauge tests the year-end rally - MSN — *MSN*
-- `12-28 22:25` A Jump in the Stock Market’s Fear Gauge Tests the Year-End Rally - Barron's — *Barron's*
-- `12-28 22:04` US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week - Stocktwits — *Stocktwits*
-- `12-28 21:52` Does Tempus AI Stock's Rally Change Anything? - Yahoo Finance — *Yahoo Finance*
-- `12-28 20:53` Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points - Investor's Business Daily — *Investor's Business Daily*
-- `12-28 20:24` Santa Claus Rally or Holiday Hype? What You Should Be Watching. - The Globe and Mail — *The Globe and Mail*
-- `12-28 20:04` Santa Claus Rally or Holiday Hype? What You Should Be Watching. - The Motley Fool — *The Motley Fool*
