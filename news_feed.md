@@ -1,6 +1,6 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-28 23:12 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-28 23:49 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
@@ -9,13 +9,14 @@
 - `12-28 22:29` 빛줄기 뻗은 여의도…2027년 정미년 증시에 훈풍 불길 - 한국경제 — *한국경제*
 - `12-28 22:23` [미국 특징주] 美 증시 강세장, 2027년 벽두부터 시험대 - 뉴스핌 — *뉴스핌*
 - `12-28 22:03` 개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나 - 매일경제 — *매일경제*
-- `12-28 20:36` [마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도 - 자본시장뉴스 — *자본시장뉴스*
 - `12-28 20:11` 미·중 ’반도체 수출’ 전운에… 코스피 2% 급락 - 연합뉴스TV — *연합뉴스TV*
 - `12-28 19:53` [인도증시] 美 대중 반도체 규제발 亞 증시 약세 속 나 홀로 반등...금융주 강세 - 뉴스핌 — *뉴스핌*
 - `12-28 19:41` 폐장 앞둔 코스피 '삼중고'…반도체·배당락에 쿠바 변수까지 - www.ebn.co.kr — *www.ebn.co.kr*
 - `12-28 19:37` [亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - 연합인포맥스 — *연합인포맥스*
+- `12-28 19:22` 美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세 - 연합인포맥스 — *연합인포맥스*
 
 ## 🇰🇷 반도체·HBM
+- `12-28 23:30` [마켓인사이드] 반도체 설비 증설 경쟁…시험대 오를 메모리 슈퍼사이클 - 뉴스투데이 — *뉴스투데이*
 - `12-28 23:03` 뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희토류주 급등 - 뉴스핌 — *뉴스핌*
 - `12-28 22:56` 트럼프도 반대한 '中반도체봉쇄법'1월 성립…삼성·SK에도 불똥 - 한국경제 — *한국경제*
 - `12-28 22:44` 美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] - 한국경제 — *한국경제*
@@ -23,7 +24,6 @@
 - `12-28 22:19` SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…"반도체업계 세계 최초 양산" - 비즈월드 — *비즈월드*
 - `12-28 21:50` SK하이닉스 계약 축소 나선 알리바바와 텐센트…낸드 라인 조정 관측 - 센머니 — *센머니*
 - `12-28 21:27` SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수 - 녹색경제신문 — *녹색경제신문*
-- `12-28 21:24` '호남권 반도체·AI' 인재, 지산지소...반도체 특화 마이스트고 목포·해남공고 개교 준비 박차 - 스트레이트뉴스 — *스트레이트뉴스*
 
 ## 🇰🇷 금융주
 - `12-28 22:35` [하나금융그룹의 생산적 금융 ③] 반도체 3사에 70억원…심사는 함께, 투자 조건은 따로 - 웹이코노미 — *웹이코노미*
@@ -44,7 +44,7 @@
 ## 🌍 AI·빅테크
 - `12-28 20:00` Weekly Recap: Broadcom revenue rises 97% and reportedly backstops OpenAI chip financing - TradingView — *TradingView*
 - `12-28 18:04` CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target - Yahoo Finance — *Yahoo Finance*
-- `12-28 14:00` OpenAI’s rocky road to IPO - Financial Times — *Financial Times*
+- `12-28 14:01` OpenAI’s rocky road to IPO - Financial Times — *Financial Times*
 - `12-28 13:28` Singapore charges Megaspeed with financial crimes - Yahoo Finance Singapore — *Yahoo Finance Singapore*
 - `12-28 09:17` Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI? - Yahoo Finance — *Yahoo Finance*
 - `12-28 09:14` Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - Coinpaper — *Coinpaper*
@@ -52,18 +52,18 @@
 - `12-28 02:00` AI debt insurance cost surges to record level - Financial Times — *Financial Times*
 
 ## 🌍 연준·금리
+- `12-28 23:44` Trump condemns the Federal Reserve as the United States’ ‘most dangerous enemy’ - MS NOW — *MS NOW*
+- `12-28 23:37` Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News — *Bitcoin News*
 - `12-28 23:01` FOMC meeting schedule 2027: All Fed decision dates - www.equiti.com — *www.equiti.com*
-- `12-28 22:27` Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News — *Bitcoin News*
+- `12-28 22:24` Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US - Brussels Signal — *Brussels Signal*
 - `12-28 21:52` Trump Calls Federal Reserve US Enemy and Demands Rate Cuts - cwibc.co.id — *cwibc.co.id*
 - `12-28 21:51` Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’ - Fortune — *Fortune*
 - `12-28 21:38` Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates - Quartz — *Quartz*
 - `12-28 21:36` Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike - Nacionale — *Nacionale*
-- `12-28 21:30` Gold price forecast: Why gold falls below $3,600 as January Fed rate hike bets rise, with $3,426 emerging - The Economic Times — *The Economic Times*
-- `12-28 21:29` Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates - Livemint — *Livemint*
 
 ## 🌍 유가·지정학
 - `12-28 23:00` Asia Bargains for Better Term Oil Supply Deals for 2027 - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-28 22:23` Live - UN expert backs protest rights as Pahlavi calls for strikes on uprising anniversary - Iran International — *Iran International*
+- `12-28 22:50` Oil futures stabilise after spike from US strike on Cuba - Reuters — *Reuters*
 - `12-28 22:07` Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com — *Bloomberg.com*
 - `12-28 22:00` Two oil tankers explode near Oman on Strait of Hormuz: IRGC - Middle East Eye — *Middle East Eye*
 - `12-28 21:50` Iran says talks with Iraq ‘constructive’ amid attacks on Iraqi oil exports - Rudaw — *Rudaw*
@@ -72,11 +72,11 @@
 - `12-28 21:24` US Strikes Havana While Oil Market Stays Focused on Hormuz - energynews.pro — *energynews.pro*
 
 ## 🌍 시장 전반
+- `12-28 22:52` 1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing ₹375-crore order - Livemint — *Livemint*
 - `12-28 22:41` A jump in the stock market’s fear gauge tests the year-end rally - MSN — *MSN*
 - `12-28 22:25` A Jump in the Stock Market’s Fear Gauge Tests the Year-End Rally - Barron's — *Barron's*
-- `12-28 22:02` US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week - Yahoo Finance — *Yahoo Finance*
+- `12-28 22:04` US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week - Stocktwits — *Stocktwits*
 - `12-28 21:52` Does Tempus AI Stock's Rally Change Anything? - Yahoo Finance — *Yahoo Finance*
 - `12-28 20:53` Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points - Investor's Business Daily — *Investor's Business Daily*
 - `12-28 20:24` Santa Claus Rally or Holiday Hype? What You Should Be Watching. - The Globe and Mail — *The Globe and Mail*
 - `12-28 20:04` Santa Claus Rally or Holiday Hype? What You Should Be Watching. - The Motley Fool — *The Motley Fool*
-- `12-28 19:29` US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally? - Livemint — *Livemint*
