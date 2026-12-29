@@ -1,39 +1,39 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-29 23:55 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-30 04:00 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-29 22:53` 뉴욕증시 프리뷰, 美 국채금리 급등에 선물 일제히 하락…반도체주 약세·아이온큐 7%↑ - 뉴스핌 — *뉴스핌*
-- `12-29 21:17` 수출·증시 영향은 제한적…영향 장기화는 ‘우려’ - KBS 뉴스 — *KBS 뉴스*
+- `12-30 01:25` 뉴욕증시 혼조 출발…美 10년물 금리 5% 넘고 반도체주 약세 - Chosunbiz — *Chosunbiz*
+- `12-30 01:10` 코스피, 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급 주목 - 전남일보|진일보 — *전남일보|진일보*
+- `12-30 00:35` “개미, 코스피 7764까지 올라야 본전… 손실 29조 추정” - Chosunbiz — *Chosunbiz*
+- `12-30 00:03` 올해 개미들 29조 손실…코스피 7764 가야 본전 찾아 - 중앙일보 — *중앙일보*
+- `12-30 00:03` 올해 개미들 29조 손실…코스피 7764 가야 본전 찾아 - 미주중앙일보 — *미주중앙일보*
+- `12-30 00:02` 뉴욕증시, 국채금리 상승 속 혼조 출발 - 매일경제 마켓 — *매일경제 마켓*
 - `12-29 19:19` [亞증시-종합] 美 쿠바 공습에도 기술주 강세에 상승 - 연합인포맥스 — *연합인포맥스*
 - `12-29 18:41` [채권-마감] 연말 장세 속 대외·증시 반영…국고 10년 6.1bp↑ - 연합인포맥스 — *연합인포맥스*
-- `12-29 18:18` 5,200선 회복한 코스피…코스피 1.93%, 코스닥 3.27% 상승 - news.sbs.co.kr — *news.sbs.co.kr*
-- `12-29 18:15` [중국증시-마감] 美·쿠바 긴장에도 기술주 반등에 상승 - 연합인포맥스 — *연합인포맥스*
-- `12-29 18:13` 올해도 반복된 ‘부동산 불패’…코스피 7할, 전국 집값 상승률 하회 - 아시아투데이 — *아시아투데이*
-- `12-29 17:56` 내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측] - 매일경제 마켓 — *매일경제 마켓*
 
 ## 🇰🇷 반도체·HBM
+- `12-30 02:48` 이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 - 로봇신문 — *로봇신문*
+- `12-30 02:15` 스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승 - 블록미디어 — *블록미디어*
+- `12-30 01:16` 용인시 반도체 국가산단 내 기업이전단지 49만㎡ 확정…국토부 승인 - 머니투데이 — *머니투데이*
+- `12-30 01:00` 2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들 - 전남일보|진일보 — *전남일보|진일보*
+- `12-30 00:58` 美, 中 CXMT 블랙리스트 제외…반도체 규제 강화 속 이례 조치 - 블로터 — *블로터*
+- `12-30 00:05` [내가 쓰는 반도체①] 스냅드래곤이 뭐길래…스마트폰 속 퀄컴의 정체 - 월요신문 — *월요신문*
+- `12-30 00:00` 강원 1인당 총생산 전국 하위권…반도체 호황·건설 불황에 지역 양극화 심화 - 강원일보 — *강원일보*
 - `12-29 23:00` [단독] 한미반도체, '차세대 하이브리드 본더' 개발 완료 - FETV — *FETV*
-- `12-29 22:54` [2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가 바꾼 AI 패권① - 녹색경제신문 — *녹색경제신문*
-- `12-29 22:18` 성수석 1호 공약 '반도체 연구단지' 속도… 경기대·차세대융합기술연구원 참여 - 서희신문 — *서희신문*
-- `12-29 21:59` [내가 쓰는 반도체·별책부록] 사람의 몸으로 읽는 로봇 반도체 - 월요신문 — *월요신문*
-- `12-29 21:56` 용인 반도체 국가산단 기업이전단지 확정해 360조 ‘반도체 허브’ 조성 속도 - 이코노미트리뷴 — *이코노미트리뷴*
-- `12-29 21:10` "AI 반도체 병목 없애"...'DFC' 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연 - 지디넷코리아 — *지디넷코리아*
-- `12-29 21:06` AI가 밀고 수주잔고가 받치고…새해에도 웃는 반도체·조선·전력기기 - 이데일리 — *이데일리*
-- `12-29 21:01` 엔비디아, 프리마켓 약세…반도체 수출규제 불확실성 주목 - 제민일보 — *제민일보*
 
 ## 🇰🇷 금융주
+- `12-30 00:54` 印尼 금융회사 인수 이어 키르기스스탄 진출 추진 - 조선일보 — *조선일보*
+- `12-30 00:30` 금융지주 내년 100원 벌면 60원 주주환원… 7년새 3배로 늘어 - 동아일보 — *동아일보*
 - `12-29 23:27` [금융지주 계열 CEO 인사][농협금융]연임 성공한 강태영 농협은행장…건전성·내부통제 과제 : 네이버 블로그 - Naver Blog — *Naver Blog*
 - `12-29 23:05` 우리금융, '사회공헌 한눈에' 통해 취약계층 지원사업 안내 - 코리아리포트 — *코리아리포트*
-- `12-29 21:36` iM금융, 외부 전문가 수혈…AX·자본시장 경쟁력 강화 - 스트레이트뉴스 — *스트레이트뉴스*
+- `12-29 21:30` iM금융그룹, 정기인사·조직개편 단행 - 대구신문 — *대구신문*
 - `12-29 21:09` [人事] iM금융그룹 - 뉴데일리 경제 — *뉴데일리 경제*
 - `12-29 20:07` 신한금융지주, 이상종·윤혜영 본부장 신규 선임 - 베타뉴스 — *베타뉴스*
 - `12-29 19:40` [프로필] 'ESG 전문가' 이창영 iM금융지주 부사장 - 서울파이낸스 — *서울파이낸스*
-- `12-29 19:39` [프로필] 'ICT·디지털 전문가' 이상국 iM금융지주 부사장 - 서울파이낸스 — *서울파이낸스*
-- `12-29 19:38` iM금융그룹, AX 총괄에 이상국 전 KT DS 대표 영입 - 경북일보 — *경북일보*
 
 ## 🇰🇷 정책·거시
 - `12-29 15:29` [종합] 李대통령, 공공기관 이전 '정면돌파'…한준호에 '가짜뉴스 종합대책' 첫 공개 지시 - 뉴스핌 — *뉴스핌*
@@ -46,41 +46,41 @@
 - `12-29 11:39` 장동혁, 李 겨냥 "언제부터 공공기관 이전이 부동산 대책 됐나" - 더팩트 — *더팩트*
 
 ## 🌍 AI·빅테크
-- `12-29 23:37` Year Ahead: Nvidia, Hyperscalers, Neoclouds, and AI Questions for 2027 | Schwab Network - Howl.Link — *Howl.Link*
+- `12-30 02:56` Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget - TIKR.com — *TIKR.com*
+- `12-30 02:11` Nvidia's AI Grip Weakens as Google Chip Competition Grows - Global Banking & Finance Review — *Global Banking & Finance Review*
+- `12-30 01:40` Burry Says AI Bubble Is Busted, Capex Peaks in 1 Year - shattered.io — *shattered.io*
 - `12-29 22:48` Michael Burry Spots a Big Problem With Nvidia Stock - TradingView — *TradingView*
 - `12-29 22:32` Nvidia Has “Become the Co-Signer for the AI Boom.” Its Holders Now Carry Its Customers’ Debts - Yahoo Finance — *Yahoo Finance*
 - `12-29 22:15` S&P Global casts fresh doubt on Nvidia’s financial outlook - TheStreet — *TheStreet*
 - `12-29 21:30` OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street - MarketWatch — *MarketWatch*
-- `12-29 20:09` Opinion: “The Easy Money in AI Has Been Made,” per Steve Eisman. Nvidia Holders Need a Second Act - TIKR.com — *TIKR.com*
-- `12-29 19:50` Think Your S&P 500 Index Fund Is Diversified? Lazard's AI Warning Puts Nvidia in the Spotlight - FinanceBuzz — *FinanceBuzz*
-- `12-29 19:35` 'Big Short' Burry: AI Bubble Has Burst, Capex to Peak Within a Year, but Nvidia Could Still Hit New Highs - BigGo Finance — *BigGo Finance*
+- `12-29 20:08` Dan Niles Says AI's March Quarter Reset Is Coming — and Nvidia Is Not the Stock to Buy Into It - BigGo Finance — *BigGo Finance*
 
 ## 🌍 연준·금리
+- `12-30 02:47` Goldman Sachs throws a Fed interest-rate curveball for 2027 - TheStreet — *TheStreet*
+- `12-29 23:35` Gold Rebounds 0.7% to $3,618 Ahead of Federal Reserve Minutes - BigGo Finance — *BigGo Finance*
+- `12-29 23:29` Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters — *Reuters*
+- `12-29 23:05` Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq — *Nasdaq*
 - `12-29 22:46` Gold rebounds after a sharp sell-off, but rate hike fears persist: What does this mean for investors heading into 2027? - Livemint — *Livemint*
 - `12-29 22:45` Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - The Motley Fool — *The Motley Fool*
 - `12-29 22:44` Fed Rate Hike Odds Hold at 87% Despite White House Blast - FinanceFeeds — *FinanceFeeds*
 - `12-29 22:43` Why Did the US Dollar Index Strengthen More Than Expected? Key Drivers, Market Impacts & Economic Insights - 36Kr — *36Kr*
-- `12-29 22:01` Gold steady as market waits on Fed minutes - Reuters — *Reuters*
-- `12-29 22:00` Bitcoin Can Be 'Off to the Races' in 2027 Without Fed Rate Cuts, Analyst Says - TradingView — *TradingView*
-- `12-29 20:35` Local Expert Explains Increased Interest Rate From Federal Reserve - Raccoon Valley Radio — *Raccoon Valley Radio*
-- `12-29 20:28` Will Trump Bomb the Federal Reserve? - Paul Krugman | Substack — *Paul Krugman | Substack*
 
 ## 🌍 유가·지정학
-- `12-29 23:44` Three Oil Tankers Hit Sea Mines Near Hormuz, Iran Claims - Caspian Post — *Caspian Post*
-- `12-29 23:37` Current price of oil as of December 29, 2026 - Fortune — *Fortune*
-- `12-29 23:30` UK Urged to Boost Battery Recycling to Source Critical Minerals - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-29 23:17` Oil Futures Little Changed As Market Weighs Iran, Cuba Events - WSJ — *WSJ*
-- `12-29 23:00` Iraq announces SOMO port-delivery crude oil policy amid Hormuz closure - AL Circle — *AL Circle*
-- `12-29 22:59` Iran says it seized 2 foreign vessels carrying 60,000 liters of smuggled fuel in Gulf of Oman - Anadolu Ajansı — *Anadolu Ajansı*
-- `12-29 22:59` Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study - Anadolu Ajansı — *Anadolu Ajansı*
-- `12-29 22:54` Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters — *Reuters*
+- `12-30 03:50` The Iran War Didn’t Break Global Oil Markets - The Dispatch — *The Dispatch*
+- `12-30 03:22` Iran’s navy says 'violating' oil tanker struck naval mine while transiting Hormuz - Middle East Eye — *Middle East Eye*
+- `12-30 03:20` The Blogs: Why Iran’s Missile Threat Survives Without Oil - The Times of Israel — *The Times of Israel*
+- `12-30 03:17` Alcampo Cuts Five-Liter Extra Virgin Olive Oil Price to €14.95 - Olive Oil Times — *Olive Oil Times*
+- `12-30 03:00` Iran to deploy 'oil specialists' across all embassies in defiance of US naval blockade - thecradle.co — *thecradle.co*
+- `12-30 03:00` The Trillion-Dollar Race to Fix the World's Power Grids - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-30 02:38` Oil Price Forecast — WTI ($79.98) $86.70, Brent ($90.07) $95 Upside Targets on New Hormuz Tanker Attacks - TradingNEWS — *TradingNEWS*
+- `12-30 02:30` Brent Near $90, Russian Oil Below $50 as Discounts Hit Records - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
-- `12-29 23:45` The stock market's geopolitical blind spot may cost it a year-end rally - Yahoo! Finance Canada — *Yahoo! Finance Canada*
-- `12-29 22:58` US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak - Livemint — *Livemint*
-- `12-29 21:56` SCHD outlook for 2027: Will the Schwab US Dividend Equity rally continue? - Invezz — *Invezz*
-- `12-29 21:41` The Stock Market’s Latest 2026 Surprise Is One Too Many - Barron's — *Barron's*
-- `12-29 21:10` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times — *The New York Times*
-- `12-29 19:55` Defense Stocks Rally on U.S. Attack on Cuba; IHI Jumps 5% as Geopolitical Risk Flares - BigGo Finance — *BigGo Finance*
-- `12-29 19:35` Taiwan Stock Market Year-End Rally in Sight? Taiwan Weighted Index Rose in 80% of Years in the 20 Days After Christmas Over the Past 15 Years - BigGo Finance — *BigGo Finance*
-- `12-29 18:56` Stock Market Today: Nasdaq Futures Edge Up While Dow, S&P 500 Hold Steady as Santa Rally Hopes Linger - CoinCodex — *CoinCodex*
+- `12-30 03:53` Why is Nvidia stock struggling to rally? - Invezz — *Invezz*
+- `12-30 03:08` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - GV Wire — *GV Wire*
+- `12-30 03:05` What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. - MarketWatch — *MarketWatch*
+- `12-30 02:51` Palo Alto Networks Stock Hits Record High: What's Driving the Rally? - Benzinga — *Benzinga*
+- `12-30 02:50` Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today - Benzinga — *Benzinga*
+- `12-30 02:29` Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades - Bloomberg.com — *Bloomberg.com*
+- `12-30 01:48` Frankfurt Stocks Close: Year-End Rally Runs on Low Heat - marketscreener.com — *marketscreener.com*
+- `12-30 00:54` REalloys Stock Extends Rally as Critical Minerals Momentum Builds - Benzinga — *Benzinga*
