@@ -1,6 +1,6 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-30 20:51 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-30 21:19 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
@@ -16,6 +16,7 @@
 - `12-30 19:34` 코스피 22.9%↑ 상승률 G20 1위…AI·반도체가 이끌었다 - 이투데이 — *이투데이*
 
 ## 🇰🇷 반도체·HBM
+- `12-30 20:51` SK하이닉스, ASML서 '9.3조' DUV 노광장비 도입 - 지디넷코리아 — *지디넷코리아*
 - `12-30 19:37` 삼성전자·SK하이닉스 내년 대박?…구글 AI칩 증산에 ‘HBM 새 특수’ 기대 - 경북매일 — *경북매일*
 - `12-30 19:32` BNK그룹 ‘국산 AI 반도체’ 금융권 최초 도입 - 국제신문 — *국제신문*
 - `12-30 19:28` SK하이닉스 네덜란드 회사에서 반도체 생산장비 도입, 9조3천억 원 규모 - 비즈니스포스트 — *비즈니스포스트*
@@ -23,7 +24,6 @@
 - `12-30 19:21` SK하이닉스, ASML DUV 장비 9조3135억원 취득 결정 - https://www.newscenterkorea.com/ — *https://www.newscenterkorea.com/*
 - `12-30 18:57` 성과급 6억 SK하이닉스 제친 '킹산직' 만족도 1위 기업은? - 이데일리 — *이데일리*
 - `12-30 18:52` 삼성전자·SK하이닉스 하락하며 코스피 1.16% 내린 채 폐장…개인은 1조1502억 순매수 - https://www.newscenterkorea.com/ — *https://www.newscenterkorea.com/*
-- `12-30 18:42` SK하이닉스, ASML서 9.3조원 규모 DUV 장비 확보 … 메모리 생산능력 강화 - 워크투데이 — *워크투데이*
 
 ## 🇰🇷 금융주
 - `12-30 20:11` [금융지주 계열 CEO 인사] [농협금융] 농협손보 차기 대표 내정된 김철회 부사장, 수익성 회복 과제 - Naver Blog — *Naver Blog*
@@ -46,41 +46,41 @@
 - `12-29 13:03` 장동혁 "언제부터 공공기관 이전이 부동산 대책인가" - 머니투데이 — *머니투데이*
 
 ## 🌍 AI·빅테크
+- `12-30 21:18` Oracle financing OpenAI Jalapeño chip purchases - Startup Fortune — *Startup Fortune*
+- `12-30 20:59` From Alzheimer’s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups - Analytics India Magazine — *Analytics India Magazine*
 - `12-30 20:40` Oracle Lines Up $15.7bn Broadcom Financing For OpenAI AI Chips - Arise News — *Arise News*
 - `12-30 20:38` Jensen Huang Is Back but Nvidia Faces a New Problem: Canceled GPU Orders and Customers Eyeing Google Chips - International Business Times Australia — *International Business Times Australia*
 - `12-30 20:09` Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout - Yahoo Finance — *Yahoo Finance*
 - `12-30 19:58` Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001 - Stocktwits — *Stocktwits*
 - `12-30 19:49` Oracle is borrowing nearly $16 billion from Broadcom just to rent OpenAI its own chips - India Today — *India Today*
 - `12-30 19:31` Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion - Distilled Post — *Distilled Post*
-- `12-30 19:00` Oracle secures $16bn Broadcom loan for OpenAI chips - Verdict — *Verdict*
-- `12-30 18:54` Oracle Arranges Up to $15.7 Billion Loan From Broadcom for OpenAI AI Chips - marketscreener.com — *marketscreener.com*
 
 ## 🌍 연준·금리
-- `12-30 20:46` Federal Reserve minutes to detail debate over inflation, longer-term economic changes - The Business Times — *The Business Times*
+- `12-30 20:35` Trump Is Furious at Fed but This Economist Says Hikes Must Go On - NVIDIA (NASDAQ:NVDA) - Benzinga — *Benzinga*
 - `12-30 20:18` US Stock Futures Steady Ahead Of Fed Minutes - Finimize — *Finimize*
+- `12-30 20:03` Fed minutes to detail debate over inflation, longer-term economic changes - Reuters — *Reuters*
 - `12-30 19:50` Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against - Yahoo Finance — *Yahoo Finance*
 - `12-30 19:28` World stocks, dollar steady ahead of Fed minutes - Reuters — *Reuters*
 - `12-30 19:19` US 10-year Treasury yield tops 5.07% as investors await Fed minutes for clues on January rate hike | Hindustan Times - Hindustan Times — *Hindustan Times*
 - `12-30 18:30` Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Globe and Mail — *The Globe and Mail*
 - `12-30 18:26` Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Yahoo Finance — *Yahoo Finance*
-- `12-30 17:46` US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify - Coinpedia — *Coinpedia*
 
 ## 🌍 유가·지정학
+- `12-30 20:58` 5 oil tankers catch fire in Strait of Hormuz: Iranian media - Anadolu Ajansı — *Anadolu Ajansı*
+- `12-30 20:52` Brent crude oil price on Dec 31, 2026 at 5:00 PM EST - Robinhood — *Robinhood*
 - `12-30 19:45` Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 - `12-30 19:15` PG&E Mobilizes 4,000 Workers as Winter Storm Threatens California Grid - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-30 19:10` Brent crude oil price on Dec 31, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood — *Robinhood*
 - `12-30 19:02` Iran Says Two More Oil Tankers Exploded Near the Strait of Hormuz - PrimeXBT — *PrimeXBT*
 - `12-30 18:30` Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 - `12-30 17:45` Azerbaijan's Azeri Light Oil Price Falls to $95.15 per Barrel - Caspian Post — *Caspian Post*
 - `12-30 17:41` Iran’s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz - Anadolu Ajansı — *Anadolu Ajansı*
-- `12-30 17:15` LNG Tankers Change Course After Trump's Strikes on Cuba - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
+- `12-30 20:16` SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend - Stocktwits — *Stocktwits*
 - `12-30 19:58` The Stock Selloff Spread Beyond Tech. Could Fed Minutes Fuel It? - tastylive — *tastylive*
 - `12-30 18:30` Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 - Barron's — *Barron's*
 - `12-30 18:08` Gold Could Rally In 2027, But Record High May Be Out Of Reach - Forbes Middle East — *Forbes Middle East*
 - `12-30 17:44` Hong Kong shares rise 227 points at market close as EV makers rally, AI stocks tumble - The Standard (HK) — *The Standard (HK)*
 - `12-30 17:44` Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views - Livemint — *Livemint*
-- `12-30 17:31` FOCUS: Nikkei likely to struggle to replicate AI-led rally in coming year - Japan Wire by Kyodo News — *Japan Wire by Kyodo News*
-- `12-30 17:24` Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock? - Livemint — *Livemint*
 - `12-30 16:56` Why Is the Stock Market Up Today? Sensex Jumps Over 700 Points, Nifty Crosses 25,450 as Four Factors Lift Sentiment - Kotak Neo — *Kotak Neo*
+- `12-30 16:29` Stock Market 2027: 5 Big Triggers That Could Shape The Market Rally - Business Today — *Business Today*
