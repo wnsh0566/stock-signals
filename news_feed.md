@@ -1,41 +1,42 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-31 03:38 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-31 11:57 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
-- `12-31 00:49` 9천피 찍고 반토막…롤러코스터 탄 올해 한국 증시 - 연합뉴스TV — *연합뉴스TV*
-- `12-31 00:35` 기술적 분석가가 바라본 2027년 美증시 키워드는 '신중' - 연합인포맥스 — *연합인포맥스*
-- `12-31 00:30` 4300∼9000… ‘롤러코스피’ 내년 전망도 극과 극 - 동아일보 — *동아일보*
-- `12-31 00:10` [사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피 - 조선일보 — *조선일보*
-- `12-31 00:10` [사설] 5000 턱걸이로 끝난 올해 증시, 정책 실패 되풀이 없어야 - 한국일보 — *한국일보*
-- `12-31 00:02` 월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운] - 한국경제 — *한국경제*
-- `12-31 00:01` [사설]한숨 속 증시 폐장…인위적 부양책 후유증 아닌가 - 서울경제 — *서울경제*
-- `12-30 23:55` 뉴욕증시, FOMC 의사록 대기하며 상승 출발 - 연합뉴스 — *연합뉴스*
+- `12-31 11:21` 개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+] - 한국경제 — *한국경제*
+- `12-31 10:57` 안전벨트 계속 매야 할 ‘롤러코스피’[포럼] - 문화일보 — *문화일보*
+- `12-31 10:35` [사설]코스피 거래대금 세 배 늘었는데…기업 자금 조달 기능은 뒷걸음 - 아시아경제 — *아시아경제*
+- `12-31 10:34` 코스피 43%·코스닥 36% 폭락 … 외국인 '266조' 팔아치운 2026년 - 뉴데일리 경제 — *뉴데일리 경제*
+- `12-31 10:14` 코스피, 22.9% 뛰며 G20 상승률 1위…코스닥은 15.8% 뒷걸음질 - 글로벌이코노믹 — *글로벌이코노믹*
+- `12-31 10:04` “내년 증시 주도주는 반도체”…개인 투자자 75% 코스피 강세 전망 - 서울경제 — *서울경제*
+- `12-31 10:00` 코스피 일평균 거래대금 30조 육박…G20 상승률 1위 - 기독일보 — *기독일보*
+- `12-31 10:00` 12년만에 최저치 기록한 IPO…무신사 등 대어들 증시 입성 준비 - 매일일보 — *매일일보*
 
 ## 🇰🇷 반도체·HBM
-- `12-31 03:00` [초점] 한국·대만 반도체 수출 호황…美 빅테크로 향하는 아시아 자금 - 글로벌이코노믹 — *글로벌이코노믹*
-- `12-31 02:02` SK하이닉스, GPU 위에 D램 얹는 sHBM 2027년 시제품 목표…청주서 검증 착수 - 위키트리 — *위키트리*
-- `12-31 00:10` [경제 PICK] 엔비디아 턱밑까지 따라온 구글…삼성전자·SK하이닉스에 새로운 HBM 특수 오나 - 데일리25 — *데일리25*
-- `12-31 00:01` SK하이닉스가 만들어준 177조 NAV…SK스퀘어의 초라한 투자 성적표 : 네이버 블로그 - Naver Blog — *Naver Blog*
-- `12-31 00:01` 신년특집〉전남광주 행정통합 안착·800조 반도체 성공 과제는 - 전남일보|진일보 — *전남일보|진일보*
-- `12-31 00:00` 신년특집〉일자리부터 지방 곳간까지…반도체로 다시 쓰일 전남광주 - 전남일보|진일보 — *전남일보|진일보*
-- `12-30 22:46` SK하이닉스, 9.3조 규모 ASML DUV 장비 확보…메모리 생산확대 - FETV — *FETV*
-- `12-30 22:38` 화순군, 반도체 소부장 유치 전략 착수…용인 SK하이닉스 현장 시찰 - 아시아경제 — *아시아경제*
+- `12-31 11:36` SK하이닉스 ‘행복AI스터디랩’ 참여자 9000명 육박 - 아시아경제 — *아시아경제*
+- `12-31 11:35` 산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급 - AI타임스 — *AI타임스*
+- `12-31 11:30` 한미반도체 자사주 733억 푼다…1인 평균 1억2870만원 - 자본시장뉴스 — *자본시장뉴스*
+- `12-31 11:25` KAIST, '측정 오차'에서 전기 흐름 비밀 풀 열쇠 찾았다...차세대 반도체 정밀 분석 기대 - 전자신문 — *전자신문*
+- `12-31 11:20` SK하이닉스, 지역 AI 교육 격차 해소⋯8785명 참여 - 아이뉴스24 — *아이뉴스24*
+- `12-31 11:15` SK하이닉스, 여주시 취약계층 위해 온누리상품권 5천만원 기탁 - 여주신문 — *여주신문*
+- `12-31 11:14` "반도체 산단 용수 공급 비용, 가뭄 대응 비용과 구분해야" - ESG경제 — *ESG경제*
+- `12-31 11:10` SK하이닉스, 2028년 서린사옥 입성… 그룹 핵심으로 부상 - 비즈트리뷴 — *비즈트리뷴*
 
 ## 🇰🇷 금융주
-- `12-31 02:27` IMF 서슬에 시중은행 13곳 간판 내려…4대 금융지주 체제로 - 한국경제 — *한국경제*
-- `12-30 18:44` 5대 금융지주 생산적금융 118조, 목표 초과…모험자본은 부진 - CEO저널 — *CEO저널*
-- `12-30 17:58` 충북 음성 출신 황종연 NH농협금융지주 부사장, NH선물 신임 대표 선임 - 동양일보 — *동양일보*
-- `12-30 17:56` NH선물 신임 대표에 황종연 농협금융지주 부사장 선임 - 농민신문 — *농민신문*
-- `12-30 17:48` [더밸류 브리핑] 오늘의 금융계 소식...하나금융그룹·신용보증기금· 국민연금공단 - 더밸류뉴스 — *더밸류뉴스*
-- `12-30 17:39` [더밸류 브리핑] 오늘의 금융계 소식...KB금융그룹·한국투자부동산신탁· 웰컴저축은행 - 더밸류뉴스 — *더밸류뉴스*
-- `12-30 17:31` 4대 금융, 1년간 '생산적 금융' 119조 공급 - 한국경제 — *한국경제*
-- `12-30 17:27` AI 전환 속도 내는 금융지주…정보보호 조직 강화 - ER 이코노믹리뷰 — *ER 이코노믹리뷰*
+- `12-31 11:37` 신한금융, 지주·은행에 최고포용금융책임자 지정 - 한강타임즈 — *한강타임즈*
+- `12-31 11:31` 신한금융, 지주·은행 최고포용금융책임자 지정 - 한스경제 — *한스경제*
+- `12-31 11:30` [금융 레터] 신한금융, 지주·은행 최고포용금융책임자 지정…포용금융 실행력 강화...外 - 데일리e뉴스 — *데일리e뉴스*
+- `12-31 11:12` 신한금융, 지주·은행 CIFO 지정…포용금융 실행력 강화 - ER 이코노믹리뷰 — *ER 이코노믹리뷰*
+- `12-31 11:06` “포용금융 직접 챙긴다”...신한금융, 지주·은행 CIFO 지정 - 에너지경제신문 — *에너지경제신문*
+- `12-31 11:05` 신한금융, 지주·은행에 포용금융 최고책임자 지정 - 스트레이트뉴스 — *스트레이트뉴스*
+- `12-31 11:03` 신한금융, 지주·은행 최고포용금융책임자 지정…취약계층 지원 강화 - 알파경제 — *알파경제*
+- `12-31 11:02` 신한금융, 지주·은행에 포용금융책임자 지정 - www.ebn.co.kr — *www.ebn.co.kr*
 
 ## 🇰🇷 정책·거시
+- `12-31 10:55` 김경환 주금공 사장, 8·13 대책 이행 최우선…주거안정·공급 지원[신년사] - 뉴스1 — *뉴스1*
 - `12-30 18:25` 수도권 부동산시장은 6차 대책 속도전…지방에는 '처방전' 없었다 - 대전일보 — *대전일보*
 - `12-30 16:58` [오늘의 국무회의] 李 대통령, 한은 ‘보복 이전설’에 “가짜뉴스”…한준호 행안부 장관에 대책 지시 - https://www.standingout.kr/ — *https://www.standingout.kr/*
 - `12-29 15:25` [종합] 李대통령, 공공기관 이전 '정면돌파'…한준호에 '가짜뉴스 종합대책' 첫 공개 지시 - 뉴스핌 — *뉴스핌*
@@ -43,44 +44,43 @@
 - `12-29 14:47` 장동혁, 대통령에 “언제부터 공공기관 이전이 부동산 대책?” - 헤럴드경제 — *헤럴드경제*
 - `12-29 14:07` 윤수혁 의원 “한국은행 세종 이전 반대”…상인·주민 대책 촉구 - 중구신문 — *중구신문*
 - `12-29 13:03` 장동혁 "언제부터 공공기관 이전이 부동산 대책인가" - 머니투데이 — *머니투데이*
-- `12-29 11:50` 李대통령 "한은 발권력 동원하려다 보복?"…가짜뉴스 범정부 대책 마련 지시 - 머니투데이 — *머니투데이*
 
 ## 🌍 AI·빅테크
-- `12-31 03:15` Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival - Yahoo Finance — *Yahoo Finance*
-- `12-31 01:35` Hedge fund Citadel pays its data scientists more than OpenAI - eFinancialCareers — *eFinancialCareers*
-- `12-31 01:17` Nvidia’s Role as AI Banker Faces a Test in 2027 - Morningstar — *Morningstar*
-- `12-30 23:54` Oracle Finalizes $15.7 Billion Vendor Financing to Fund Purchase of OpenAI's Custom Inference Chip Jalapeño - BigGo Finance — *BigGo Finance*
-- `12-30 23:52` Google Now Expects to Build as Many AI Chips as Nvidia in 2027 - Yahoo Finance — *Yahoo Finance*
-- `12-30 23:00` Oracle to borrow up to $16 billion from Broadcom for OpenAI chips - Cryptopolitan — *Cryptopolitan*
-- `12-30 22:57` Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips - Yahoo Finance — *Yahoo Finance*
-- `12-30 22:50` Oracle arranges $15.7 billion Broadcom loan to buy OpenAI's custom Jalapeño AI chips, report says | Hindustan Times - Hindustan Times — *Hindustan Times*
+- `12-31 11:21` Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? - Coinpaper — *Coinpaper*
+- `12-31 09:05` Oracle to Borrow 22 Trillion Won to Buy OpenAI Chips as Circular Financing Spreads Across the AI Industry [Global AI Briefing] - 파이낸셜뉴스 — *파이낸셜뉴스*
+- `12-31 08:35` OpenAI Hardware VP Leaves Door Open to Building Own Wafer Fab; Broadcom's $15.7 Billion Financing Paves Way for Jalapeño Mass Production - BigGo Finance — *BigGo Finance*
+- `12-31 08:09` OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers - Yahoo Finance — *Yahoo Finance*
+- `12-31 06:35` Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - Yahoo Finance — *Yahoo Finance*
+- `12-31 06:08` Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips - SiliconANGLE — *SiliconANGLE*
+- `12-31 03:45` Oracle Secures $15.7bn Broadcom Financing to Buy OpenAI’s Custom Jalapeño AI Chips - Tekedia — *Tekedia*
+- `12-31 03:25` Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027 - Yahoo Finance — *Yahoo Finance*
 
 ## 🌍 연준·금리
-- `12-31 03:01` Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U - The Economic Times — *The Economic Times*
-- `12-31 03:00` FOMC minutes set to reinforce hawkish Fed expectations - FXStreet — *FXStreet*
-- `12-31 02:55` Fed Dot Plot, Futures and Polymarket Split on 2027 Rate Hikes: Two More, Maybe Three - BigGo Finance — *BigGo Finance*
-- `12-31 02:18` South African Rand Breaches 18 Per Dollar, Weakest in 16 Months - Bloomberg — *Bloomberg*
-- `12-31 01:47` Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against - BeInCrypto — *BeInCrypto*
-- `12-31 01:41` How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one. - MarketWatch — *MarketWatch*
-- `12-31 01:20` Fed Rate Hikes Could Backfire in 2027: 5 ETFs to Watch as the Dollar Rally Faces a Test - Benzinga — *Benzinga*
-- `12-31 01:13` Global, Wall Street shares slip ahead of Federal Reserve minutes - Reuters — *Reuters*
+- `12-31 11:26` 'Almost all' US Fed officials see more interest rate increases needed, minutes show - The National — *The National*
+- `12-31 11:18` Fed minutes point to more rate hikes in 2027 as US inflation stays elevated - www.dukagjini.com — *www.dukagjini.com*
+- `12-31 10:49` US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint — *Livemint*
+- `12-31 10:38` The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low. - Moomoo — *Moomoo*
+- `12-31 10:34` Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WCTI — *WCTI*
+- `12-31 09:32` The Fed is gearing up for a fight and is far from done with rates - AFR — *AFR*
+- `12-31 09:22` Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com — *Bloomberg.com*
+- `12-31 09:05` Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ — *WSJ*
 
 ## 🌍 유가·지정학
-- `12-31 03:00` Russia's Biggest Arctic LNG Plant Slows Before EU Ban - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-31 03:00` INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post — *The Washington Post*
-- `12-31 02:40` Energy briefs–more energy shutdowns in Iran; more attacks on oil tankers - Oklahoma Energy Today — *Oklahoma Energy Today*
-- `12-31 02:34` Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency — *WANA News Agency*
-- `12-31 02:31` Oil Price Slides After API Reports an 8.5 Million-Barrel US Crude Build as EIA Confirms Inventory Rise - FinanceFeeds — *FinanceFeeds*
-- `12-31 02:30` Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-31 02:00` Recruitment Giant Warns AI Is 'Devouring' British Jobs - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
-- `12-31 01:30` Germany Faces Daily Attacks on Its Grids - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-31 10:15` Brent, WTI set for biggest annual gains since 2021 despite December losses - Investing.com — *Investing.com*
+- `12-31 09:00` How Exxon and Chevron Could Rewrite Iraq's Oil Future - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
+- `12-31 06:04` Oil Tanker Catches Fire East of Strait of Hormuz - WANA News Agency — *WANA News Agency*
+- `12-31 05:56` Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East - WSJ — *WSJ*
+- `12-31 05:53` DAILY OIL PRICE: December 30, 2026 - Odessa American — *Odessa American*
+- `12-31 05:49` Iran’s Oil Deposit Certificates Offer Limited Relief as Naval Blockade Disrupts Crude Exports - Iran News Update — *Iran News Update*
+- `12-31 05:39` Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı — *Anadolu Ajansı*
+- `12-31 05:00` China's Diesel Exports Set for 40% Jump in January - Crude Oil Prices Today | OilPrice.com — *Crude Oil Prices Today | OilPrice.com*
 
 ## 🌍 시장 전반
-- `12-31 02:58` Palo Alto Networks (PANW) Stock Has Surged 187% in 2026. Can AI Acquisitions Extend the Rally? - Benzinga — *Benzinga*
-- `12-31 02:54` CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today - Benzinga — *Benzinga*
-- `12-31 02:53` AvePoint Stock Hits All-Time High As Cybersecurity Rally Gains Momentum: What's Going On? - Benzinga — *Benzinga*
-- `12-31 02:47` After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - The Motley Fool — *The Motley Fool*
-- `12-31 02:30` Bond markets are under pressure as the 30-year yield extends a rare rally - Seeking Alpha — *Seeking Alpha*
-- `12-31 02:27` What 'Santa Claus rally' means in the stock market - WBIR — *WBIR*
-- `12-31 02:01` What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. - MarketWatch — *MarketWatch*
-- `12-31 01:54` Santa Claus rally hopes fade as AI trade slumps, Treasury yields hit 5.1% and global tensions rattle Wall Street - Investor Junkie — *Investor Junkie*
+- `12-31 10:40` AI-Fueled New York Stock Rally; 2027 to Put Earnings to the Test - 파이낸셜뉴스 — *파이낸셜뉴스*
+- `12-31 10:22` Cybersecurity Stocks Rally as Markets Slip After Fed Minutes - Briefs Finance — *Briefs Finance*
+- `12-31 09:58` Dow Jones Futures: Market Rally Undercuts Support; SpaceX Falls On Anthropic Report, Palantir Breaks Out - Investor's Business Daily — *Investor's Business Daily*
+- `12-31 08:28` What is the "Santa Claus rally"? - Marketplace.org — *Marketplace.org*
+- `12-31 08:22` Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners - Yahoo Finance — *Yahoo Finance*
+- `12-31 06:14` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times — *The New York Times*
+- `12-31 06:10` Santa Claus Rally at Risk After Stocks' Latest Slide: Stock Market Today - Kiplinger — *Kiplinger*
+- `12-31 04:42` Fed Minutes Turn Hawkish as the Santa Rally Vanishes - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga — *Benzinga*
