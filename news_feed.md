@@ -1,6 +1,6 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2026-12-31 21:17 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2026-12-31 21:44 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
@@ -19,11 +19,11 @@
 - `12-31 20:56` 폼팩터, AI 반도체 검사시장 공략…HBM 생산 확대에 기술 경쟁력 주목 - 제민일보 — *제민일보*
 - `12-31 20:52` 전남광주통합특별시, 출범 첫해 마무리…새해 반도체 국가산단·G20 유치 추진 - 베타뉴스 — *베타뉴스*
 - `12-31 20:47` 전남공고, 반도체 마이스터고 전환 추진…2029년 3월 개교 목표 - 베타뉴스 — *베타뉴스*
+- `12-31 19:59` ‘반도체 소부장 안성캠퍼스 산업단지계획’ 최종 승인 - 투데이경제 — *투데이경제*
 - `12-31 19:58` (R)[아듀2026④]'타임월드 매각설부터 140조 반도체 투자까지…격동의 2026년 - 티제이비 — *티제이비*
 - `12-31 19:58` 한국은행 "충남 반도체 산업, 경기 하강기 장비기업 타격 우려" - 티제이비 — *티제이비*
 - `12-31 19:55` 전남공고, 반도체 마이스터고 전환 추진…2029년 개교 목표 - 일등방송 — *일등방송*
 - `12-31 19:45` 美 허가만 기다리는 삼성·SK…中 반도체 공장 불확실성 고조 - 메디컬투데이 — *메디컬투데이*
-- `12-31 19:33` 이상일 용인시장 “새해 용인산 HBM 세계로”…‘용인 르네상스 시즌2’ 본격화 - 데일리엔뉴스 — *데일리엔뉴스*
 
 ## 🇰🇷 금융주
 - `12-31 19:09` BNK금융지주, 신임 전무에 허종구·배진호...부실점장 6명 선임 - https://www.ppss.kr/ — *https://www.ppss.kr/*
@@ -56,28 +56,28 @@
 - `12-31 20:52` Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027 - WSJ — *WSJ*
 - `12-31 20:08` Fed tightening sets gold for worst year since 2013 - Reuters — *Reuters*
 - `12-31 20:03` FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide — *Scotsman Guide*
-- `12-31 20:01` Top CD rates today, Dec. 31, 2026: Lock in up to up to 5.15% - Fortune — *Fortune*
 - `12-31 19:00` Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump - Realtor.com — *Realtor.com*
 - `12-31 18:27` Federal Reserve Interest-Rate Outlook: What the World Economy Must Watch in 2027 - kalkine.ca — *kalkine.ca*
 - `12-31 18:21` 2027 Market Outlook: Why We Are Bullish on Every Major Asset Class & Investment Opportunity - 36Kr — *36Kr*
-- `12-31 16:51` Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com — *Bloomberg.com*
+- `12-31 18:21` Federal Reserve Minutes Rekindle the Rate-Hike Debate for 2027 - kalkine.ca — *kalkine.ca*
+- `12-31 13:02` Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WCYB — *WCYB*
 
 ## 🌍 유가·지정학
+- `12-31 21:43` Oil prices jump more than 5% as Trump considers renewed strikes against Iran - International Business Times — *International Business Times*
+- `12-31 21:28` 10-year Treasury yield tops 5.1% as oil jumps on a report Trump is weighing Iran strikes - Quartz — *Quartz*
+- `12-31 21:24` Oil Prices Jump, On Track For Biggest Annual Gain In 5 Years - Stocktwits — *Stocktwits*
+- `12-31 21:20` Pezeshkian says oil sales halted, rial falls past 3 million to dollar - Iran International — *Iran International*
 - `12-31 21:10` Oil prices jump more than 5% on a report that Trump is weighing new major strikes on Iran - Quartz — *Quartz*
 - `12-31 21:08` Analysts Explain Oil Price Rebound - Rigzone — *Rigzone*
 - `12-31 21:02` An end to the Iran war could set up a Texas oil and gas bust in 2027 - Houston Chronicle — *Houston Chronicle*
 - `12-31 21:01` Oil and copper jump as Trump's Iran warnings and new tariffs jolt markets - Middle East Online — *Middle East Online*
-- `12-31 20:57` Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap - Bloomberg.com — *Bloomberg.com*
-- `12-31 20:50` Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks - Investor's Business Daily — *Investor's Business Daily*
-- `12-31 20:47` Oil prices spike as Trump reportedly weighs fresh strikes on Iran - Seeking Alpha — *Seeking Alpha*
-- `12-31 20:47` Oil prices spike as Trump reportedly weighs fresh strikes on Iran - TradingView — *TradingView*
 
 ## 🌍 시장 전반
+- `12-31 21:30` After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 - MarketWatch — *MarketWatch*
+- `12-31 20:57` Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session - Investing.com — *Investing.com*
 - `12-31 20:52` Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year - Livemint — *Livemint*
-- `12-31 20:29` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times — *The New York Times*
 - `12-31 18:42` Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm - Investing.com — *Investing.com*
+- `12-31 18:31` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times — *The New York Times*
 - `12-31 18:18` Money Matters: Santa has skipped Wall Street for three years. Will Asia’s God of Wealth still hand out red packets? - 联合早报 — *联合早报*
 - `12-31 17:32` PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally? - Livemint — *Livemint*
 - `12-31 16:20` DJI: Dow Jones Falls Below 50,000 as Santa Claus Rally Turns Into Year-End Selloff - TradingView — *TradingView*
-- `12-31 15:35` Hong Kong, China stocks set for steep annual losses as global markets rally - The Economic Times — *The Economic Times*
-- `12-31 14:49` Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease - Livemint — *Livemint*
