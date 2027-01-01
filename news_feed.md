@@ -1,6 +1,6 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2027-01-01 19:56 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2027-01-01 20:46 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
@@ -16,14 +16,14 @@
 - `01-01 15:51` 지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은 - 한국경제 — *한국경제*
 
 ## 🇰🇷 반도체·HBM
+- `01-01 20:32` 용인반도체 클러스터 물줄기 새해 첫날 개통, 하반기 생산 '이상 무' - 이데일리 — *이데일리*
 - `01-01 19:49` [신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동 - 전자신문 — *전자신문*
 - `01-01 19:47` 9천피 다시 갈까…반도체·금리가 가를 새해 증시 - 연합뉴스TV — *연합뉴스TV*
 - `01-01 19:44` 반도체 힘입어 수출 ’역대 최대’…세계 4위 전망 - 연합뉴스TV — *연합뉴스TV*
 - `01-01 19:27` 용인반도체클러스터 1단계 용수 공급 시작…하루 최대 26.5만 톤 - 팔당유역신문 — *팔당유역신문*
 - `01-01 19:22` 용인특례시, 용인반도체클러스터 1단계 공업용수 공급시설 가동 - 매일일보 — *매일일보*
 - `01-01 19:12` [재계 핫이슈] 최태원과 젠슨 황의 ‘동맹의 역설’…이재용의 HBM 역전 기회 - 펜앤마이크 — *펜앤마이크*
-- `01-01 18:10` [사설]반도체 호황이 이끈 4000억달러 최대 무역흑자, 체질 개선 기회로 - 경향신문 — *경향신문*
-- `01-01 18:04` 반도체 호황에 세금 100조 더 걷히자…李, 5년 만에 꺼낸 카드 - 한국경제 — *한국경제*
+- `01-01 18:34` 용인시, 반도체클러스터 하루 26만5000톤 공업용수 공급 개시 - 이뉴스투데이 — *이뉴스투데이*
 
 ## 🇰🇷 금융주
 - `01-01 14:54` 우리금융그룹, 아이유와 새해 광고 ‘우리는 해’ 공개…고객의 새로운 도전 응원 - 소비자가 만드는 신문 — *소비자가 만드는 신문*
@@ -42,16 +42,17 @@
 - `12-31 10:55` 김경환 주금공 사장, 8·13 대책 이행 최우선…주거안정·공급 지원[신년사] - 뉴스1 — *뉴스1*
 
 ## 🌍 AI·빅테크
+- `01-01 20:28` AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets - TIKR.com — *TIKR.com*
+- `01-01 19:34` OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance — *Yahoo Finance*
 - `01-01 18:48` NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild? - TradingView — *TradingView*
-- `01-01 17:28` META_TITLE_QUOTE - Yahoo Finance — *Yahoo Finance*
+- `01-01 17:28` NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance — *Yahoo Finance*
 - `01-01 10:30` Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning - Yahoo Finance — *Yahoo Finance*
 - `01-01 07:53` Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Yahoo Finance — *Yahoo Finance*
 - `01-01 06:43` Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom - TIKR.com — *TIKR.com*
 - `01-01 06:00` OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem - TIKR.com — *TIKR.com*
-- `01-01 03:55` Is Nvidia Still the Best AI Stock to Own? - Yahoo Finance — *Yahoo Finance*
-- `01-01 03:15` Fed Minutes Trip Up Nvidia as AI Buildout's Financing Tab Comes Due - BigGo Finance — *BigGo Finance*
 
 ## 🌍 연준·금리
+- `01-01 19:56` Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 - immigration-analytics.com — *immigration-analytics.com*
 - `01-01 17:00` Rate Watch: 30-Year Mortgage Rate Rises to 7.21% as Prime Holds at 7.25%; $900,000 Pasadena Commercial Loan Would Cost $289.40 More a Month at Prime Plus 2 Than in December 2025 - Pasadena Now — *Pasadena Now*
 - `01-01 15:30` Hong Kong expects more rate rises, higher cost of funding in 2027: analysts - South China Morning Post — *South China Morning Post*
 - `01-01 15:05` Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times — *The Economic Times*
@@ -59,20 +60,19 @@
 - `01-01 11:10` The U.S. economy enters 2027 on solid footing but with new risks - The Japan Times — *The Japan Times*
 - `01-01 06:55` Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reuters — *Reuters*
 - `01-01 04:20` Traders expect three Fed rate hikes by June as inflation risks rise - Reuters — *Reuters*
-- `01-01 03:29` US Dollar Climbs As Traders Expect A Fed Rate Hike - Finimize — *Finimize*
 
 ## 🌍 유가·지정학
+- `01-01 20:02` 26% Gas Price Drop Gives US Oil Refiners Room to Expand Margins - Crux Investor — *Crux Investor*
+- `01-01 19:56` Oil Jumps Nearly 6% on Report Trump Weighs New Iran Strikes, Nears Best Year Since 2021 - immigration-analytics.com — *immigration-analytics.com*
 - `01-01 19:16` Crude oil (Brent) price on Jan 4, 2027 at 5:00 PM EST - Robinhood — *Robinhood*
 - `01-01 19:02` Bitcoin slides about 4% as Iran strike reports send oil higher - PrimeXBT — *PrimeXBT*
 - `01-01 18:25` Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Anadolu Ajansı — *Anadolu Ajansı*
-- `01-01 18:16` Latest news on the war in Iran. Two oil tankers ablaze after striking mines in the Strait of Hormuz - Il Sole 24 ORE — *Il Sole 24 ORE*
 - `01-01 16:16` Oil Jumps 7% to $90 as Trump Weighs New Strikes on Iran - Startup Fortune — *Startup Fortune*
 - `01-01 15:17` Crude oil price sharply up on escalating Middle East tensions - Business Standard — *Business Standard*
 - `01-01 15:17` WTI Price Forecast: Year-End Bounce Tests Bulls’ Resolve at Key Resistance - FXEmpire — *FXEmpire*
-- `01-01 14:31` MIXED OIL PRICE MOVEMENT ⛽ Expect a hike in gasoline and a rollback in diesel prices for the first full week of January 2027, according to an industry source. READ: https://www.gmanetwork.com/news/money/economy/1014297/gasoline-seen-up-by-p1-80-per-liter-diesel-down-p1-80-in-first-full-week-of-new-year-2027-says-source/story/ - Facebook — *Facebook*
 
 ## 🌍 시장 전반
-- `01-01 18:35` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times — *The New York Times*
+- `01-01 20:05` Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times — *The New York Times*
 - `01-01 18:22` Newly listed Ujin Pharma shares rally 15% to hit new high after a steep crash. What’s driving the surge? - The Economic Times — *The Economic Times*
 - `01-01 13:42` Nasdaq 100 and S&P500: Futures Break Support as Stock Market Selloff Deepens - FXEmpire — *FXEmpire*
 - `01-01 11:40` Dow Jones and S&P500: Oil Rally Adds Pressure to Year-End Stock Selloff - FXEmpire — *FXEmpire*
