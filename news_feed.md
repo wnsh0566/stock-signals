@@ -1,11 +1,12 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2027-01-01 21:46 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2027-01-01 22:14 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
 
 ## 🇰🇷 증시·코스피
+- `01-01 21:58` [증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까 - 강릉뉴스 — *강릉뉴스*
 - `01-01 19:47` 9천피 다시 갈까…반도체·금리가 가를 새해 증시 - 연합뉴스TV — *연합뉴스TV*
 - `01-01 19:17` 유럽증시, 2년 연속 뉴욕증시 추월 - ER 이코노믹리뷰 — *ER 이코노믹리뷰*
 - `01-01 18:54` 월가 2027｜산타 실종·데드크로스…새해 뉴욕증시 가시밭길 - OBC 뉴스 — *OBC 뉴스*
@@ -13,9 +14,9 @@
 - `01-01 17:16` 200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국 - 중앙일보 — *중앙일보*
 - `01-01 17:00` 새해 코스피 4300에서 9000…증권사 분할 매수 주문 - 자본시장뉴스 — *자본시장뉴스*
 - `01-01 16:41` 유럽 증시, 2년 연속 뉴욕증시 눌렀다…"AI 영향 덜 받아" - SBS 뉴스 — *SBS 뉴스*
-- `01-01 15:51` 지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은 - 한국경제 — *한국경제*
 
 ## 🇰🇷 반도체·HBM
+- `01-01 22:00` 용인반도체클러스터 공업용수 공급 시작…하루 최대 26만5000톤 - 유교신문 — *유교신문*
 - `01-01 21:31` 최태원 SK회장 ‘AI 플라이휠’로 반도체·에너지·서비스 묶어 ‘선순환 성장 엔진’ 만든다 - 이코노미트리뷴 — *이코노미트리뷴*
 - `01-01 21:26` [클로징] "반도체 호황 온기, 다른 산업에도 골고루 퍼지길" - SBS 뉴스 — *SBS 뉴스*
 - `01-01 21:04` 반도체 쏠림 넘어 수출 체질 개선 과제…한국 수출 세계 4위 신기록 - 경북매일 — *경북매일*
@@ -23,7 +24,6 @@
 - `01-01 20:13` [CES 2027] 로봇 상용화 경쟁…반도체·부품·SW로 확산 - 아이티데일리 — *아이티데일리*
 - `01-01 19:49` [신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동 - 전자신문 — *전자신문*
 - `01-01 19:47` 9천피 다시 갈까…반도체·금리가 가를 새해 증시 - 연합뉴스TV — *연합뉴스TV*
-- `01-01 19:44` 반도체 힘입어 수출 '역대 최대'…세계 4위 전망 - 연합뉴스 한민족센터 — *연합뉴스 한민족센터*
 
 ## 🇰🇷 금융주
 - `01-01 14:54` 우리금융그룹, 아이유와 새해 광고 ‘우리는 해’ 공개…고객의 새로운 도전 응원 - 소비자가 만드는 신문 — *소비자가 만드는 신문*
@@ -42,16 +42,17 @@
 - `12-31 10:55` 김경환 주금공 사장, 8·13 대책 이행 최우선…주거안정·공급 지원[신년사] - 뉴스1 — *뉴스1*
 
 ## 🌍 AI·빅테크
+- `01-01 21:56` AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets - TIKR.com — *TIKR.com*
+- `01-01 21:56` Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 - TIKR.com — *TIKR.com*
 - `01-01 20:52` OpenAI Faces a $90 Billion Compute Bill in 2027: Can Its IPO Cover the Cost? - Coinpaper — *Coinpaper*
-- `01-01 20:28` AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets - TIKR.com — *TIKR.com*
 - `01-01 19:34` OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance — *Yahoo Finance*
 - `01-01 18:48` NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild? - TradingView — *TradingView*
 - `01-01 17:28` NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo Finance — *Yahoo Finance*
 - `01-01 10:30` Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning - Yahoo Finance — *Yahoo Finance*
-- `01-01 07:53` Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Yahoo Finance — *Yahoo Finance*
-- `01-01 06:43` Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom - TIKR.com — *TIKR.com*
+- `01-01 08:29` OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem - TIKR.com — *TIKR.com*
 
 ## 🌍 연준·금리
+- `01-01 22:10` 2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun — *Baltimore Sun*
 - `01-01 19:56` Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 - immigration-analytics.com — *immigration-analytics.com*
 - `01-01 17:00` Rate Watch: 30-Year Mortgage Rate Rises to 7.21% as Prime Holds at 7.25%; $900,000 Pasadena Commercial Loan Would Cost $289.40 More a Month at Prime Plus 2 Than in December 2025 - Pasadena Now — *Pasadena Now*
 - `01-01 15:30` Hong Kong expects more rate rises, higher cost of funding in 2027: analysts - South China Morning Post — *South China Morning Post*
@@ -59,19 +60,19 @@
 - `01-01 13:20` Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes intensify rapidly! The market is now pricing in three rate hikes in the first half of the year. - Moomoo — *Moomoo*
 - `01-01 11:10` The U.S. economy enters 2027 on solid footing but with new risks - The Japan Times — *The Japan Times*
 - `01-01 06:55` Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reuters — *Reuters*
-- `01-01 04:20` Traders expect three Fed rate hikes by June as inflation risks rise - Reuters — *Reuters*
 
 ## 🌍 유가·지정학
+- `01-01 21:34` IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared - NewsCord — *NewsCord*
 - `01-01 20:53` Global oil price swings raise uncertainty ahead of January EPRA fuel review - People Daily — *People Daily*
+- `01-01 20:32` Oil Enters 2027 After Massive Year-End Rally – WTI Gains 41% and Brent 48% in 2026 - EnergyNow — *EnergyNow*
 - `01-01 20:02` 26% Gas Price Drop Gives US Oil Refiners Room to Expand Margins - Crux Investor — *Crux Investor*
 - `01-01 19:16` Crude oil (Brent) price on Jan 4, 2027 at 5:00 PM EST - Robinhood — *Robinhood*
 - `01-01 19:02` Bitcoin slides about 4% as Iran strike reports send oil higher - PrimeXBT — *PrimeXBT*
 - `01-01 18:25` Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - Anadolu Ajansı — *Anadolu Ajansı*
 - `01-01 16:16` Oil Jumps 7% to $90 as Trump Weighs New Strikes on Iran - Startup Fortune — *Startup Fortune*
-- `01-01 15:17` Crude oil price sharply up on escalating Middle East tensions - Business Standard — *Business Standard*
-- `01-01 15:17` WTI Price Forecast: Year-End Bounce Tests Bulls’ Resolve at Key Resistance - FXEmpire — *FXEmpire*
 
 ## 🌍 시장 전반
+- `01-01 20:55` Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - The Tribune — *The Tribune*
 - `01-01 18:22` Newly listed Ujin Pharma shares rally 15% to hit new high after a steep crash. What’s driving the surge? - The Economic Times — *The Economic Times*
 - `01-01 13:42` Nasdaq 100 and S&P500: Futures Break Support as Stock Market Selloff Deepens - FXEmpire — *FXEmpire*
 - `01-01 11:40` Dow Jones and S&P500: Oil Rally Adds Pressure to Year-End Stock Selloff - FXEmpire — *FXEmpire*
@@ -79,4 +80,3 @@
 - `01-01 07:03` Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue? - Yahoo Finance — *Yahoo Finance*
 - `01-01 06:54` Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - The Motley Fool — *The Motley Fool*
 - `01-01 06:43` Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue? - The Motley Fool — *The Motley Fool*
-- `01-01 05:38` Nikkei likely to struggle to replicate AI-led rally in coming year - Japan Today — *Japan Today*
