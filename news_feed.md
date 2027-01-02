@@ -1,6 +1,6 @@
 # 📰 뉴스 헤드라인 피드 (자동 수집 — 판단 아님, 그물임)
 
-> 생성: 2027-01-02 11:51 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
+> 생성: 2027-01-02 12:37 KST · 소스: Google News RSS · 범위: 최근 48시간 · 키워드별 최신 8건
 > ⚠️ 헤드라인은 배경 정보(관점≠신호). 판정·매매 근거로 직접 사용 금지 — 점검 시 광범위 스윕의 보조 그물.
 
 ## 📅 이벤트 캘린더 (D-day 자동 계산 · 정사 = signals.md §0-C)
@@ -16,17 +16,24 @@
 - `01-02 10:13` 올해 코스피 전망 상·하단 5000p 차이…증권사 '고무줄 밴드'에 개미 불신 - 기독일보 — *기독일보*
 
 ## 🇰🇷 반도체·HBM
+- `01-02 12:33` 곽노정 SK하이닉스 사장 "거안사위·초심불망⋯다시 긴장의 끈 조일 때" - 아이뉴스24 — *아이뉴스24*
+- `01-02 12:31` 곽노정 SK하이닉스 사장 "‘거안사위·초심불망’ 자세로 AI 변곡점 넘자” - 뉴시안 — *뉴시안*
+- `01-02 12:30` 곽노정 SK하이닉스 사장, 신년사서 “AI가 세상 바꾸는 속도보다 우리의 변화 더욱 빨라야” - 이코노뉴스 — *이코노뉴스*
+- `01-02 12:13` [신년 인터뷰] 김이강 서구청장 "서창 호남 반도체 전진기지 육성" - 아시아경제 — *아시아경제*
+- `01-02 12:00` SK스페셜티·후성 합쳐도 中 한 곳에 밀린다…반도체 가스의 역습 - 한국경제 — *한국경제*
 - `01-02 11:44` [신년사] SK하이닉스 곽노정 사장 "AI가 세상을 바꾸는 속도보다 우리의 변화 빨라야" - 한국면세뉴스 — *한국면세뉴스*
 - `01-02 11:37` [신년사] 곽노정 SK하이닉스 CEO "AI 시대 변화 속도 높여야" - 뉴스포스트 — *뉴스포스트*
 - `01-02 11:30` [박근종 칼럼] 반도체 호황에 4,000억 달러 최대 무역흑자, 경제체질 개선 절호의 기회 삼아야 - 시사일보 — *시사일보*
-- `01-02 11:29` [2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에 : 네이버 블로그 - Naver Blog — *Naver Blog*
-- `01-02 11:27` 곽노정 SK하이닉스 사장 '거안사위' 강조..HBM4E·맞춤형 메모리 속도전 - 한국정경신문 — *한국정경신문*
-- `01-02 11:25` 곽노정 SK하이닉스 사장 “성공 속에서도 위기 생각, 처음 품었던 각오 잊지 말자” - 코리아리포트 — *코리아리포트*
-- `01-02 11:22` SK하이닉스, 전략·재무·영업 조직 서린빌딩으로…SK이노베이션은 수송동 이전 - 전자신문 — *전자신문*
-- `01-02 11:19` [2027 신년사]곽노정 SK하이닉스 CEO "AI 시대 변화 속도보다 빨라야" - PRESS9 — *PRESS9*
 
 ## 🇰🇷 금융주
-- ⚠️ 수집 실패: HTTPError
+- `01-02 11:28` [生기업TALK] Sh수협은행, 자산 70조원 시대 종합금융그룹으로의 전환...새로운 이정표 세운다 - 시사캐스트 — *시사캐스트*
+- `01-02 09:21` “지킬 수 없다면 비운다”…日 3대 금융그룹, AI 해킹 맞서 ‘데이터 감량’ 승부수 - 뉴스로드 — *뉴스로드*
+- `01-02 09:16` 이찬진 "금융지주 자회사 CEO 승계절차 미흡…공정성 강화해야" - 매일경제 마켓 — *매일경제 마켓*
+- `01-01 23:40` BNK금융그룹, 2027년 상반기 정기인사 단행...경영진 19명·부실점장 54명 전면 배치 - 시사매거진 — *시사매거진*
+- `01-01 23:25` 우리금융그룹, 아이유와 새해 광고 ’우리는 해’ 공개 By FinancialPost - Investing.com 한국어 — *Investing.com 한국어*
+- `01-01 07:01` [2027 포워드] 금융(상) 은행 밖에서 성장동력 찾는 4대 금융지주 - 스트레이트뉴스 — *스트레이트뉴스*
+- `01-01 06:01` [5대 금융회장 전망] ⑥ "올해도 순익 성장…배당·자사주 소각 확대" - 연합뉴스 — *연합뉴스*
+- `01-01 06:01` [5대 금융회장 전망] ④ AI 해킹의 진화…"고객 금융자산 피해 우려" - 연합뉴스 — *연합뉴스*
 
 ## 🇰🇷 정책·거시
 - `01-01 10:05` 10·15 대책 후 경기 아파트 매매 10건 중 8건 '비규제지역' - 신아일보 — *신아일보*
@@ -48,18 +55,18 @@
 - `01-02 00:15` If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - The Motley Fool — *The Motley Fool*
 - `01-01 22:36` 2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun — *Baltimore Sun*
 - `01-01 19:56` Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 - immigration-analytics.com — *immigration-analytics.com*
+- `01-01 11:10` The U.S. economy enters 2027 on solid footing but with new risks - The Japan Times — *The Japan Times*
 - `01-01 06:55` Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reuters — *Reuters*
-- `01-01 05:30` Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos — *ABC News - Breaking News, Latest News and Videos*
 
 ## 🌍 유가·지정학
+- `01-02 12:16` Mixed oil price movement seen on 1st week of 2027 - Philippine News Agency — *Philippine News Agency*
+- `01-02 12:03` Oil Prices Cross $90 as Iran War Fuels Global Supply Fears - The Wave Andaman — *The Wave Andaman*
 - `01-02 11:42` Will gas prices go up after the new Iran strikes? Oil jumped 7% before they began, and markets reopen Sunday - Nacionale — *Nacionale*
 - `01-02 11:26` Oil And Copper Rally On Iran Strike Fears And New US Tariffs - InsuranceNewsNet — *InsuranceNewsNet*
 - `01-02 11:26` Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch — *MarketWatch*
 - `01-02 11:21` Trump attacks Iran: What now for mortgage rates, inflation and oil? - HousingWire — *HousingWire*
 - `01-02 11:12` Why Is Bitcoin Down Today? Trump’s Iran Strike Deliberations Lift Oil and Push BTC Below $47,000 - Around Prague — *Around Prague*
 - `01-02 11:10` How Russian discounts, Hormuz attacks reshaped India’s crude import basket in December - The Indian Express — *The Indian Express*
-- `01-02 11:05` 3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now - Yahoo Finance — *Yahoo Finance*
-- `01-02 10:56` Iran says two more oil tankers exploded after hitting mines in Hormuz - Buttondown — *Buttondown*
 
 ## 🌍 시장 전반
 - `01-02 04:11` After attack on Cuba, the Santa rally skips town - Berkshire Eagle — *Berkshire Eagle*
